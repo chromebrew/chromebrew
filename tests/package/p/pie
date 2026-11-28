@@ -1,0 +1,3 @@
+#!/bin/bash
+pie -h | head
+pie --version

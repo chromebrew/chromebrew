@@ -1,7 +1,7 @@
 require 'package'
 
 class Pickle < Package
-  description 'PHP Extension installer'
+  description 'PHP Extension installer (PECL is now deprecated)'
   homepage 'https://github.com/friendsofphp/pickle'
   version '0.7.11'
   license 'BSD'
