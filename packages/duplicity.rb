@@ -1,34 +1,27 @@
-require 'package'
+require 'buildsystems/python'
 
-class Duplicity < Package
+class Duplicity < Python
   description 'Duplicity backs directories by producing encrypted tar-format volumes and uploading them to a remote or local file server.'
   homepage 'http://duplicity.nongnu.org/'
-  version '0.8.20'
-  license 'GPL-3'
-  compatibility 'all'
-  source_url 'https://files.pythonhosted.org/packages/84/65/5ca97dade5527b6a93757e88455c53b0d7002322f9d47d848c35902ef431/duplicity-0.8.20.tar.gz'
-  source_sha256 '488af2ecadb059214074f2b3ac51bf9d7de55a800e37ccc2f1075cd0a74940e3'
-  binary_compression 'tpxz'
+  version '3.2.2'
+  license 'GPL-2.0+'
+  compatibility 'aarch64 armv7l x86_64'
+  source_url 'https://gitlab.com/duplicity/duplicity.git'
+  git_hashtag "rel.#{version}"
+  binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'bcab1c51132837f0455ac7eeed0d9247c8c7ba4bc07cce885d25acf1dc083eb3',
-     armv7l: 'bcab1c51132837f0455ac7eeed0d9247c8c7ba4bc07cce885d25acf1dc083eb3',
-       i686: 'f2a67c6ff638d25808a46bd936a9a0eeb6da88635cf4cc61c33afc5cdef47c0a',
-     x86_64: 'badd683b26a5d10d0b850d5b9ffff5092a7031fabde4583fce5c217ac0e90fdc'
+    aarch64: '8f00409657f22150938ea1e66cacdb411180d0f88fbe0eb9cfff19829f651b07',
+     armv7l: '8f00409657f22150938ea1e66cacdb411180d0f88fbe0eb9cfff19829f651b07',
+     x86_64: 'd658b8d0dfadc8ceca101ac61e8cfb0b17895ab3ad632ce09f997072465914ad'
   })
 
-  depends_on 'librsync'
-  depends_on 'gnupg'
-  depends_on 'openssh'
-  depends_on 'py3_future'
-  depends_on 'py3_fasteners'
-  depends_on 'python3' => :build
-
-  def self.build
-    system "python3 setup.py build #{PY3_SETUP_BUILD_OPTIONS}"
-  end
-
-  def self.install
-    system "python3 setup.py install #{PY_SETUP_INSTALL_OPTIONS}"
-  end
+  depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
+  depends_on 'gnupg' => :library
+  depends_on 'librsync' => :library
+  depends_on 'openssh' => :library
+  depends_on 'py3_fasteners' => :library
+  depends_on 'py3_future' => :library
+  depends_on 'python3' => :logical
 end

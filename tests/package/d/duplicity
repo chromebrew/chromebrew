@@ -1,0 +1,3 @@
+#!/bin/bash
+duplicity -h | head
+duplicity --version
