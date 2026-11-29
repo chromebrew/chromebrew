@@ -3,7 +3,7 @@ require 'package'
 class Lego < Package
   description "Let's Encrypt/ACME client and library written in Go"
   homepage 'https://go-acme.github.io/lego/'
-  version '5.8.0'
+  version '5.8.1'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Lego < Package
      x86_64: "https://github.com/go-acme/lego/releases/download/v#{version}/lego_v#{version}_linux_amd64.tar.gz"
   })
   source_sha256({
-    aarch64: '7ffb883f58aa266b529b889985c71c891302b085788723e3a35df5cb4892000a',
-     armv7l: '7ffb883f58aa266b529b889985c71c891302b085788723e3a35df5cb4892000a',
-       i686: '642899a8053b7ad64d8eb6edcd046842c4dcda08dc6f38eeb16ab05e4a86fbfa',
-     x86_64: '5c20c9100f3806fda82309753bf7061a9883b231a34bb9548ee817c9c85b297b'
+    aarch64: '31dda02a994599b568fe433bf94eb06f95e0c0f0bf3a873bf2cd5def1249341f',
+     armv7l: '31dda02a994599b568fe433bf94eb06f95e0c0f0bf3a873bf2cd5def1249341f',
+       i686: '14d38e43d736528918f05b0b87078c79e407aae8fea1fea820c22a46ab3e4565',
+     x86_64: '0f0c1448b100e240772077bb426d268120eaf68082744349b65c9aae1bb4f005'
   })
 
   no_compile_needed
