@@ -3,12 +3,12 @@ require 'package'
 class Cursor < Package
   description 'The AI Code Editor'
   homepage 'https://www.cursor.com/'
-  version '3.28.5'
+  version '3.32.10'
   license 'Cursor EULA'
   compatibility 'x86_64'
   # Download links can be found at https://cursor.uuid.site/
-  source_url 'https://downloads.cursor.com/production/18b4e7e5fb7fc450d7797e36c596c31aedaf59f2/linux/x64/Cursor-3.28.5-x86_64.AppImage'
-  source_sha256 '0ddd743da4720d7228ff06f45eaa01b84a7f202730519493b140cdb9fa50a665'
+  source_url 'https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/x64/Cursor-3.32.10-x86_64.AppImage'
+  source_sha256 '498d306a78afaa07147b188e86ce11a942d0988471c914f27ccce928d8fb888a'
 
   no_compile_needed
   no_shrink
