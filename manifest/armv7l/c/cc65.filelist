@@ -1,4 +1,4 @@
-# Total size: 2199956
+# Total size: 2232113
 /usr/local/bin/ar65
 /usr/local/bin/ca65
 /usr/local/bin/cc65
@@ -22,6 +22,7 @@
 /usr/local/cfg/apple2enh-overlay.cfg
 /usr/local/cfg/apple2enh-system.cfg
 /usr/local/cfg/apple2enh.cfg
+/usr/local/cfg/apple3.cfg
 /usr/local/cfg/atari-asm-xex.cfg
 /usr/local/cfg/atari-asm.cfg
 /usr/local/cfg/atari-cart.cfg
@@ -57,6 +58,10 @@
 /usr/local/cfg/cx16.cfg
 /usr/local/cfg/gamate.cfg
 /usr/local/cfg/geos-apple.cfg
+/usr/local/cfg/geos-c-da.cfg
+/usr/local/cfg/geos-c-in.cfg
+/usr/local/cfg/geos-c-in128.cfg
+/usr/local/cfg/geos-c-prn.cfg
 /usr/local/cfg/geos-cbm.cfg
 /usr/local/cfg/kim1-60k.cfg
 /usr/local/cfg/kim1-mtu60k.cfg
@@ -127,6 +132,8 @@
 /usr/local/include/cc65/apple2.h
 /usr/local/include/cc65/apple2_filetype.h
 /usr/local/include/cc65/apple2enh.h
+/usr/local/include/cc65/apple3.h
+/usr/local/include/cc65/apple3_filetype.h
 /usr/local/include/cc65/arpa/inet.h
 /usr/local/include/cc65/ascii_charmap.h
 /usr/local/include/cc65/assert.h
@@ -170,6 +177,7 @@
 /usr/local/include/cc65/geos/ggraph.h
 /usr/local/include/cc65/geos/gmemory.h
 /usr/local/include/cc65/geos/gmenu.h
+/usr/local/include/cc65/geos/gprint.h
 /usr/local/include/cc65/geos/gprocess.h
 /usr/local/include/cc65/geos/gsprite.h
 /usr/local/include/cc65/geos/gstruct.h

@@ -3,20 +3,19 @@ require 'package'
 class Bat < Package
   description 'Clone of cat with syntax highlighting and Git integration'
   homepage 'https://github.com/sharkdp/bat'
-  version '0.26.1'
+  version '0.27.0'
   license 'Apache-2.0, MIT'
-  compatibility 'all'
+  compatibility 'aarch64 armv7l x86_64'
+  min_glibc '2.28'
   source_url({
     aarch64: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-arm-unknown-linux-gnueabihf.tar.gz",
      armv7l: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-arm-unknown-linux-gnueabihf.tar.gz",
-       i686: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-i686-unknown-linux-gnu.tar.gz",
      x86_64: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: '410350b51436461dbdb4b0056203dcf4d30fc303873659ad837678cdf52c42b7',
-     armv7l: '410350b51436461dbdb4b0056203dcf4d30fc303873659ad837678cdf52c42b7',
-       i686: '336b20f63899322fde693792e5f8c31e343777dca2b00bdcdfa197b71eb79364',
-     x86_64: '726f04c8f576a7fd18b7634f1bbf2f915c43494c1c0f013baa3287edb0d5a2a3'
+    aarch64: '5f448534ecf1175da040c03313b2734932971cee868c9f5f49ac57920e041513',
+     armv7l: '5f448534ecf1175da040c03313b2734932971cee868c9f5f49ac57920e041513',
+     x86_64: '0ac86f417ef02d5dc07ac641c84ee979d3781a6482656fa957b3803737955223'
   })
 
   no_compile_needed
