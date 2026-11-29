@@ -3,18 +3,18 @@ require 'buildsystems/autotools'
 class Cc65 < Autotools
   description 'Complete cross development package for 65(C)02 systems'
   homepage 'https://cc65.github.io/'
-  version 'e11fb5c'
+  version '2fa92f9'
   license 'Zlib'
   compatibility 'all'
   source_url 'https://github.com/cc65/cc65.git'
-  git_hashtag 'e11fb5c39371046ebe25485f984f644c5a0d65d3'
+  git_hashtag '2fa92f96007ef62a6b1a3d09a582f8330413e895'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9ad543c6852051c24025b5886c7ed99c5c3820754a98de6917da1f4f78b12fbb',
-     armv7l: '9ad543c6852051c24025b5886c7ed99c5c3820754a98de6917da1f4f78b12fbb',
-       i686: '6dff94d523d4822daa68a18c1c9e375da61fbb9d58682ddf983a6cdfd11300c9',
-     x86_64: 'b1c029d4510fa5883fe9688cadb7bb5fccac95f2a8eb7be5d6f8386dc85ded27'
+    aarch64: 'a40ef6bf799254568874b4ef724483ffaeb695f63829e1f3722480b1ee9f8907',
+     armv7l: 'a40ef6bf799254568874b4ef724483ffaeb695f63829e1f3722480b1ee9f8907',
+       i686: 'e2f41e3472fe50f61ae4d10cdfe7b50e3bb829a14231aad867ac9d3ed5bc3462',
+     x86_64: 'fcd5ec38685a6c4061cffe47123fe420c852709d9af3a0a4c2114f46154cc69d'
   })
 
   depends_on 'glibc' => :executable
