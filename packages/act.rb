@@ -3,7 +3,7 @@ require 'package'
 class Act < Package
   description 'Run your GitHub Actions locally'
   homepage 'https://github.com/nektos/act'
-  version '0.2.98'
+  version '0.2.99'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Act < Package
      x86_64: "https://github.com/nektos/act/releases/download/v#{version}/act_Linux_x86_64.tar.gz"
   })
   source_sha256({
-    aarch64: '4c4a38e20e6d78bbd5b07ae961a62ed6c74fb300e3717f72e06359b32bee69a9',
-     armv7l: '4c4a38e20e6d78bbd5b07ae961a62ed6c74fb300e3717f72e06359b32bee69a9',
-       i686: '38d829e9d6541a9466197019ff8f540b7213be01d57ceb056c04c48c81230abe',
-     x86_64: 'd3344bd0810c04b000d2444030b08c90ab9fbf905bbe2c3e26298be00c620d65'
+    aarch64: 'ef748a8f89f47bc288c19b445b550f013c2654fece24920f3f96f831589b78c0',
+     armv7l: 'ef748a8f89f47bc288c19b445b550f013c2654fece24920f3f96f831589b78c0',
+       i686: '446348607a7677a99134fbfb3db98f44e30bac42ea590bdccb1fe8a1f9433551',
+     x86_64: '244abf6b011257ae959be907d618a8243863991020190c9107e151b545e32cdd'
   })
 
   no_compile_needed
