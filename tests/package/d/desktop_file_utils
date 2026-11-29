@@ -1,0 +1,2 @@
+#!/bin/bash
+for b in $(crew files desktop_file_utils | grep /usr/local/bin); do $b -h | head; $b --version; done
