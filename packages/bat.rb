@@ -1,28 +1,24 @@
-require 'package'
+require 'buildsystems/rust'
 
-class Bat < Package
+class Bat < RUST
   description 'Clone of cat with syntax highlighting and Git integration'
   homepage 'https://github.com/sharkdp/bat'
   version '0.27.0'
   license 'Apache-2.0, MIT'
-  compatibility 'aarch64 armv7l x86_64'
-  min_glibc '2.28'
-  source_url({
-    aarch64: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-arm-unknown-linux-gnueabihf.tar.gz",
-     armv7l: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-arm-unknown-linux-gnueabihf.tar.gz",
-     x86_64: "https://github.com/sharkdp/bat/releases/download/v#{version}/bat-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-  })
-  source_sha256({
-    aarch64: '5f448534ecf1175da040c03313b2734932971cee868c9f5f49ac57920e041513',
-     armv7l: '5f448534ecf1175da040c03313b2734932971cee868c9f5f49ac57920e041513',
-     x86_64: '0ac86f417ef02d5dc07ac641c84ee979d3781a6482656fa957b3803737955223'
+  compatibility 'all'
+  source_url 'https://github.com/sharkdp/bat.git'
+  git_hashtag "v#{version}"
+  binary_compression 'tar.zst'
+
+  binary_sha256({
+    aarch64: 'e448a498e63bb7e4068a0c225a4b7ef8997842677c870a7dee569533e9e1527b',
+     armv7l: 'e448a498e63bb7e4068a0c225a4b7ef8997842677c870a7dee569533e9e1527b',
+       i686: 'bcf3e94f4087a7fde15fe79c6da888239be66abbe176ed9b6c34b77cc5a08f28',
+     x86_64: 'acd7e2158df18ad5f4a6ad056c5d2fb4006e55cc21c87ca34e1651f20611f733'
   })
 
-  no_compile_needed
-  no_shrink
-
-  def self.install
-    FileUtils.install 'bat', "#{CREW_DEST_PREFIX}/bin/bat", mode: 0o755
-    FileUtils.install 'bat.1', "#{CREW_DEST_MAN_PREFIX}/man1/bat.1", mode: 0o644
-  end
+  depends_on 'gcc_lib' => :executable
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
+  depends_on 'rust' => :build
 end
