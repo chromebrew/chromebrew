@@ -14,9 +14,9 @@ class Tevent < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cdf747e11b86182b14464bfda0cbf16e1b9cafd101491851cd5320268358f0dc',
-     armv7l: 'cdf747e11b86182b14464bfda0cbf16e1b9cafd101491851cd5320268358f0dc',
-     x86_64: '7810b05e46424a8e84c2cbfe12a6c167d94765288e957bb7995a56f090fb9114'
+    aarch64: '8d4e2161c7f338e1d77e6a71bdda29760acbff6b4dbec7dc3674ba12bcde57e1',
+     armv7l: '8d4e2161c7f338e1d77e6a71bdda29760acbff6b4dbec7dc3674ba12bcde57e1',
+     x86_64: 'c104bb2485bbfbd9e6bb554624de453b7af8773447a71d975b6714d7c5c656ee'
   })
 
   depends_on 'cmocka' => :build
