@@ -11,9 +11,9 @@ class Mupdf < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fea28c3217b7ae9f7409dee0fe0b3253cffcc87604bb23faf94a7fa51e7e932a',
-     armv7l: 'fea28c3217b7ae9f7409dee0fe0b3253cffcc87604bb23faf94a7fa51e7e932a',
-     x86_64: '2791ecb21a5f815729979818d039194e7431de2b6f95a4c3e855f74e10029efb'
+    aarch64: '0ff2e89fd1307e2e64616c2571376315c4c061f0d427fb155920e1a6b5e06cb8',
+     armv7l: '0ff2e89fd1307e2e64616c2571376315c4c061f0d427fb155920e1a6b5e06cb8',
+     x86_64: 'cb2a78e3389bb27d182795c5949bcf41bf52910bdf7c3049bc690b5a3c616abb'
   })
 
   depends_on 'freeglut'
