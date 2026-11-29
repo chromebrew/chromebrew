@@ -1,8 +1,8 @@
-# Total size: 180240
+# Total size: 180248
 /usr/local/include/tevent.h
 /usr/local/lib/libtevent.so
 /usr/local/lib/libtevent.so.0
-/usr/local/lib/libtevent.so.0.17.3
+/usr/local/lib/libtevent.so.0.17.4
 /usr/local/lib/pkgconfig/tevent.pc
 /usr/local/lib/python3.15/site-packages/_tevent.cpython-315-arm-linux-gnueabihf.so
 /usr/local/lib/python3.15/site-packages/tevent.py
