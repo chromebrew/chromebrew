@@ -3,11 +3,11 @@ require 'package'
 class Bearly < Package
   description 'Bearly makes you 10x faster by adding state of the art AI to your workflow.'
   homepage 'https://bearly.ai/'
-  version '5.2.13'
+  version '5.2.14'
   license 'Unknown'
   compatibility 'x86_64'
   source_url "https://github.com/bearlyai/releases/releases/download/v#{version}/Bearly-#{version}.AppImage"
-  source_sha256 '800c687e90710d786ddccddef3c619d0cb228a67ae5291c74fb6a4b0087a45be'
+  source_sha256 'e9e6bd9302b5e72504d011a02fd80b44177a4889272870199573d8710cdfcb81'
 
   no_compile_needed
   no_shrink
