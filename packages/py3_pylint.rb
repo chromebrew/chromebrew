@@ -6,17 +6,17 @@ require 'buildsystems/pip'
 class Py3_pylint < Pip
   description 'Analyzes Python code looking for bugs and signs of poor quality'
   homepage 'https://pylint.pycqa.org'
-  version "4.1.4-#{CREW_PY_VER}"
+  version "4.1.5-#{CREW_PY_VER}"
   license 'GPL'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3f961dc530f9531a01c57e7fbc67aa093f734f7b1139b96e236d8aaff3e6d1bf',
-     armv7l: '3f961dc530f9531a01c57e7fbc67aa093f734f7b1139b96e236d8aaff3e6d1bf',
-       i686: '98cc3b8f6baa205feeb295a8135e065e6fafac73252a8d89c380b2f5c7232281',
-     x86_64: '63d7788e9c32a1efa4c546113bf29b0fa0c12ad0b6d8ae1f66402e2f0f5c6530'
+    aarch64: 'fd65119503c676db09f1846c3e5144609af64aa4936d496f337c41c5771d2054',
+     armv7l: 'fd65119503c676db09f1846c3e5144609af64aa4936d496f337c41c5771d2054',
+       i686: '25a06c2c3b89b7ff2b9a1339284a714005ec96ccc3a51f82554573a8ead9cdbc',
+     x86_64: 'da8ed8a115b680efa5f8bbdf0fee6347b5c89c3dce104732e0fdebf7ed8dc429'
   })
 
   depends_on 'python3' => :logical
