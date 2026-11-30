@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Freetds < Autotools
   description 'FreeTDS is a set of libraries for Unix and Linux that allows your programs to natively talk to Microsoft SQL Server and Sybase databases.'
   homepage 'https://www.freetds.org/'
-  version '1.5.22'
+  version '1.6'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/FreeTDS/freetds.git'
@@ -11,10 +11,10 @@ class Freetds < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c46bbe7e79451387c78ba310874578f83a108b522b0ec7aab7c012c65d79e8c5',
-     armv7l: 'c46bbe7e79451387c78ba310874578f83a108b522b0ec7aab7c012c65d79e8c5',
-       i686: '3e954dbbd23e70fef50452465d4e774beef6e782129e2e75fd205a2e2ad18da5',
-     x86_64: 'f0a0d27d2de5b3dd2e54bf4825f32bca16b5d06875f9e576aef7d2b4a3c752d3'
+    aarch64: 'dbc0aebcc5a7265f89232adb1eddad8e425404bcf8c1621d88d43ca73a79cfc3',
+     armv7l: 'dbc0aebcc5a7265f89232adb1eddad8e425404bcf8c1621d88d43ca73a79cfc3',
+       i686: '2313b43481b88f9b2a046694846ddb92fbed5ad54687fb0aa0f857f44b3266dc',
+     x86_64: 'dd44e0c53711b7c3e8b83f98d110ca84a670986e766660f901a0013bc7a87e96'
   })
 
   depends_on 'glibc' => :library
