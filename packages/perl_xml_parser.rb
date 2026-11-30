@@ -11,10 +11,10 @@ class Perl_xml_parser < PERL
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fae543b502bbdd2a0e5341d254b815fb117ebd77c8185a67d98704785432c7fa',
-     armv7l: 'fae543b502bbdd2a0e5341d254b815fb117ebd77c8185a67d98704785432c7fa',
-       i686: '37263e99ed9c6e316d80c584efef84b161d81501be02dd4770e562f760c479ed',
-     x86_64: '9db09f2f159cc258650e00b38fa713a4aaf9e8fcc7616561b0fd175599465ca1'
+    aarch64: '0e5bc6801b893ebc56432fcb8831e0efd6555e004a8b0e6581794b95dc2e931a',
+     armv7l: '0e5bc6801b893ebc56432fcb8831e0efd6555e004a8b0e6581794b95dc2e931a',
+       i686: 'dcbbc9fb1b50ea428deca992d53a2b251bdfbe5bff31f5e9d13ba88a031d3572',
+     x86_64: '88cfe1ff703c529a1ecee5923e765b6a3f044d9deec638195f9673a5aba8d8db'
   })
 
   depends_on 'expat' => :library
