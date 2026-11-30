@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_lxml < Pip
   description 'LXML is a Python library for processing XML and HTML.'
   homepage 'https://lxml.de/'
-  version "6.2.0-#{CREW_PY_VER}"
+  version "6.2.1-#{CREW_PY_VER}"
   license 'BSD-3'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a7ebf886a629fd24aa4680cb98080c1bd56c2c61d29a61c33209d594b588e5e2',
-     armv7l: 'a7ebf886a629fd24aa4680cb98080c1bd56c2c61d29a61c33209d594b588e5e2',
-       i686: 'c47ef1cf315247e13e0bf78b877bc26fc59d71011f2029e1a116666a671d7754',
-     x86_64: '34ff923601b4a0ca8ecc5d8b35ef63e3b176ea0bff01ad0202dc1a301e78e432'
+    aarch64: 'c29555b9e1c98105adff0e0f38ec4be17ceaf3add0b57943aab6bc8d72fc34de',
+     armv7l: 'c29555b9e1c98105adff0e0f38ec4be17ceaf3add0b57943aab6bc8d72fc34de',
+       i686: '5f3d0e816188eb7323e677914eead72b391f6ffd69a73c07901675160efacd86',
+     x86_64: 'c9f51a0b9a33b89b3f98bdc6c3f3f36ff6ca2cedc14290abbc6cc1860c77ebd3'
   })
 
   depends_on 'glibc' => :library
