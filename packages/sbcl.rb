@@ -3,11 +3,11 @@ require 'package'
 class Sbcl < Package
   description 'Steel Bank Common Lisp (SBCL) is a high performance Common Lisp compiler.'
   homepage 'http://www.sbcl.org/index.html'
-  version '2.6.10'
+  version '2.6.11'
   license 'MIT'
   compatibility 'all'
   source_url "https://downloads.sourceforge.net/project/sbcl/sbcl/#{version}/sbcl-#{version}-source.tar.bz2"
-  source_sha256 'c23eac1d0aa9ae0add7eb741f3c91b816f5ce216147f37b99da1578e5261b17c'
+  source_sha256 '198009fd584aa45e4a580d3f73957d50f549c4e9d98f51b08709d407ebbe634f'
   binary_compression 'tar.zst'
 
   binary_sha256({
