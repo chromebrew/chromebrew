@@ -1,12 +1,12 @@
-# Total size: 23117968
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.44.13.dist-info/top_level.txt
+# Total size: 23383806
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -149,6 +149,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfig/2019-10-09/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfig/2019-10-09/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfig/2019-10-09/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/appconfigcloudextension/2024-10-09/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/appconfigcloudextension/2024-10-09/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/appconfigcloudextension/2024-10-09/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfigdata/2021-11-11/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfigdata/2021-11-11/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/appconfigdata/2021-11-11/paginators-1.json
@@ -190,6 +193,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/appmesh/2019-01-25/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/appmesh/2019-01-25/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/appmesh/2019-01-25/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/appmonetization/2022-07-26/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/appmonetization/2022-07-26/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/appmonetization/2022-07-26/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/apprunner/2020-05-15/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/apprunner/2020-05-15/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/apprunner/2020-05-15/paginators-1.json
@@ -237,6 +243,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/b2bi/2022-06-23/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/b2bi/2022-06-23/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/b2bi/2022-06-23/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/backup-external/2026-01-01/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/backup-external/2026-01-01/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/backup-external/2026-01-01/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/backup-gateway/2021-01-01/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/backup-gateway/2021-01-01/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/backup-gateway/2021-01-01/paginators-1.json
@@ -375,6 +384,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/clouddirectory/2017-01-11/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/clouddirectory/2017-01-11/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/clouddirectory/2017-01-11/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/cloudextensions/2026-11-29/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/cloudextensions/2026-11-29/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/cloudextensions/2026-11-29/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/cloudformation/2010-05-15/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/cloudformation/2010-05-15/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/cloudformation/2010-05-15/paginators-1.json
@@ -631,6 +643,14 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/cost-optimization-hub/2022-07-26/paginators-1.sdk-extras.json
 /usr/local/lib/python3.15/site-packages/botocore/data/cost-optimization-hub/2022-07-26/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/cost-optimization-hub/2022-07-26/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker-control/2026-09-30/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker-control/2026-09-30/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker-control/2026-09-30/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker-control/2026-09-30/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker/2026-07-01/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker/2026-07-01/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker/2026-07-01/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/credentialbroker/2026-07-01/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/cur/2017-01-06/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/cur/2017-01-06/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/cur/2017-01-06/paginators-1.json
@@ -1604,6 +1624,7 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift-serverless/2021-04-21/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift-serverless/2021-04-21/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift-serverless/2021-04-21/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/redshift-serverless/2021-04-21/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift/2012-12-01/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift/2012-12-01/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/redshift/2012-12-01/paginators-1.json
