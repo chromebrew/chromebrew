@@ -19,6 +19,7 @@ class Flex < Autotools
 
   depends_on 'bison' => :build
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'm4' => :build
 
   autotools_configure_options '--with-pic --disable-static --enable-shared'
