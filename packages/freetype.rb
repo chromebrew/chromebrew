@@ -4,7 +4,7 @@ require 'buildsystems/meson'
 class Freetype < Meson
   description 'FreeType is a freely available software library to render fonts.'
   homepage 'https://freetype.org/'
-  version '2.14.3' # Update freetype in harfbuzz when updating freetype
+  version '2.15.0'
   license 'FTL or GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.freedesktop.org/freetype/freetype.git'
@@ -12,9 +12,9 @@ class Freetype < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '377dbd0b0817a7fc2bf4c15274f25568f14458bf53fe28c5e2b47a21eebee0df',
-     armv7l: '377dbd0b0817a7fc2bf4c15274f25568f14458bf53fe28c5e2b47a21eebee0df',
-     x86_64: 'ba3713b19ac36215e5c251796b80b971163d11806d01ec382937d2445d8faae2'
+    aarch64: 'afb7511ca7387960c9a0654260ab4174a101b9d421ccb21d0a2847b4556a0ccc',
+     armv7l: 'afb7511ca7387960c9a0654260ab4174a101b9d421ccb21d0a2847b4556a0ccc',
+     x86_64: 'edd1c1c56ce736e8914f15d2ddae1c58bd9070a9d74f53c6c58d419dfa63b8ec'
   })
 
   depends_on 'brotli' => :library
@@ -23,6 +23,7 @@ class Freetype < Meson
   depends_on 'gcc_lib' # R
   depends_on 'glib' => :build
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'graphite' => :build
   depends_on 'harfbuzz' => :logical
   depends_on 'libpng' => :library
