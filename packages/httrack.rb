@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Httrack < Autotools
   description 'HTTrack is a free (GPL, libre/free software) and easy-to-use offline browser utility. It allows you to download a World Wide Web site from the Internet to a local directory, building recursively all directories, getting HTML, images, and other files from the server to your computer.'
   homepage 'http://www.httrack.com/'
-  version '3.51.0'
+  version '3.52.0'
   license 'GPL-3'
   compatibility 'all'
   source_url "https://github.com/xroche/httrack/releases/download/#{version}/httrack-#{version}.tar.gz"
-  source_sha256 '1daa7ec0153ec16e6bea809c2d8829ceddf0e06f74471fa0528ffbf20275f5f1'
+  source_sha256 'b88b280c56de520ff0dc4edee2c678bc1ad3a7fd8538021754d78b9469ccb6c2'
   binary_compression 'tar.zst'
 
   binary_sha256({
