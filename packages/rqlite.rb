@@ -3,7 +3,7 @@ require 'package'
 class Rqlite < Package
   description 'The lightweight, user-friendly, distributed relational database built on SQLite.'
   homepage 'https://rqlite.io/'
-  version '10.8.0'
+  version '10.8.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.29'
@@ -13,9 +13,9 @@ class Rqlite < Package
      x86_64: "https://github.com/rqlite/rqlite/releases/download/v#{version}/rqlite-v#{version}-linux-amd64.tar.gz"
   })
   source_sha256({
-    aarch64: 'c9b24fead63e5825e1d817e88f3d580008cb6aaa3b67c1c8e26bb76d1477ff57',
-     armv7l: 'c9b24fead63e5825e1d817e88f3d580008cb6aaa3b67c1c8e26bb76d1477ff57',
-     x86_64: '3bf0f1dba46b4d069ef3c49dc1fe1d1a05d5ad9d16d1de9daa4afea1f0203038'
+    aarch64: '45e052960e6448510f75d017eb1356967c2fafa106712d68c21be37639b35476',
+     armv7l: '45e052960e6448510f75d017eb1356967c2fafa106712d68c21be37639b35476',
+     x86_64: '74071c12c41e7cbb83c844fcbcd2f1adde578bbb9549be0cf18c0a3616e8b4ea'
   })
 
   depends_on 'psmisc'
