@@ -11,10 +11,10 @@ class Httrack < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '216c486e6343875a8686922e8913b5c8680a234fd657e9c9c07dfb3064a08623',
-     armv7l: '216c486e6343875a8686922e8913b5c8680a234fd657e9c9c07dfb3064a08623',
-       i686: '1deb0fdb320b7b8aafadb3532699d4d75b2067836298126a1173e40b7a28e7e9',
-     x86_64: 'daa48e711140ba043f2576ee96868ca116e1961b677fae74b8fbce4abe139121'
+    aarch64: '5dd15effdf867feaeea1798f911cdbde7f2cc521ac89671acc612941b0b5bbb3',
+     armv7l: '5dd15effdf867feaeea1798f911cdbde7f2cc521ac89671acc612941b0b5bbb3',
+       i686: '02ba72f86cc533c5c024fef9b38a227f17c68db914499b017100defb80833cf9',
+     x86_64: '9626f68b15b77b0dc8a31be530e841661fa6e7822e41b645f1c57ba33e0b85fc'
   })
 
   depends_on 'brotli' => :library
