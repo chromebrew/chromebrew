@@ -11,10 +11,10 @@ class Sbcl < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '53d942885d0770b233c4e25721eb15592731dbd5d3c85b138f797f40e29f4fb7',
-     armv7l: '53d942885d0770b233c4e25721eb15592731dbd5d3c85b138f797f40e29f4fb7',
-       i686: '607ce1861fff0b98807ef4a52c76faaa44cc8e72efeeb83b833da9439eae8137',
-     x86_64: 'd417c7de2a6434dc731876f66bcdb011c63087b1858cf1176e433e14e0b0d777'
+    aarch64: '786c3ee31cc9d60e34b9e3370e1ba9fc5e3c3ccfebd168111ddc21acc229acce',
+     armv7l: '786c3ee31cc9d60e34b9e3370e1ba9fc5e3c3ccfebd168111ddc21acc229acce',
+       i686: '4fbb45f27258d102880489c476012ad9d7dd41d38a1d234de91871d28212249d',
+     x86_64: 'e92e6a111b6dff986d3bde9f628007ba6c21adea4ab7e1024c2a18e9274765fe'
   })
 
   depends_on 'clisp' => :build
