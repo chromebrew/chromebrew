@@ -10,10 +10,10 @@ class Py3_pycryptodome < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5843539e4842737bd4d633af364ed20c6d96a18aaf6a123a716fa984c06278ba',
-     armv7l: '5843539e4842737bd4d633af364ed20c6d96a18aaf6a123a716fa984c06278ba',
-       i686: 'a96f2a6c5112914f552964e6259bb8090d5c08560c4d555006dcfc3ed15417bf',
-     x86_64: 'b48886c6f639d0da66596947392e1af18345f17ab425f917ce6c0684dcb9a8b8'
+    aarch64: 'f81c6d9feaefa3527fdccc186cd0789488e725aba991591fda45201f47eae9fa',
+     armv7l: 'f81c6d9feaefa3527fdccc186cd0789488e725aba991591fda45201f47eae9fa',
+       i686: '1216a08516171becc3b647da8131b93736966d1b0bdb93585d2a5d341b7c1784',
+     x86_64: '6657f562428baaea8bbe88dd886d3e5cd2af6dc49c290e4d2ee829957c3aa292'
   })
 
   depends_on 'glibc' => :library

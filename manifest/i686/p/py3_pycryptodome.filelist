@@ -1,4 +1,4 @@
-# Total size: 8836358
+# Total size: 9215081
 /usr/local/lib/python3.15/site-packages/Crypto/Cipher/AEGIS.py
 /usr/local/lib/python3.15/site-packages/Crypto/Cipher/AES.py
 /usr/local/lib/python3.15/site-packages/Crypto/Cipher/ARC2.py
@@ -201,6 +201,9 @@
 /usr/local/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/KDF.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/SecretSharing.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/_argon2.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/Protocol/_argon2.py
+/usr/local/lib/python3.15/site-packages/Crypto/Protocol/_argon2_core.abi3-i386-linux-gnu.so
 /usr/local/lib/python3.15/site-packages/Crypto/Protocol/_scrypt.abi3-i386-linux-gnu.so
 /usr/local/lib/python3.15/site-packages/Crypto/PublicKey/DSA.py
 /usr/local/lib/python3.15/site-packages/Crypto/PublicKey/ECC.py
@@ -384,11 +387,13 @@
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_HPKE.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_KDF.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_SecretSharing.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_argon2.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_ecdh.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_rfc1751.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_HPKE.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_KDF.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_SecretSharing.py
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_argon2.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_ecdh.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_rfc1751.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__init__.py
@@ -414,6 +419,7 @@
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_MLKEM.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_RSA.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_SLHDSA.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_openssh_cert.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_passphrase.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_DSA.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_ECC_Curve25519.py
@@ -436,6 +442,7 @@
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_MLKEM.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_RSA.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_SLHDSA.py
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_openssh_cert.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_passphrase.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Random/__init__.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Random/__pycache__/__init__.cpython-315.pyc
@@ -463,6 +470,7 @@
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_cpu_features.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_number.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api_ffi.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_rfc1751.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_strxor.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_threads.cpython-315.pyc
@@ -472,6 +480,7 @@
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_cpu_features.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_number.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_raw_api.py
+/usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_raw_api_ffi.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_rfc1751.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_strxor.py
 /usr/local/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_threads.py
@@ -515,6 +524,8 @@
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_cpu_features.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_file_system.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi_build.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_threads.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/_typing.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/Util/__pycache__/asn1.cpython-315.pyc
@@ -526,6 +537,8 @@
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_cpuid_c.abi3-i386-linux-gnu.so
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_file_system.py
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_raw_api.py
+/usr/local/lib/python3.15/site-packages/Crypto/Util/_raw_api_ffi.py
+/usr/local/lib/python3.15/site-packages/Crypto/Util/_raw_api_ffi_build.py
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_strxor.abi3-i386-linux-gnu.so
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_threads.py
 /usr/local/lib/python3.15/site-packages/Crypto/Util/_typing.py
@@ -535,12 +548,12 @@
 /usr/local/lib/python3.15/site-packages/Crypto/__init__.py
 /usr/local/lib/python3.15/site-packages/Crypto/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/Crypto/py.typed
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/licenses/LICENSE.rst
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/licenses/src/mldsa-native/LICENSE
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/licenses/src/mlkem-native/LICENSE
-/usr/local/lib/python3.15/site-packages/pycryptodome-4.6.0.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/licenses/LICENSE.rst
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/licenses/src/mldsa-native/LICENSE
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/licenses/src/mlkem-native/LICENSE
+/usr/local/lib/python3.15/site-packages/pycryptodome-4.7.0.dist-info/top_level.txt
