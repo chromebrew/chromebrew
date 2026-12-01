@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Pupnp < CMake
   description 'PUPnP is the Portable SDK for UPnP devices.'
   homepage 'https://pupnp.github.io/pupnp/'
-  version '22.2.6'
+  version '22.2.7'
   compatibility 'all'
   license 'BSD-3'
   source_url 'https://github.com/pupnp/pupnp.git'
@@ -11,10 +11,10 @@ class Pupnp < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8fef6a37826e73111701801f79c30ff3124e4b56bc1eb479df6c2fd5ca776686',
-     armv7l: '8fef6a37826e73111701801f79c30ff3124e4b56bc1eb479df6c2fd5ca776686',
-       i686: '7835534ed219c716ba31ef21ee68c141a091b233622440c0daed85a07ee7ceb9',
-     x86_64: '8a8f66df719f6122641ccea2ee9989e51e9eb1d13418cfbc83d7d1d661d0de88'
+    aarch64: 'aa8975aee571cab1046f597144bf14dbbfa16db99619e298614cb2b60794edd7',
+     armv7l: 'aa8975aee571cab1046f597144bf14dbbfa16db99619e298614cb2b60794edd7',
+       i686: '97d3681cc0b61a752018e5d4b718d24adf32b567eba0f756cde67018782d8bda',
+     x86_64: 'b2d42ca029bae7842ba320ddd02aaacdb88eaab1b4eba0abf35769e85242da3b'
   })
 
   depends_on 'glibc' => :library
