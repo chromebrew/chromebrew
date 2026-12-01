@@ -2,15 +2,15 @@ require 'package'
 
 class Z_library < Package
   description 'Z-Library launcher for desktop'
-  homepage 'https://z-lib.fm/z-access#desktop_app_tab'
-  version '2.4.3'
+  homepage 'https://z-library.biz/'
+  version '3.3.2'
   license 'Apache-2.0, BSD, MIT, others'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.29'
-  source_url 'https://s3proxy.cdn-zlib.sk/te_public_files/soft/linux/zlibrary-setup-latest.tar.gz'
-  source_sha256 '56d448202c72ea5db733a76265227fd52295c095d6ac865d34ef5b1f80d0ee4b'
+  source_url "https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library-#{version}.tar.gz"
+  source_sha256 '8ecb68373b96e921db95c2d2a088b2d59f051a7f31bc28c93f7eb2135a980cd9'
 
-  depends_on 'gtk3'
+  depends_on 'gtk3' => :logical
 
   no_compile_needed
 
@@ -19,7 +19,7 @@ class Z_library < Package
       #!/bin/bash
       export LD_LIBRARY_PATH=#{CREW_PREFIX}/share/z-library:$LD_LIBRARY_PATH
       cd #{CREW_PREFIX}/share/z-library
-      ./z-library "$@"
+      ./Z-Library --no-sandbox "$@"
     EOF
   end
 
@@ -31,5 +31,9 @@ class Z_library < Package
 
   def self.postinstall
     ExitMessage.add "\nType 'z-library' to get started.\n"
+  end
+
+  def self.postremove
+    Package.agree_to_remove("#{CREW_PREFIX}/.config/Z-Library")
   end
 end
