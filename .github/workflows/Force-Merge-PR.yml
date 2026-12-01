@@ -1,5 +1,5 @@
 ---
-# Version 1.0
+# Version 1.1
 name: Force Merge PR
 # Allow forcing a PR to be merged if at least a team approval exists.
 # This is useful for when PRs from team members have been last edited by
@@ -8,8 +8,6 @@ run-name: Force Merge PR for ${{ github.event.workflow_run.head_branch || github
 on:
   pull_request:
     types: [labeled]
-env:
-  BRANCH: ${{ github.event.workflow_run.head_branch || github.head_ref || github.ref_name }}
 permissions:
   actions: write
   contents: write
@@ -18,7 +16,7 @@ permissions:
   repository-projects: read
 jobs:
   debug:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-latest
     steps:
       - name: Dump GitHub context
         env:
@@ -34,7 +32,7 @@ jobs:
         run: echo "$STEPS_CONTEXT"
   merge_if_team_approved:
     if: ${{ ( github.repository_owner == 'chromebrew' ) && ( github.event.action  == 'labeled' && github.event.label.name == 'force-merge-pr' ) }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-latest
     steps:
       - name: Get GH Token
         id: get_workflow_token
@@ -44,14 +42,22 @@ jobs:
           application_private_key: ${{ secrets.APPLICATION_PRIVATE_KEY }}
           organization: chromebrew
           revoke_token: true
+      - name: Check Team Membership
+        id: check-team-membership
+        uses: lee-lott-actions/verify-team-membership@v1
+        with:
+          user: ${{ github.event.pull_request.user.login }}
+          team-slug: 'active'
+          token: ${{ steps.get_workflow_token.outputs.token }}
+          owner: ${{ github.repository_owner }}
       - name: Check review state
-        if: github.event.review.state == 'approved'
+        if: ${{ ( github.event.review.state == 'approved' ) && ( steps.check-team-membership.outputs.is-member == 'true' ) }}
         run: echo "PR was approved by ${{ github.event.review.user.login }}"
       - name: Run approval check
         uses: hayawata3626/team-approval-checker@v2.0.0
         with:
           conditions:
-            '[{"team": "active", "minimumCount": 2}]'
+            '[{"team": "active", "minimumCount": 1}]'
           github-token: ${{ steps.get_workflow_token.outputs.token }}
       - uses: actions/checkout@v7
         with:
