@@ -11,9 +11,9 @@ class Freerdp < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '17da94a2875afb73acb870fc2e8b9183225d6e3a0842f17a2ef98f643df150f3',
-     armv7l: '17da94a2875afb73acb870fc2e8b9183225d6e3a0842f17a2ef98f643df150f3',
-     x86_64: 'ab93bc0f778190ed015aa87ec41e5c52da34ce5d7cfbdd89019b8d25cf6716b7'
+    aarch64: '927e8a0651c16f2901c6f131100b0ba5a468f4cfe9a004129208345d6de39618',
+     armv7l: '927e8a0651c16f2901c6f131100b0ba5a468f4cfe9a004129208345d6de39618',
+     x86_64: 'cc7a5bc8967d9dcf6fe154f2164d5fb9c2788d254c59d4c807082ddc638a1a39'
   })
 
   depends_on 'alsa_lib' => :library
