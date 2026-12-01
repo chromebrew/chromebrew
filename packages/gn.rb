@@ -3,7 +3,7 @@ require 'package'
 class Gn < Package
   description 'GN is a meta-build system that generates build files for Ninja.'
   homepage 'https://gn.googlesource.com/gn/'
-  version 'b2afae1'
+  version '5ba02df'
   license 'BSD'
   compatibility 'all'
   source_url 'https://gn.googlesource.com/gn'
@@ -11,12 +11,15 @@ class Gn < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6859e645fd0fcb8c4fe3149af0d6be8e4bb1988d0ac3fbba4316a253b473a354',
-     armv7l: '6859e645fd0fcb8c4fe3149af0d6be8e4bb1988d0ac3fbba4316a253b473a354',
-       i686: '15f7ea0b5f31b5a7a82ac670388d44404824049c434c4699189ce4ef58930634',
-     x86_64: '1d0365f7a3ca6efd7a80c15515e198e3d6fe02dfb1c312ef0ac565fcc0ee4ae3'
+    aarch64: 'ce09ce176e52263514e61724eca3e7b27f064dc68a8b978cb50d5abe75408288',
+     armv7l: 'ce09ce176e52263514e61724eca3e7b27f064dc68a8b978cb50d5abe75408288',
+       i686: '3baaa2fe647ec0683f2df8f12233535b696018f5bbdcc212b3d3277e59cfd40a',
+     x86_64: 'bb4a2e35cbc1681c607cda42412e8404a5da5ac9124eb9ca4550449dac9813d3'
   })
 
+  depends_on 'gcc_lib' => :executable
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
   depends_on 'python3' => :build
 
   # The build process uses git describe to determine the version.
