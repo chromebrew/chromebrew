@@ -1,0 +1,3 @@
+#!/bin/bash
+gn -h | head
+gn --version
