@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Ntfs_3g < Autotools
   description 'NTFS-3G Safe Read/Write NTFS Driver'
   homepage 'https://github.com/tuxera/ntfs-3g'
-  version '2026.11.23'
+  version '2026.11.30'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/tuxera/ntfs-3g.git'
@@ -11,10 +11,10 @@ class Ntfs_3g < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '44eada57ded38e4838b524239cf825110a727528cf2d59643d0599854e19904c',
-     armv7l: '44eada57ded38e4838b524239cf825110a727528cf2d59643d0599854e19904c',
-       i686: 'a39fa681cccdb421da4d67b783714ec40bc69ec428d819558b212d5c6a8f59bc',
-     x86_64: 'c964ff15ccc58d67f815f67036b8e3c8740443c2bb1cfbb9b07a16bb6b65ce97'
+    aarch64: '0412086bc265f292485c11068dd8f96e0c0cd9f5394c05c3e9b70616ea24e84b',
+     armv7l: '0412086bc265f292485c11068dd8f96e0c0cd9f5394c05c3e9b70616ea24e84b',
+       i686: '8c0bc63bd0a0067e18017f5c8188a5eb279e80348f9999f636829624d116dfbe',
+     x86_64: 'e77ee68d959ad00eea77db9984fd1994740d4d77da0a31866d0b71ac4ff53423'
   })
 
   depends_on 'glibc' => :library
