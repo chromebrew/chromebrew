@@ -11,9 +11,9 @@ class Smbclient < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4cdecde0c42890ab65843eb11e7ac3926cb17a77c15f8921feffeaf9ed396766',
-     armv7l: '4cdecde0c42890ab65843eb11e7ac3926cb17a77c15f8921feffeaf9ed396766',
-     x86_64: 'c5145b64579468463a7cbaeebf64278604d5b78c10ad65ee55564cbc13b2f1c9'
+    aarch64: 'f473418664c4808c91ce58c667839dfd3fd713b212220a4fe5aadf1e2473d855',
+     armv7l: 'f473418664c4808c91ce58c667839dfd3fd713b212220a4fe5aadf1e2473d855',
+     x86_64: 'd0938bc78e283325d2241e5ef9430b513dc6634ed5cb1739b979efd3ee3b5c4f'
   })
 
   depends_on 'acl' => :library
