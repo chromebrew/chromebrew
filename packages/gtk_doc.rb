@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Gtk_doc < Meson
   description 'Documentation tool for public library API'
   homepage 'https://www.gtk.org/gtk-doc/'
-  version '1.37.0'
+  version '1.37.1'
   license 'GPL-2 and FDL-1.1'
   compatibility 'all'
   source_url 'https://gitlab.gnome.org/GNOME/gtk-doc.git'
@@ -11,10 +11,10 @@ class Gtk_doc < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cecbc435d538e86962eca10db8f9b6917a87c975986c04c10832d621a71be786',
-     armv7l: 'cecbc435d538e86962eca10db8f9b6917a87c975986c04c10832d621a71be786',
-       i686: '5b15384d0ad97a647eaf34b4278d9ca0852f4589dd62d275383b82d69945e476',
-     x86_64: '1cf0160819cd8b01a6459ce495c11d909d74526cae09d5229ba26e6b449cf637'
+    aarch64: '6c43cc4253a3c887efd51e6050397ad06f52fe5c2dba7eb88573bd8500150e55',
+     armv7l: '6c43cc4253a3c887efd51e6050397ad06f52fe5c2dba7eb88573bd8500150e55',
+       i686: 'caab77019a8570bf86c8b00fc290f3649881c15b84fcf3a8325641c42c21aca7',
+     x86_64: '30b7250ecd56e77c0ffb3085c7d91bfc951861530d04e6e481a9d85e56553735'
   })
 
   depends_on 'docbook_xml' => :build
