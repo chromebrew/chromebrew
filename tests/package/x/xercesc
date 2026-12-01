@@ -1,0 +1,2 @@
+#!/bin/bash
+for b in $(crew files xercesc | grep /usr/local/bin); do $b -? | head -3; done
