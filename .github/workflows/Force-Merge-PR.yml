@@ -71,6 +71,6 @@ jobs:
         run: |
           PR_NUMBER=$(gh pr list -L 1 -s open -H ${BRANCH} | cut -f1)
           if [[ -n ${PR_NUMBER} ]]; then
-            echo "Attempting to force a merge of ${PR_NUMBER}."
-            gh pr merge --admin
+            echo "Attempting to force a squashed merge of ${PR_NUMBER}."
+            gh pr merge --admin=true -s -d
           fi
