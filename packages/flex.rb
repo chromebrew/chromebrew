@@ -6,8 +6,8 @@ class Flex < Autotools
   version '2.7.12'
   license 'BSD'
   compatibility 'all'
-  source_url "https://github.com/westes/flex/releases/download/v#{version}/flex-#{version}.tar.gz"
-  source_sha256 '4a9de7f658d6e6c07cc6d309a6bb99395db0d1980a03ff05255126c070142c99'
+  source_url 'https://github.com/westes/flex.git'
+  git_hashtag "v#{version}"
   binary_compression 'tar.zst'
 
   binary_sha256({
@@ -24,15 +24,7 @@ class Flex < Autotools
 
   autotools_configure_options '--with-pic --disable-static --enable-shared'
 
-  def self.patch
-    downloader 'https://gitlab.archlinux.org/archlinux/packaging/packages/flex/-/raw/main/flex-pie.patch?ref_type=heads&inline=false',
-               '20f3cce6b0ea6ab67a902a46b89c292b959994dedcbe6ee5d187f9bba1408b0e', 'flex-pie.patch'
-    system 'patch -p1 -i flex-pie.patch'
-    system 'autoreconf -fiv'
-  end
-
-  def self.install
-    system 'make', "DESTDIR=#{CREW_DEST_DIR}", 'install'
+  autotools_install_extras do
     FileUtils.ln_s "#{CREW_PREFIX}/bin/flex", "#{CREW_DEST_PREFIX}/bin/lex"
   end
 end
