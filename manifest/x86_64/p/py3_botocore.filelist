@@ -1,12 +1,12 @@
-# Total size: 23383806
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.44.14.dist-info/top_level.txt
+# Total size: 23435569
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -808,6 +808,7 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr-public/2020-10-30/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr-public/2020-10-30/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr-public/2020-10-30/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/ecr-public/2020-10-30/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr/2015-09-21/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr/2015-09-21/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/ecr/2015-09-21/paginators-1.json
