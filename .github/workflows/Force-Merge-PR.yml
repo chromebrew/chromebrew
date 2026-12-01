@@ -1,0 +1,70 @@
+---
+# Version 1.0
+name: Force Merge PR
+# Allow forcing a PR to be merged if at least a team approval exists.
+# This is useful for when PRs from team members have been last edited by
+# another team member, requiring approval from a third team member.
+run-name: Force Merge PR for ${{ github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
+on:
+  pull_request:
+    types: [labeled]
+env:
+  BRANCH: ${{ github.event.workflow_run.head_branch || github.head_ref || github.ref_name }}
+permissions:
+  actions: write
+  contents: write
+  packages: write
+  pull-requests: write
+  repository-projects: read
+jobs:
+  debug:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Dump GitHub context
+        env:
+          GITHUB_CONTEXT: ${{ toJson(github) }}
+        run: echo "$GITHUB_CONTEXT"
+      - name: Dump job context
+        env:
+          JOB_CONTEXT: ${{ toJson(job) }}
+        run: echo "$JOB_CONTEXT"
+      - name: Dump steps context
+        env:
+          STEPS_CONTEXT: ${{ toJson(steps) }}
+        run: echo "$STEPS_CONTEXT"
+  merge_if_team_approved:
+    if: ${{ ( github.repository_owner == 'chromebrew' ) && ( github.event.action  == 'labeled' && github.event.label.name == 'force-merge-pr' ) }}
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Get GH Token
+        id: get_workflow_token
+        uses: peter-murray/workflow-application-token-action@v5
+        with:
+          application_id: ${{ secrets.APPLICATION_ID }}
+          application_private_key: ${{ secrets.APPLICATION_PRIVATE_KEY }}
+          organization: chromebrew
+          revoke_token: true
+      - name: Check review state
+        if: github.event.review.state == 'approved'
+        run: echo "PR was approved by ${{ github.event.review.user.login }}"
+      - name: Run approval check
+        uses: hayawata3626/team-approval-checker@v2.0.0
+        with:
+          conditions:
+            '[{"team": "active", "minimumCount": 2}]'
+          github-token: ${{ steps.get_workflow_token.outputs.token }}
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+          ref: ${{ github.event.workflow_run.head_branch || github.head_ref || github.ref_name }}
+      - name: Merge PR
+        id: merge_pr
+        env:
+          GH_TOKEN: ${{ steps.get_workflow_token.outputs.token }}
+        run: |
+          PR_NUMBER=$(gh pr list -L 1 -s open -H ${BRANCH} | cut -f1)
+          if [[ -n ${PR_NUMBER} ]]; then
+            echo "Attempting to force a merge of ${PR_NUMBER}."
+            gh pr merge --admin
+          fi
