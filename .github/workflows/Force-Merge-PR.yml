@@ -1,5 +1,5 @@
 ---
-# Version 1.2
+# Version 1.3
 name: Force Merge PR
 # Allow forcing a PR to be merged if at least a team approval exists.
 # This is useful for PRs owned by team members that have been last
@@ -72,5 +72,5 @@ jobs:
           PR_NUMBER=$(gh pr list -L 1 -s open -H ${BRANCH} | cut -f1)
           if [[ -n ${PR_NUMBER} ]]; then
             echo "Attempting to force a squashed merge of ${PR_NUMBER}."
-            gh pr merge --admin=true -s -d
+            gh pr merge --admin=true -s
           fi
