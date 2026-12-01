@@ -3,17 +3,17 @@ require 'package'
 class Smbclient < Package
   description 'Tools to access a servers filespace and printers via SMB'
   homepage 'https://www.samba.org'
-  version "4.25.1-#{CREW_ICU_VER}"
+  version "4.25.2-#{CREW_ICU_VER}"
   license 'GPLv3'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://download.samba.org/pub/samba/stable/samba-#{version.split('-').first}.tar.gz"
-  source_sha256 '7f367545bca69aa96897628f82f0f04d4b66b3bcb36cb978b9bb952c4b4c428d'
+  source_sha256 'd9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4cdecde0c42890ab65843eb11e7ac3926cb17a77c15f8921feffeaf9ed396766',
-     armv7l: '4cdecde0c42890ab65843eb11e7ac3926cb17a77c15f8921feffeaf9ed396766',
-     x86_64: 'c5145b64579468463a7cbaeebf64278604d5b78c10ad65ee55564cbc13b2f1c9'
+    aarch64: 'f473418664c4808c91ce58c667839dfd3fd713b212220a4fe5aadf1e2473d855',
+     armv7l: 'f473418664c4808c91ce58c667839dfd3fd713b212220a4fe5aadf1e2473d855',
+     x86_64: 'd0938bc78e283325d2241e5ef9430b513dc6634ed5cb1739b979efd3ee3b5c4f'
   })
 
   depends_on 'acl' => :library
