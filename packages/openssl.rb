@@ -11,10 +11,10 @@ class Openssl < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f766a942e9cb086febf8fc9ac5fe05dadb23d3de87f55fd148cfc3aeda91d1c8',
-     armv7l: 'f766a942e9cb086febf8fc9ac5fe05dadb23d3de87f55fd148cfc3aeda91d1c8',
-       i686: '74a93646f20ce826cb3de09f3a980a61682f7bd29a537928c3bb052fe3664509',
-     x86_64: '854a2afc9bca1be70f90c2093a387760a1402ae2c345b1822f6cc5d9b27c2ecd'
+    aarch64: '74e9155f3f66232a6a7a024822e2c60dcefc9ac8012561ce4088e8ff5a6d6ea1',
+     armv7l: '74e9155f3f66232a6a7a024822e2c60dcefc9ac8012561ce4088e8ff5a6d6ea1',
+       i686: 'd2387d813d60f0591be0e6941cd3267baf930520cacd4f27e81108c0c0fbc4c9',
+     x86_64: 'faafbbbd7bcf2bd697ccef0b18d65b8c6a6cfbed7d4497c489a1f30b6616ad2b'
   })
 
   depends_on 'ccache' => :build
