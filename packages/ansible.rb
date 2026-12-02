@@ -10,10 +10,10 @@ class Ansible < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9a08ff9540dfae1e06f1a18ed6031264b5364edc8f7ab6eaab88ff7431df4a61',
-     armv7l: '9a08ff9540dfae1e06f1a18ed6031264b5364edc8f7ab6eaab88ff7431df4a61',
-       i686: '5d392a09d8a5d3f0b87c20fcb8047680b41b8f45ac65fa72ab62647851a292d0',
-     x86_64: '1e9fcab9c827ca704a20b9bbf2ea6cec375591a915aec26c9d1790dbdfc6d520'
+    aarch64: 'b6c609ef39a2bdab7ea67c871ad338caed72d6d2161619d584370308329b3724',
+     armv7l: 'b6c609ef39a2bdab7ea67c871ad338caed72d6d2161619d584370308329b3724',
+       i686: '6878c2601a3427e146faaf4b5ae3d3b399e88e6e7a0466b73889bd555683d098',
+     x86_64: 'f04f8a5ad0f926648f4fe2143f595d29ed847c2109e57c99b61ea794a711319e'
   })
 
   depends_on 'py3_cryptography'
