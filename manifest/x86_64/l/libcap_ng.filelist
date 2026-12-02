@@ -1,4 +1,4 @@
-# Total size: 387555
+# Total size: 427540
 /usr/local/bin/filecap
 /usr/local/bin/netcap
 /usr/local/bin/pscap
@@ -21,7 +21,11 @@
 /usr/local/lib64/python3.15/site-packages/_capng.so
 /usr/local/lib64/python3.15/site-packages/capng.py
 /usr/local/share/aclocal/cap-ng.m4
+/usr/local/share/bash-completion/completions/cap-audit
+/usr/local/share/bash-completion/completions/filecap
 /usr/local/share/bash-completion/completions/libcap-ng.bash_completion
+/usr/local/share/bash-completion/completions/netcap
+/usr/local/share/bash-completion/completions/pscap
 /usr/local/share/man/man3/capng_apply.3.zst
 /usr/local/share/man/man3/capng_apply_caps_fd.3.zst
 /usr/local/share/man/man3/capng_capability_to_name.3.zst
@@ -33,6 +37,7 @@
 /usr/local/share/man/man3/capng_get_rootid.3.zst
 /usr/local/share/man/man3/capng_have_capabilities.3.zst
 /usr/local/share/man/man3/capng_have_capability.3.zst
+/usr/local/share/man/man3/capng_last_cap.3.zst
 /usr/local/share/man/man3/capng_lock.3.zst
 /usr/local/share/man/man3/capng_name_to_capability.3.zst
 /usr/local/share/man/man3/capng_print_caps_numeric.3.zst
@@ -43,6 +48,7 @@
 /usr/local/share/man/man3/capng_setpid.3.zst
 /usr/local/share/man/man3/capng_stage_additional_groups.3.zst
 /usr/local/share/man/man3/capng_update.3.zst
+/usr/local/share/man/man3/capng_update_list.3.zst
 /usr/local/share/man/man3/capng_updatev.3.zst
 /usr/local/share/man/man7/libdrop_ambient.7.zst
 /usr/local/share/man/man8/filecap.8.zst

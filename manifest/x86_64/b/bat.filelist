@@ -1,3 +1,3 @@
-# Total size: 7872176
+# Total size: 7882936
 /usr/local/bin/bat
-/usr/local/share/man/man1/bat.1.zst
+/usr/local/etc/bash.d/10-bat
