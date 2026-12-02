@@ -6,11 +6,11 @@ require 'buildsystems/cmake'
 class Cmocka < CMake
   description 'Elegant unit testing framework for C with support for mock objects'
   homepage 'https://cmocka.org/'
-  version '2.0.2'
+  version '2.0.3'
   license 'Apache-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://cmocka.org/files/#{version.sub(/\.\d+$/, '')}/cmocka-#{version}.tar.xz"
-  source_sha256 '39f92f366bdf3f1a02af4da75b4a5c52df6c9f7e736c7d65de13283f9f0ef416'
+  source_sha256 '8523d5b48d86d1e92985bc8ce3687196865a6e3fe38be92dc8c96bde9c4e421a'
   binary_compression 'tar.zst'
 
   binary_sha256({
