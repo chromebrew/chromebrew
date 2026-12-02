@@ -10,10 +10,10 @@ class Py3_pipdeptree < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c762dad3e765c93fffbf5b3580a99492d41b5c0b9514e1e19db45cbcdcc2f7cd',
-     armv7l: 'c762dad3e765c93fffbf5b3580a99492d41b5c0b9514e1e19db45cbcdcc2f7cd',
-       i686: '1a0ec43c91f8468b6f1f9e13e1ac75d2cd0f8387aa0d867712cd491ed37923f2',
-     x86_64: 'f0e538a6fa21913a46ecf607e1236d565fc22fd4d903b61f01180c403cbcf9af'
+    aarch64: '7c39000599ee661d781a8eae29baf967560deea229ba07c866c554794a644bc5',
+     armv7l: '7c39000599ee661d781a8eae29baf967560deea229ba07c866c554794a644bc5',
+       i686: 'f2282f6c5789007506f25b0cf2a52d6edca2fc1dac67bae6079133f224eb98b6',
+     x86_64: '7b55913c1e154a29f27fac58114e11ff0a3ef1ce030af76cb9c0a6edf11df798'
   })
 
   depends_on 'gcc_lib' => :library
