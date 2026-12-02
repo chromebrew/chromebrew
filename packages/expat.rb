@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Expat < CMake
   description 'James Clark\'s Expat XML parser library in C.'
   homepage 'https://github.com/libexpat/libexpat'
-  version '2.10.0'
+  version '2.11.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/libexpat/libexpat.git'
@@ -11,10 +11,10 @@ class Expat < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd02c2059984331a1ee8de6f909eebb5e2554b9149b6e0a180b09fc280121685f',
-     armv7l: 'd02c2059984331a1ee8de6f909eebb5e2554b9149b6e0a180b09fc280121685f',
-       i686: '447ae0d04d48100a2a76ce8539cc2bf758ef499911764fdf444f8493f5afcad9',
-     x86_64: 'dc9fbebd3eb19c76bf6b4b66ece5c624f22d100dfa4e32c1e76fdc23146d1acf'
+    aarch64: 'f2829be94ab58a38ab03fca0031b28996d395cbed4fba7bf5312a43ffffc0c71',
+     armv7l: 'f2829be94ab58a38ab03fca0031b28996d395cbed4fba7bf5312a43ffffc0c71',
+       i686: '7ba510ccd86b903e3a6b29c530485ba4a17671cbcf41667b1dd86fdcbb47d048',
+     x86_64: 'b2ae8b65f1920f608a2e777d9cdb6b965c55a97c4e08d141abfdbb0ac6a4dd0e'
   })
 
   depends_on 'glibc' => :library

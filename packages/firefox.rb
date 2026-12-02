@@ -3,12 +3,12 @@ require 'package'
 class Firefox < Package
   description 'Mozilla Firefox (or simply Firefox) is a free and open-source web browser'
   homepage 'https://www.mozilla.org/en-US/firefox/'
-  version '161.0'
+  version '161.0.1'
   license 'MPL-2.0, GPL-2 and LGPL-2.1'
   compatibility 'x86_64'
   min_glibc '2.35'
   source_url "https://download-installer.cdn.mozilla.net/pub/firefox/releases/#{version}/linux-x86_64/en-US/firefox-#{version}.tar.xz"
-  source_sha256 '3e9b1e5132d7b53b1ad968c7300281e90e6a0ef57d0656b1516202d686d25733'
+  source_sha256 '9ea2b36e5d7e5d2b73893d632dee3a74a6d3f35216a2f609b938cb1a8f5f91e9'
 
   depends_on 'alsa_lib' # R
   depends_on 'at_spi2_core' # R
@@ -84,7 +84,7 @@ class Firefox < Package
     end
     # The following image is needed for crew-launcher which requires a minimum icon size of 144x144.
     downloader 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/firefox-browser-icon.png',
-               'f4784581b3bea8d49e7c06b535bb4266fc3f6f406740b8f6132b2ce09386efd8'
+               'f78debf67176401ef6c48dc8c1c1f7328ee60bbd7afcdf700343425e3a6b3767'
     FileUtils.install 'firefox-browser-icon.png', "#{icon_base_path}/512x512/apps/firefox.png", mode: 0o644
   end
 
