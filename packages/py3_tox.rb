@@ -10,10 +10,10 @@ class Py3_tox < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4806a7fd97cf48b552ace3892f60bc23ed00fd71379a29545971ee88b0f058a0',
-     armv7l: '4806a7fd97cf48b552ace3892f60bc23ed00fd71379a29545971ee88b0f058a0',
-       i686: '1905a40137ffb53be326d6c114c75bde5682cd8ddbaa60399c8fbb483fcb1ef4',
-     x86_64: '53a3ffa65bd80278e3434f6f755fd1ec8de318d40abe34296e0149eeace40165'
+    aarch64: '5898d2da1ff87610fa4a99ab28b4fc41002d2f5e6143c8d7a995a64100655beb',
+     armv7l: '5898d2da1ff87610fa4a99ab28b4fc41002d2f5e6143c8d7a995a64100655beb',
+       i686: 'a392366105ccc8bcdd9df678d97d676a1ec9eb4a29865a4ef2112fa68854e3b3',
+     x86_64: '3f8bc09b7bab0aefd70008b8919a8dadc7290ca6f162c65d285888685a8a76fc'
   })
 
   depends_on 'py3_filelock'
