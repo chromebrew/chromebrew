@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Libcap_ng < Autotools
   description 'The libcap-ng library is intended to make programming with posix capabilities much easier than the traditional libcap library.'
   homepage 'https://people.redhat.com/sgrubb/libcap-ng/'
-  version "0.9.3-#{CREW_PY_VER}"
+  version "1.0-#{CREW_PY_VER}"
   license 'LGPL-2.1'
   compatibility 'all'
   source_url 'https://github.com/stevegrubb/libcap-ng.git'
@@ -11,10 +11,10 @@ class Libcap_ng < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '77fe362f71577eec68490263a455bfa459dfc7be0d9b2b35242c0c425280af30',
-     armv7l: '77fe362f71577eec68490263a455bfa459dfc7be0d9b2b35242c0c425280af30',
-       i686: '237c273bf93ae6620bc4309152c1048a4bd97120d36ec69c4a1f47631b277a0c',
-     x86_64: '6d72486f5258f1c2b1a0915fa82a8cd065dca971e1e109b0a074d113478871c0'
+    aarch64: '08eb6254f13ae34375d01702ad9e1526f9c523d233dfaec548f016fd5770337d',
+     armv7l: '08eb6254f13ae34375d01702ad9e1526f9c523d233dfaec548f016fd5770337d',
+       i686: '564cca2204a9a6c582a97a31502b6f3416d91ea52b0bd8ce8a2e6085badeedc1',
+     x86_64: 'cde1df733d30afbb2eb156719162465ee682da868278b29b2a7c0fdc219edaad'
   })
 
   depends_on 'glibc' => :library
