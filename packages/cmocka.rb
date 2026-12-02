@@ -14,12 +14,13 @@ class Cmocka < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8ac9b9143aa97b13b574bcf2f83f45108cc7ea2e70df5e6bea59b021989a62c1',
-     armv7l: '8ac9b9143aa97b13b574bcf2f83f45108cc7ea2e70df5e6bea59b021989a62c1',
-     x86_64: 'a987d7182ece6dace474408dcf2ed8e363d342d525668223ed77fce34c01bc20'
+    aarch64: '7bd36e8bfb535e2455c4b138b08aa741b564108ee8c9855a00c0f091e8d73635',
+     armv7l: '7bd36e8bfb535e2455c4b138b08aa741b564108ee8c9855a00c0f091e8d73635',
+     x86_64: '16ac443fd12f8bc40e0c7c6356aeb8bb7111f3369f7203b8335ff5775015bd89'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'graphviz' => :build
   depends_on 'llvm_dev' => :build
 
