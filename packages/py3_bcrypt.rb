@@ -10,15 +10,16 @@ class Py3_bcrypt < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6606c8f9b64b344029a3ca21a6bb113844fe1bb5cf5f8c6779d010059b0415b5',
-     armv7l: '6606c8f9b64b344029a3ca21a6bb113844fe1bb5cf5f8c6779d010059b0415b5',
-       i686: 'ff0387d23f2fc0fb66cb893755fba552835e4dccdf33b2bb5897dcc27171cf55',
-     x86_64: '78298ec564ad3eab231be6112e6dea340bb27c79bf003226d78a5b595a7657f8'
+    aarch64: 'eaeb8219935f4aa0879089454538594a7b7b7be87be396400430ca13b04153ab',
+     armv7l: 'eaeb8219935f4aa0879089454538594a7b7b7be87be396400430ca13b04153ab',
+       i686: 'e1a75a1c3abe1a332c4cce5b00d63a328f5afccb53c8aaec39e58f54c25f68bd',
+     x86_64: '8737133ed60342101cd2c0531259db7da1ecc9fd888f7f715fdf52943f99d4e5'
   })
 
-  depends_on 'gcc_lib' # R
-  depends_on 'glibc' # R
+  depends_on 'gcc_lib' => :library
+  depends_on 'glibc' => :library
   depends_on 'python3'
+  depends_on 'python3' => :logical
   depends_on 'rust' => :build
 
   no_source_build
