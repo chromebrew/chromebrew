@@ -11,10 +11,10 @@ class Bat < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a89a5f1914619857be9edb7cd87b876c3e2c02edb11d4dae3831731d1e050ec5',
-     armv7l: 'a89a5f1914619857be9edb7cd87b876c3e2c02edb11d4dae3831731d1e050ec5',
-       i686: '1214f46cb910292c4df5fe1d0b20f712b7ec9cbba55b1c509f81f9f216d90b55',
-     x86_64: 'bdc532f332732187167c19d2bfbe86fd94644ede01e542e4e8b67f707d463d5f'
+    aarch64: 'c979b418f8507fe26716ca6ee7a3b7bddb5d6fee276e34da27d23f77e282fa3a',
+     armv7l: 'c979b418f8507fe26716ca6ee7a3b7bddb5d6fee276e34da27d23f77e282fa3a',
+       i686: 'd246fff1e8435f65a7198fbcbd380dcbe5292ab5e007235e4fe823ef63e9e89c',
+     x86_64: '3a07dccc489b9d090ae50a8b91233ac5773e254723299fbb04e24980df3d5dee'
   })
 
   depends_on 'gcc_lib' => :executable
