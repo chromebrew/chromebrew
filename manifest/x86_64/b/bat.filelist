@@ -1,2 +1,3 @@
-# Total size: 7877512
+# Total size: 7882936
 /usr/local/bin/bat
+/usr/local/etc/bash.d/10-bat
