@@ -21,4 +21,10 @@ class Bat < RUST
   depends_on 'glibc' => :executable
   depends_on 'glibc_lib' => :executable
   depends_on 'rust' => :build
+
+  # This is how the bat CI does it, although alternatively we could just search for one of the copies created in target/release/build/bat-*
+  pre_rust_options 'BAT_ASSETS_GEN_DIR=generated'
+  rust_install_extras do
+    FileUtils.install 'generated/assets/manual/bat.1', "#{CREW_DEST_MAN_PREFIX}/man1", mode: 0o644
+  end
 end
