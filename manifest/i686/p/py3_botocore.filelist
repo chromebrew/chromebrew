@@ -1,12 +1,12 @@
-# Total size: 23435569
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.44.15.dist-info/top_level.txt
+# Total size: 23682956
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.44.17.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -126,6 +126,10 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifybackend/2020-08-11/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifybackend/2020-08-11/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifybackend/2020-08-11/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/amplifygen3/2025-09-18/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/amplifygen3/2025-09-18/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/amplifygen3/2025-09-18/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/amplifygen3/2025-09-18/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifyuibuilder/2021-08-11/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifyuibuilder/2021-08-11/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/amplifyuibuilder/2021-08-11/paginators-1.json
@@ -222,6 +226,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/artifact/2018-05-10/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/artifact/2018-05-10/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/artifact/2018-05-10/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/assurance/2022-07-26/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/assurance/2022-07-26/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/assurance/2022-07-26/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/athena/2017-05-18/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/athena/2017-05-18/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/athena/2017-05-18/paginators-1.json
@@ -626,6 +633,9 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/connectscheduling/2026-07-16/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/connectscheduling/2026-07-16/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/connectscheduling/2026-07-16/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/context/2022-07-26/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/context/2022-07-26/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/context/2022-07-26/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/continuum/2022-07-26/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/continuum/2022-07-26/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/continuum/2022-07-26/service-2.json.gz
