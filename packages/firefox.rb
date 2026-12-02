@@ -84,7 +84,7 @@ class Firefox < Package
     end
     # The following image is needed for crew-launcher which requires a minimum icon size of 144x144.
     downloader 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/firefox-browser-icon.png',
-               'f4784581b3bea8d49e7c06b535bb4266fc3f6f406740b8f6132b2ce09386efd8'
+               'f78debf67176401ef6c48dc8c1c1f7328ee60bbd7afcdf700343425e3a6b3767'
     FileUtils.install 'firefox-browser-icon.png', "#{icon_base_path}/512x512/apps/firefox.png", mode: 0o644
   end
 
