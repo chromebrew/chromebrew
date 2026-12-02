@@ -429,7 +429,7 @@ class Package
       env = @no_mold ?  no_mold_crew_env_options_hash.merge(args[0]) : crew_env_options_hash.merge(args[0])
       args.delete_at(0) # Remove env hash from args array.
     else
-      env = @no_mold ?  no_mold_crew_env_options_hash : crew_env_options_hash
+      env = @no_mold ? no_mold_crew_env_options_hash : crew_env_options_hash
     end
 
     env['CREW_PRELOAD_ENABLE_COMPILE_HACKS'] = opt_args.delete(:no_preload_hacks) ? '0' : '1'
