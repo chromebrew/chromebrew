@@ -3,12 +3,12 @@ require 'package'
 class Balena_etcher < Package
   description 'Flash OS images to SD cards & USB drives, safely and easily.'
   homepage 'https://etcher.balena.io'
-  version '2.1.9'
+  version '2.1.10'
   license 'Apache-2.0'
   compatibility 'x86_64'
   min_glibc '2.33'
   source_url "https://github.com/balena-io/etcher/releases/download/v#{version}/balenaEtcher-linux-x64-#{version}.zip"
-  source_sha256 '21ac9eb72a3f4d737623f85fc5ddd4073febb08b40e601b8051e99634da4fb09'
+  source_sha256 '1b759aa1ad294428cc0078d858db888d41b2490c6076f49e35dfbb00c9a988b2'
 
   depends_on 'gtk3'
   depends_on 'freetype'
