@@ -10,10 +10,10 @@ class Py3_snowballstemmer < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '65c3bbd8260c7cf65fc3e2fee8f59c72fc211e3f3a7074e7e16ef4c9f50b9f7c',
-     armv7l: '65c3bbd8260c7cf65fc3e2fee8f59c72fc211e3f3a7074e7e16ef4c9f50b9f7c',
-       i686: 'fe3c3f17cba0abbcb5552a9b4f3dbfb6bca83712c4804e9b1079a39860839ec7',
-     x86_64: '85461495596a8d045aeb2556287e29745f73955db7116ea21a76313a47082c83'
+    aarch64: '1fd15760e34582af67b5bb87febc96686b34e8eb19c01287b9ebc722a208ef51',
+     armv7l: '1fd15760e34582af67b5bb87febc96686b34e8eb19c01287b9ebc722a208ef51',
+       i686: '84c67e1fede28a25cc7d460c3f8a942990a5f628c4fdb2c5d5dd4e629db38ce4',
+     x86_64: 'd2bb322806463eb7531fdc287f67839bf850b273f0fc5d4001d9c523cbc3ae7f'
   })
 
   depends_on 'py3_pystemmer'
