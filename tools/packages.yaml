@@ -3640,11 +3640,6 @@ url: https://github.com/esnet/iperf/releases
 activity: medium
 ---
 kind: url
-name: ipfs
-url: https://github.com/ipfs/go-ipfs/releases
-activity: high
----
-kind: url
 name: iproute2
 url: https://www.kernel.org/pub/linux/utils/net/iproute2
 activity: high
@@ -4012,6 +4007,11 @@ activity: none
 kind: url
 name: kubectl
 url: https://github.com/kubernetes/kubernetes/releases
+activity: high
+---
+kind: url
+name: kubo
+url: https://github.com/ipfs/kubo/releases
 activity: high
 ---
 kind: url
