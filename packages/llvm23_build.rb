@@ -15,10 +15,10 @@ class Llvm23_build < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eb747fe03d747aab193124b94498f0b2ac6a75cfd155fe4dfe99ba4ed3c722e7',
-     armv7l: 'eb747fe03d747aab193124b94498f0b2ac6a75cfd155fe4dfe99ba4ed3c722e7',
-       i686: '8afd4162d13e76703f0db8a6ce150c7935e3872e251badd41a4c478821c351b5',
-     x86_64: '9e9a4eb8b072630bf0253d441288350f5feee24867a9f036fe97062a8a59a07e'
+    aarch64: '279bce14975a2aca231bcfbccc0929361d378cb9e13c65202e46d9efd07bfc7c',
+     armv7l: '279bce14975a2aca231bcfbccc0929361d378cb9e13c65202e46d9efd07bfc7c',
+       i686: '0c702adbe729ecc47d34884936667a09b0efe7f925841149d697508fc05ad529',
+     x86_64: 'a98c937ff54792fc2f006bdd5b6c29bf8fdde3628ea75e979a2d39a8c5070438'
   })
 
   depends_on 'gcc_lib' => :library
