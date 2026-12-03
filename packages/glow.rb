@@ -3,7 +3,7 @@ require 'package'
 class Glow < Package
   description 'Glow is a terminal based markdown reader.'
   homepage 'https://github.com/charmbracelet/glow'
-  version '3.0.0'
+  version '3.1.0'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Glow < Package
      x86_64: "https://github.com/charmbracelet/glow/releases/download/v#{version}/glow_#{version}_Linux_x86_64.tar.gz"
   })
   source_sha256({
-    aarch64: 'cb2aac35ae6c1e9656e38c5339ae30a826334e4d46511077c49f9699bd99c33d',
-     armv7l: 'cb2aac35ae6c1e9656e38c5339ae30a826334e4d46511077c49f9699bd99c33d',
-       i686: '9c304ad49cf0271e49d6f0a2c32df4b0a09941df4721f11795f82a7ef5df1ddf',
-     x86_64: '13e05e4b2acc18d2aee44291aefe6325b077ec321b631a0cfa780e8e3bc33f78'
+    aarch64: '1a9334e077ece378d15d011c22525c3339d95f0484ca4db56ccd01e7aac8a09d',
+     armv7l: '1a9334e077ece378d15d011c22525c3339d95f0484ca4db56ccd01e7aac8a09d',
+       i686: 'f009e817c457f52950f9f3d7e3a69f8d3b459d1164ae27a6151e595b204c309d',
+     x86_64: 'cd7d25a9dda31e658b543b22628838f84fb4752d531ddbef882c3ef8133096d7'
   })
 
   no_compile_needed
