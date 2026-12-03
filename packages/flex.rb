@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Flex < Autotools
   description 'Flex (The Fast Lexical Analyzer) is a fast lexical analyser generator tool for generating programs that perform pattern-matching on text.'
   homepage 'https://www.gnu.org/software/flex/'
-  version '2.7.14'
+  version '2.7.15'
   license 'BSD'
   compatibility 'all'
   source_url 'https://github.com/westes/flex.git'
