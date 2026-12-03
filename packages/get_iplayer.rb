@@ -11,19 +11,19 @@ class Get_iplayer < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '85141bd76ec610d7924f6dbf4bf784a3ccf8bf2bf338771f5c3e8e11c0b97b01',
-     armv7l: '85141bd76ec610d7924f6dbf4bf784a3ccf8bf2bf338771f5c3e8e11c0b97b01',
+    aarch64: '167dd4e09f29f2a36bb5045bbc0d30bfa1b5e67620da375d1ff9d1073fba53fa',
+     armv7l: '167dd4e09f29f2a36bb5045bbc0d30bfa1b5e67620da375d1ff9d1073fba53fa',
      x86_64: 'e1ffcf0476747896dda2b7bbe8f33be0fb3fffeee2062e16fe7b61ac41e83122'
   })
 
+  depends_on 'atomicparsley' => :build
+  depends_on 'ffmpeg' => :executable
+  depends_on 'libxml2' => :build
   depends_on 'perl' => :logical
   depends_on 'perl_app_cpanminus' => :build
   depends_on 'perl_io_socket_ssl' => :executable
   depends_on 'perl_lwp_protocol_https' => :executable
-  depends_on 'ffmpeg' => :executable
-  depends_on 'atomicparsley' => :library
-  depends_on 'libxml2' => :library
-  depends_on 'zlib' => :library
+  depends_on 'zlib' => :build
 
   def self.install
     FileUtils.install 'get_iplayer', "#{CREW_DEST_PREFIX}/bin/", mode: 0o755
