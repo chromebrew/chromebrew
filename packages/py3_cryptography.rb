@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_cryptography < Pip
   description 'Cryptography provides cryptographic recipes and primitives to Python developers.'
   homepage 'https://cryptography.io/'
-  version "50.0.2-#{CREW_PY_VER}"
+  version "51.0.0-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0cf21c3405c081265e38e0bee90117ef436634760b451742b177c2d07d2479d7',
-     armv7l: '0cf21c3405c081265e38e0bee90117ef436634760b451742b177c2d07d2479d7',
-       i686: '73eec019836b13ca8125fb803fd9e0ef7f7244b8dcc6badf54d13f4345d2371f',
-     x86_64: '05626bca9f31e4ac94c035ee3790b9642185de5624a1b284b5cc1a8fd79a4cfb'
+    aarch64: '3d1c91ea212f26248dee5068c9266657ea26cdfabce376bd746d739e5ce77467',
+     armv7l: '3d1c91ea212f26248dee5068c9266657ea26cdfabce376bd746d739e5ce77467',
+       i686: 'c04e9b88e552fb2016e383e3871402a081e945a99d8bc7472885d6c61e82fbab',
+     x86_64: 'd6bba5e4e117747c7115b26c704dcbd2896518d3645cad6aa8b942c411456993'
   })
 
   depends_on 'gcc_lib' => :library

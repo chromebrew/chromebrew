@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Linux_pam < Meson
   description 'Linux PAM (Pluggable Authentication Modules for Linux) project'
   homepage 'https://github.com/linux-pam/linux-pam'
-  version '1.7.3'
+  version '1.7.4'
   license 'BSD-3'
   compatibility 'all'
   source_url 'https://github.com/linux-pam/linux-pam.git'
@@ -11,10 +11,10 @@ class Linux_pam < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ecaf3ad1366d24e6c69336f11db2c57898dfc4c87635361567957b3e6e41ce62',
-     armv7l: 'ecaf3ad1366d24e6c69336f11db2c57898dfc4c87635361567957b3e6e41ce62',
-       i686: 'c6a3ccf3fe424733831c77ce133c189aa0bff604bbda60415fcff0ae9e243162',
-     x86_64: '1065007b54ae04203d86d86cbd23e43245cbe26014fec7d9664045148bf5fec5'
+    aarch64: 'eefea8fb64037a4c23b9c3ea4cb9d15b0d7c84126e5decd89f3329efe547ed39',
+     armv7l: 'eefea8fb64037a4c23b9c3ea4cb9d15b0d7c84126e5decd89f3329efe547ed39',
+       i686: '52bc68704a9fd8318107bc8c2e82122356f63d712d676a4d8c81c4d281d53261',
+     x86_64: '49a47219a7670273759c6eb88ee76b4691857a95f23357bb2fe12ac6e9d48add'
   })
 
   depends_on 'gdbm' => :library

@@ -3,11 +3,11 @@ require 'package'
 class Google_chrome < Package
   description 'Google Chrome is a fast, easy to use, and secure web browser.'
   homepage 'https://www.google.com/chrome/'
-  version '158.0.8127.88'
+  version '158.0.8127.107'
   license 'google-chrome'
   compatibility 'x86_64'
   source_url "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_#{version}-1_amd64.deb"
-  source_sha256 'a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b'
+  source_sha256 'fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78'
 
   no_compile_needed
   no_shrink

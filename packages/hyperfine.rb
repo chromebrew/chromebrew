@@ -3,7 +3,7 @@ require 'package'
 class Hyperfine < Package
   description 'A command-line benchmarking tool'
   homepage 'https://github.com/sharkdp/hyperfine'
-  version '1.20.0'
+  version '2.0.0'
   license 'Apache-2.0, MIT'
   compatibility 'all'
   source_url({
@@ -13,14 +13,15 @@ class Hyperfine < Package
      x86_64: "https://github.com/sharkdp/hyperfine/releases/download/v#{version}/hyperfine-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: 'f13c6ae21380d90b03310bd74a672db579a6a45d1b5df91bf2e06baf8f1cf4fd',
-     armv7l: 'f13c6ae21380d90b03310bd74a672db579a6a45d1b5df91bf2e06baf8f1cf4fd',
-       i686: 'a5209e023c9396a94251614218ece32c0c0ae219fb159245d53c8cee5f9d9eeb',
-     x86_64: '63ad53934062118f5b0be11785e0bb1603d4b91667d1921f2fd8df9a8712040a'
+    aarch64: '96f4508441f8d0728ac185889467d2799d201d5687acc4ea3194a2b9efafb22a',
+     armv7l: '96f4508441f8d0728ac185889467d2799d201d5687acc4ea3194a2b9efafb22a',
+       i686: '5b455489e8d2ad28c5865d7566c4e80dea8d8ef9b134eb716dc650856e4c332d',
+     x86_64: 'ae2beda2ac99c098427e4f755244552daf20e514422889cca6d44421e2d93c87'
   })
 
   no_compile_needed
   no_shrink
+  print_source_bashrc
 
   def self.install
     FileUtils.mkdir_p "#{CREW_DEST_PREFIX}/bin"

@@ -3,11 +3,11 @@ require 'package'
 class Android_sdk_tools < Package
   description 'Android SDK Command-Line Tools'
   homepage 'https://developer.android.com/studio'
-  version '16111833'
+  version '17093898'
   license 'Apache-2.0'
   compatibility 'x86_64'
   source_url "https://dl.google.com/android/repository/commandlinetools-linux-#{version}_latest.zip"
-  source_sha256 '0877a1d048fe4a24efe2eff536ca4223f7adeb58648bb81909d33c446918cfa8'
+  source_sha256 'c71a5ad028f8cd0ed744b0876beb0007f93d082a7ba3e215685bb2b6420da9d3'
 
   depends_on 'openjdk17'
 
