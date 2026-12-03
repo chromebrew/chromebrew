@@ -3,11 +3,11 @@ require 'package'
 class Haproxy < Package
   description 'The Reliable, High Performance TCP/HTTP Load Balancer.'
   homepage 'https://www.haproxy.org/'
-  version '3.4.9'
+  version '3.5.0'
   license 'GPL-2 and LGPL-2.1'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.haproxy.org/download/#{version.split('.')[0..1].join('.')}/src/haproxy-#{version}.tar.gz"
-  source_sha256 '896c55b6029ec2a841617e92a327a335f36a8968e7d51a47eada159673c2f320'
+  source_sha256 '0b020ef39f9dc4eaa1e27bbb66c857666bbf0564530153fe4adf66fd62924d6c'
   binary_compression 'tar.zst'
 
   binary_sha256({
