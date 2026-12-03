@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Graphicsmagick < Autotools
   description 'GraphicsMagick is the swiss army knife of image processing.'
   homepage 'http://www.graphicsmagick.org/'
-  version "1.3.49-#{CREW_ICU_VER}"
+  version "1.3.50-#{CREW_ICU_VER}"
   license 'MIT'
   compatibility 'all'
   source_url "https://sourceforge.net/projects/graphicsmagick/files/graphicsmagick/#{version.split('-').first}/GraphicsMagick-#{version.split('-').first}.tar.xz"
-  source_sha256 '7efa070dc31116b4315061b39f84bc7181e8b060bf61214ec9af851131af9c81'
+  source_sha256 '86d0e17c428ca8fbd7a313879831a2d3cd8f62ff436ab906fdec0b9b83a13d8f'
   binary_compression 'tar.zst'
 
   binary_sha256({
