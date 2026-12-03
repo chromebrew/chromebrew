@@ -10,10 +10,10 @@ class Py3_pyopenssl < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6c5ee5f2f3c0992e564a5925dd651c0bd49456414381aace382f4973f06fcd42',
-     armv7l: '6c5ee5f2f3c0992e564a5925dd651c0bd49456414381aace382f4973f06fcd42',
+    aarch64: '7c6448cb982fe2765bf828c31292f71dccb21bb5ef6495a75bd7b873a7bbd043',
+     armv7l: '7c6448cb982fe2765bf828c31292f71dccb21bb5ef6495a75bd7b873a7bbd043',
        i686: 'b6b7d05483c6c7998d06ec3668ac8afe1368ac0de38a4e2c4880a0f95545d1f4',
-     x86_64: '4fae7ebfb56e158fabb273b40baa82ce6cc7bf13a9302fa7b04c433369129ae8'
+     x86_64: 'e6e8a5f1ec419349697f34d4c6e06b228e2fb9e8055a39930681359e327fb04e'
   })
 
   depends_on 'openssl'
