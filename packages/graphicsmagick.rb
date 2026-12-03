@@ -11,10 +11,10 @@ class Graphicsmagick < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '46eb36574c1edd4de560b1cd8a467b01b802cd0b263a09a5b6581cc4f783aea8',
-     armv7l: '46eb36574c1edd4de560b1cd8a467b01b802cd0b263a09a5b6581cc4f783aea8',
-       i686: '04dd68617657caf024c8f200c62f1f8145ff336277f48bfaeb31b2d53e474f12',
-     x86_64: '577829d80aad216f35b3683f43f3d882ad1a3208bde9dc018ea4a2d01c0e76d5'
+    aarch64: '9113afd7356e9c983a3715a4c67856d2768553a4f1c5a6c661f722eefb03af7e',
+     armv7l: '9113afd7356e9c983a3715a4c67856d2768553a4f1c5a6c661f722eefb03af7e',
+       i686: 'b7f7434057676e821934c0a0b646b624df399499d52d5074d4547626a674de4d',
+     x86_64: 'f3a17ac69ae69f34a2d56c8fb5705981c8295bd33064faef7fe51ec2d627c953'
   })
 
   if %w[x86_64 aarch64 armv7l].include?(ARCH)
