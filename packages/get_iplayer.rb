@@ -3,7 +3,7 @@ require 'package'
 class Get_iplayer < Package
   description 'A utility for downloading TV and radio programmes from BBC iPlayer'
   homepage 'https://github.com/get-iplayer/get_iplayer'
-  version "3.36-#{CREW_PERL_VER}"
+  version "3.37-#{CREW_PERL_VER}"
   license 'GPL-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/get-iplayer/get_iplayer.git'
