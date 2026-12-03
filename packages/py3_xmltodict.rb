@@ -10,10 +10,10 @@ class Py3_xmltodict < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '77a187bf387994cb88d9faea020cff289430110f8cab13190c4f246f1c366c47',
-     armv7l: '77a187bf387994cb88d9faea020cff289430110f8cab13190c4f246f1c366c47',
-       i686: '68345ed5dd13012f1b25605538edb900d4c05a0c18bcea2e8857a70f02dfa6a1',
-     x86_64: '4cc9e4036f8324608e5b83281e97edc952e9babbec8ee98dbbe8d823e109c35d'
+    aarch64: '9ec36941ac7e17f024a817f2ae345b1f3c609651eeabb684ecce2ceb6144f56c',
+     armv7l: '9ec36941ac7e17f024a817f2ae345b1f3c609651eeabb684ecce2ceb6144f56c',
+       i686: '47e3a8129f51863251ed074512f314ef26fa821a23be4b775595cf7e84aca390',
+     x86_64: '78c6f1f057a71400760d5d246ba8680b47661f4e4cf32f1bfe9938c241d271f8'
   })
 
   depends_on 'python3' => :logical
