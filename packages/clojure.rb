@@ -11,10 +11,10 @@ class Clojure < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e7da80729fc884324deb780f82eacd9e470599c9856456e52034c923cfdb4626',
-     armv7l: 'e7da80729fc884324deb780f82eacd9e470599c9856456e52034c923cfdb4626',
-       i686: '2cc8004b94c127cedfda9aa606596570c9b2749707f05b782bdc16be80a3a872',
-     x86_64: 'be3f4a06f583d907fbb720991fc21a9ab4cc7ec7bff63b11ba138bb80a815af6'
+    aarch64: 'cae5df6671c3ef1005e152877bd29aeaad34f9cd4d4c7d937a006da4c75238b3',
+     armv7l: 'cae5df6671c3ef1005e152877bd29aeaad34f9cd4d4c7d937a006da4c75238b3',
+       i686: '21d36bfb8e92ac8289a36e90a99306fcfcc2d131e14ad48b2c72d8bd06016181',
+     x86_64: 'cdd9c7c06fc575e860280d4e96a99d015a832d6322ab66791ca530b6f2e1874d'
   })
 
   depends_on 'ant' => :build
