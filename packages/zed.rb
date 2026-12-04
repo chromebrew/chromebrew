@@ -3,7 +3,7 @@ require 'buildsystems/rust'
 class Zed < RUST
   description 'Zed is a high-performance, multiplayer code editor'
   homepage 'https://zed.dev/'
-  version '1.30.2'
+  version '1.31.0'
   license 'GPL-3, AGPL-3, Apache-2.0'
   compatibility 'x86_64'
   source_url 'https://github.com/zed-industries/zed.git'
@@ -11,7 +11,7 @@ class Zed < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '252b1cf8f0c053b8b5a3f2e97be06e6dc8aa7e8b6a62df7b9166bc5034846b9a'
+     x86_64: '024ebfd2678c4bfdc48e0d48a9062325ae3a32113ec2837e64eec7aa1c805a9d'
   })
 
   depends_on 'alsa_lib' => :executable
