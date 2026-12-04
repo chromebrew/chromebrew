@@ -3,12 +3,12 @@ require 'package'
 class Opera < Package
   description 'Opera is a multi-platform web browser based on Chromium and developed by Opera Software.'
   homepage 'https://www.opera.com/'
-  version '141.0.6089.33'
+  version '141.0.6089.55'
   license 'OPERA-2018'
   compatibility 'x86_64'
 
   source_url "https://deb.opera.com/opera-stable/pool/non-free/o/opera-stable/opera-stable_#{version}_amd64.deb"
-  source_sha256 '5fb13d8f4be679d245d322a2585556a62078df3d3902b72265480cbdb0cdade6'
+  source_sha256 '33848806c8b193aa9d89bb9b9aa3b7a8658c78a629f9cbb401740ad6cc4646d8'
 
   no_compile_needed
   no_shrink
