@@ -3,12 +3,12 @@ require 'package'
 class Signal_desktop < Package
   description 'Private Messenger for Windows, Mac, and Linux'
   homepage 'https://signal.org/'
-  version '8.36.0'
+  version '8.37.0'
   license 'AGPL-3.0'
   compatibility 'x86_64'
   min_glibc '2.29'
   source_url "https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_#{version}_amd64.deb"
-  source_sha256 '45381fe0d4872770fbc68e1fadecff1c77549ec91af6d17cee69b8b5859a4a14'
+  source_sha256 'a8783bbadf7a4eefc5e3191a5b4667b2fb14499f53567b4cc74a3648994c9e93'
 
   no_compile_needed
   no_shrink
