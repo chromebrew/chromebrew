@@ -1,12 +1,12 @@
-# Total size: 25079978
+# Total size: 25245830
 /usr/local/bin/sqlmap
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/sqlmap-1.10.11.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/sqlmap-1.10.12.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/sqlmap/.gitattributes
 /usr/local/lib/python3.15/site-packages/sqlmap/.github/CODE_OF_CONDUCT.md
 /usr/local/lib/python3.15/site-packages/sqlmap/.github/CONTRIBUTING.md
@@ -1300,6 +1300,7 @@
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_openapi_drift.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_option.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_pagecontent.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_paraminer.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_parse_modules.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_payload_marking.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_payloads_structure.cpython-315.pyc
@@ -1335,6 +1336,7 @@
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_utils.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_wafbypass.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_websocket.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_websocket_response.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_wordlist.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_xpath.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/__pycache__/test_xslt.cpython-315.pyc
@@ -1424,6 +1426,7 @@
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_openapi_drift.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_option.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_pagecontent.py
+/usr/local/lib/python3.15/site-packages/sqlmap/tests/test_paraminer.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_parse_modules.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_payload_marking.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_payloads_structure.py
@@ -1459,6 +1462,7 @@
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_utils.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_wafbypass.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_websocket.py
+/usr/local/lib/python3.15/site-packages/sqlmap/tests/test_websocket_response.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_wordlist.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_xpath.py
 /usr/local/lib/python3.15/site-packages/sqlmap/tests/test_xslt.py
