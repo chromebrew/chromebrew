@@ -14,9 +14,9 @@ class Glslang < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '072cb62415a65090433485120fb4b72c2f329ed92dc85833d894874805d803c9',
-     armv7l: '072cb62415a65090433485120fb4b72c2f329ed92dc85833d894874805d803c9',
-     x86_64: '97d1fa263df722d68ec30fc25a79b32f2c042b68d26ad4721c097ef1c121d31a'
+    aarch64: 'efdac0cc197a1c545ab0cacc6a6f1c5d9aeaaf3f4d89f287d2284f955e695fa8',
+     armv7l: 'efdac0cc197a1c545ab0cacc6a6f1c5d9aeaaf3f4d89f287d2284f955e695fa8',
+     x86_64: '47fd501a6a62953abba10cdb63c055862b5bdd69f0402d1fdeb93dcc2385753b'
   })
 
   depends_on 'gcc_lib' => :library
