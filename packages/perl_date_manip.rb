@@ -11,10 +11,10 @@ class Perl_date_manip < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '392abe47099efd04492edcab40d77a2be2ae3e584fd06076db385c4006006662',
-     armv7l: '392abe47099efd04492edcab40d77a2be2ae3e584fd06076db385c4006006662',
-       i686: 'ee89707d71592845f011d2ba3ed44f700d027c823ba971a62f6042257f4a8abc',
-     x86_64: '8c6ebc923fe51b18bf33b95ff0505f78776986c4af930f5e650ef9a4ce3f7905'
+    aarch64: 'eb92f73c1457ee5e62fab07be69425dfd05fe51de74618bfe2b152b6966580bf',
+     armv7l: 'eb92f73c1457ee5e62fab07be69425dfd05fe51de74618bfe2b152b6966580bf',
+       i686: 'facad2f480540c9f80c5a54e1b78765f7cc205e07a5b26886cd0436915fd9b2e',
+     x86_64: '33da611958c20bd4e157ceea4c76aeffd41133c7e73930550df6eba47dd92d8b'
   })
 
   def self.prebuild
