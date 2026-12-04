@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Freerdp < CMake
   description 'FreeRDP is a free implementation of the Remote Desktop Protocol.'
   homepage 'https://www.freerdp.com/'
-  version "3.34.0-#{CREW_ICU_VER}"
+  version "3.34.1-#{CREW_ICU_VER}"
   license 'Apache-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/FreeRDP/FreeRDP.git'
@@ -11,9 +11,9 @@ class Freerdp < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '927e8a0651c16f2901c6f131100b0ba5a468f4cfe9a004129208345d6de39618',
-     armv7l: '927e8a0651c16f2901c6f131100b0ba5a468f4cfe9a004129208345d6de39618',
-     x86_64: 'cc7a5bc8967d9dcf6fe154f2164d5fb9c2788d254c59d4c807082ddc638a1a39'
+    aarch64: '5f92f53b621fae0db678903510615e45aa2d4189674554822814da06023c95e5',
+     armv7l: '5f92f53b621fae0db678903510615e45aa2d4189674554822814da06023c95e5',
+     x86_64: 'f76e893a914d849b9039b6ec033df6b02e3fc6d47c02399c094df9ca83544cf0'
   })
 
   depends_on 'alsa_lib' => :library
