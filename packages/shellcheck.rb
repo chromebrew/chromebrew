@@ -3,7 +3,7 @@ require 'package'
 class Shellcheck < Package
   description 'Static analysis tool for shell scripts'
   homepage 'https://www.shellcheck.net/'
-  version '0.11.0'
+  version '0.12.0'
   license 'GPL-3.0'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Shellcheck < Package
      x86_64: "https://github.com/koalaman/shellcheck/releases/download/v#{version}/shellcheck-v#{version}.linux.x86_64.tar.xz"
   })
   source_sha256({
-    aarch64: '8afc50b302d5feeac9381ea114d563f0150d061520042b254d6eb715797c8223',
-     armv7l: '8afc50b302d5feeac9381ea114d563f0150d061520042b254d6eb715797c8223',
-       i686: '8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198',
-     x86_64: '8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198'
+    aarch64: 'ebefe1e1ec65f38e6679d8158e3f67bb5554415e8b2ff1e8252e5265bd7b2bef',
+     armv7l: 'ebefe1e1ec65f38e6679d8158e3f67bb5554415e8b2ff1e8252e5265bd7b2bef',
+       i686: '28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754',
+     x86_64: '28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754'
   })
 
   no_compile_needed
