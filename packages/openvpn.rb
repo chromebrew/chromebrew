@@ -11,9 +11,9 @@ class Openvpn < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8a78cf0d6a5be57a4438af0c7594fb89a9622d3ae5384b87539742901bd4f85b',
-     armv7l: '8a78cf0d6a5be57a4438af0c7594fb89a9622d3ae5384b87539742901bd4f85b',
-     x86_64: '656b1b389110471945df217492d754c8d61c12b129c09ff36615edff17b0a473'
+    aarch64: 'f6fe9c92c98f410969e9310c9c90b15711b21d56af2f74c8496e29b18d2219d0',
+     armv7l: 'f6fe9c92c98f410969e9310c9c90b15711b21d56af2f74c8496e29b18d2219d0',
+     x86_64: 'f7493d6fd1335eacd7e271baabc02b634edd9fe76bf9d696903a69c9c155d904'
   })
 
   depends_on 'e2fsprogs' => :executable
