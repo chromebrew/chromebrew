@@ -16,8 +16,8 @@ class Py3_wcwidth < Pip
      x86_64: '0ff73a6b35069b459f4cb110e71c411ff401ae7bfa2fff2c269f27ac185a2a05'
   })
 
-  depends_on 'glibc' => :build
-  depends_on 'glibc_lib' => :build
+  depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'python3' => :logical
 
   no_source_build
