@@ -1,4 +1,4 @@
-# Total size: 9040164
+# Total size: 9047755
 /usr/local/bin/pdfattach
 /usr/local/bin/pdfdetach
 /usr/local/bin/pdffonts
@@ -115,7 +115,6 @@
 /usr/local/include/poppler/glib/poppler-structure-element.h
 /usr/local/include/poppler/glib/poppler.h
 /usr/local/include/poppler/goo/GooCheckedOps.h
-/usr/local/include/poppler/goo/GooLikely.h
 /usr/local/include/poppler/goo/GooString.h
 /usr/local/include/poppler/goo/GooTimer.h
 /usr/local/include/poppler/goo/ImgWriter.h
@@ -158,10 +157,10 @@
 /usr/local/lib64/libpoppler-glib.so.8.31.0
 /usr/local/lib64/libpoppler-qt5.so
 /usr/local/lib64/libpoppler-qt5.so.1
-/usr/local/lib64/libpoppler-qt5.so.1.41.0
+/usr/local/lib64/libpoppler-qt5.so.1.42.0
 /usr/local/lib64/libpoppler.so
-/usr/local/lib64/libpoppler.so.166
-/usr/local/lib64/libpoppler.so.166.0.0
+/usr/local/lib64/libpoppler.so.167
+/usr/local/lib64/libpoppler.so.167.0.0
 /usr/local/lib64/pkgconfig/poppler-cpp.pc
 /usr/local/lib64/pkgconfig/poppler-glib.pc
 /usr/local/lib64/pkgconfig/poppler-qt5.pc

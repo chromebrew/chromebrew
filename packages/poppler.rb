@@ -11,9 +11,9 @@ class Poppler < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '47f4bfbc4ee9dafed8ad0feb6013689f83f1d1279d5dcdce28fc72f3798f1b8e',
-     armv7l: '47f4bfbc4ee9dafed8ad0feb6013689f83f1d1279d5dcdce28fc72f3798f1b8e',
-     x86_64: 'd14e34397dc6f82c3f42b516093d7347d8e85953fd02ad0086d4359e0171775a'
+    aarch64: 'b703feb75121fe7a1ad96e2bed8c6ffb0eb0ba6af4972631a039d9322d5d151c',
+     armv7l: 'b703feb75121fe7a1ad96e2bed8c6ffb0eb0ba6af4972631a039d9322d5d151c',
+     x86_64: '0f0d31f5a09135222e5cc4bbcdd62fddd554608ec4c655adbae753b0e8aac0de'
   })
 
   depends_on 'boost' => :build
