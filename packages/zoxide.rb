@@ -3,7 +3,7 @@ require 'package'
 class Zoxide < Package
   description 'zoxide is a smarter cd command, inspired by z and autojump.'
   homepage 'https://github.com/ajeetdsouza/zoxide'
-  version '0.10.0'
+  version '0.11.0'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url({
@@ -12,9 +12,9 @@ class Zoxide < Package
      x86_64: "https://github.com/ajeetdsouza/zoxide/releases/download/v#{version}/zoxide-#{version}-x86_64-unknown-linux-musl.tar.gz"
   })
   source_sha256({
-    aarch64: '0b3035b2f5ee25ea8681948b6bfd8308bdf596d2b720b26e32e7d35cedfa08f6',
-     armv7l: '0b3035b2f5ee25ea8681948b6bfd8308bdf596d2b720b26e32e7d35cedfa08f6',
-     x86_64: '2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae'
+    aarch64: '9c52f6fbe4127eb847480dfb31c8d2dd1fe448058cf2abb98f6d380a1f0625db',
+     armv7l: '9c52f6fbe4127eb847480dfb31c8d2dd1fe448058cf2abb98f6d380a1f0625db',
+     x86_64: '566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0'
   })
 
   depends_on 'fzf' => :executable
