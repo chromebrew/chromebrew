@@ -1,4 +1,4 @@
-# Total size: 1547849
+# Total size: 1603290
 /usr/local/bin/lzcat
 /usr/local/bin/lzcmp
 /usr/local/bin/lzdiff
@@ -44,7 +44,7 @@
 /usr/local/lib64/liblzma.la
 /usr/local/lib64/liblzma.so
 /usr/local/lib64/liblzma.so.5
-/usr/local/lib64/liblzma.so.5.8.4
+/usr/local/lib64/liblzma.so.5.8.5
 /usr/local/lib64/pkgconfig/liblzma.pc
 /usr/local/share/doc/xz/AUTHORS
 /usr/local/share/doc/xz/COPYING
@@ -77,6 +77,7 @@
 /usr/local/share/locale/it/LC_MESSAGES/xz.mo
 /usr/local/share/locale/ka/LC_MESSAGES/xz.mo
 /usr/local/share/locale/ko/LC_MESSAGES/xz.mo
+/usr/local/share/locale/lv/LC_MESSAGES/xz.mo
 /usr/local/share/locale/nl/LC_MESSAGES/xz.mo
 /usr/local/share/locale/pl/LC_MESSAGES/xz.mo
 /usr/local/share/locale/pt/LC_MESSAGES/xz.mo
