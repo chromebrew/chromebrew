@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Dosbox_x < Autotools
   description 'An x86 emulator with DOS.'
   homepage 'https://dosbox-x.com/'
-  version '2026.10.01'
+  version '2026.12.01-ai'
   license 'GPL-2'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/joncampbell123/dosbox-x.git'
