@@ -11,10 +11,10 @@ class Spirv_llvm_translator < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ad44a13c13a2b7fc95286b5166ac5acba2728b09eed85b72fb8087dec15b4a50',
-     armv7l: 'ad44a13c13a2b7fc95286b5166ac5acba2728b09eed85b72fb8087dec15b4a50',
-       i686: '1da00c2b3925d50204c3377832d099116ccba6ccf62fabee3d1202d49a15ca88',
-     x86_64: 'c9d2e2c5520b722fa0a7846b58f62f7ec4dd48724ff86c8ca5a072f388d466fd'
+    aarch64: 'ba22323cad1b372150103bd3a904c6c04bfdfa3ce12b0f89c1f71bbb36426a8a',
+     armv7l: 'ba22323cad1b372150103bd3a904c6c04bfdfa3ce12b0f89c1f71bbb36426a8a',
+       i686: 'ec66cb4ef3683036e2a5a1663c6830faefc3a35b4680c8bb97892b5a49a95145',
+     x86_64: 'e84d4f2c310692fff3d1f4c6daa6dc0c1c3d0e9c86551cc925afb1fe43b4103a'
   })
 
   depends_on 'gcc_lib' => :library
