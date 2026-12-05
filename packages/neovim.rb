@@ -21,6 +21,7 @@ class Neovim < CMake
   depends_on 'glibc' => :executable
   depends_on 'glibc_lib' => :executable
   depends_on 'libluv' => :executable
+  depends_on 'libnsl' => :executable
   depends_on 'libuv' => :build
   depends_on 'luajit' => :build
   depends_on 'luajit_bitop' => :build
