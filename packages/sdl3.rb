@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Sdl3 < CMake
   description 'A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard Version 3'
   homepage 'https://www.libsdl.org'
-  version '3.4.20'
+  version '3.4.22'
   license 'zlib'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/libsdl-org/SDL.git'
@@ -14,9 +14,9 @@ class Sdl3 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ed2842542ba68df02abdc31569045e7d311b8670ce6dd9dc2ffe57c3e8ab6752',
-     armv7l: 'ed2842542ba68df02abdc31569045e7d311b8670ce6dd9dc2ffe57c3e8ab6752',
-     x86_64: 'c778d2d2c6bd78653bc73d680f8ac6e3cfb6536722f6b7eea8115687086a8136'
+    aarch64: 'eca03a6a4afba50c155df8a9d76e0367bb5efc212e4dd6e27148937158dc448a',
+     armv7l: 'eca03a6a4afba50c155df8a9d76e0367bb5efc212e4dd6e27148937158dc448a',
+     x86_64: 'c0dd3f81a7e85231b1d8143231c70f3053930f73602572db6861a35581859bea'
   })
 
   depends_on 'alsa_lib' => :build
