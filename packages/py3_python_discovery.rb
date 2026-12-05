@@ -10,10 +10,10 @@ class Py3_python_discovery < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'dab815d44563e42981a3ec7043c71312d27590327ceeb17c928dddbb621d2758',
-     armv7l: 'dab815d44563e42981a3ec7043c71312d27590327ceeb17c928dddbb621d2758',
-       i686: '44502a9802e46e27bed436d730cdb20aaf26a665605b4732e64604567a6c8386',
-     x86_64: 'df94eb8134b4cbaf35d3ff888cf5c68ceec6f5c13aea186b88ca7c34bead21ab'
+    aarch64: '363e450d2d294237dde2f7a6e3741fa9c5e530f2dd41344c8b0d0f5e9dce7cbf',
+     armv7l: '363e450d2d294237dde2f7a6e3741fa9c5e530f2dd41344c8b0d0f5e9dce7cbf',
+       i686: '85c1e009fd9cc87d3b9b8fdb9dc9ecd01386f4c569deaae2e14c056726755861',
+     x86_64: 'ec93f3f04590dd5cbf19e084c7c6c93d0776ebb56ceca192b1e5da172f3e36ea'
   })
 
   depends_on 'python3' => :logical
