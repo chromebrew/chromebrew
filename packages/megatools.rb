@@ -11,10 +11,10 @@ class Megatools < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1d631da30882ca246ba8068d8339a1bc8fd20d1507145c70a4473bc4fc87c039',
-     armv7l: '1d631da30882ca246ba8068d8339a1bc8fd20d1507145c70a4473bc4fc87c039',
-       i686: '692041de125a0c0bde00dc735941f30c856225c5e766bdee83658f9706935818',
-     x86_64: 'c7ad6f79a47e4fe7f75a516471ba1be36b76f9b4721b3af8796b478da08c629f'
+    aarch64: '40b57a22e418094abf9b0878dfe228d53a5adaa6449274afec84bf052ce7fd13',
+     armv7l: '40b57a22e418094abf9b0878dfe228d53a5adaa6449274afec84bf052ce7fd13',
+       i686: '4d444d40402b2085e7e4cfc35a9dcebce4c1cc76770d2ced6df1534cb4719c6d',
+     x86_64: '87c2a48ccdb0da6d2cf69284d7e2d2d68c6d1a4874ca3e47c440056fbe45eefa'
   })
 
   depends_on 'curl' => :executable
