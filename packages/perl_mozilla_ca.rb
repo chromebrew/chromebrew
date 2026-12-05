@@ -3,11 +3,11 @@ require 'package'
 class Perl_mozilla_ca < Package
   description "Mozilla::CA - Mozilla's CA cert bundle in PEM format"
   homepage 'https://metacpan.org/pod/Mozilla::CA'
-  version "20261105-#{CREW_PERL_VER}"
+  version "20261204-#{CREW_PERL_VER}"
   license 'GPL2'
   compatibility 'all'
   source_url "https://cpan.metacpan.org/authors/id/L/LW/LWP/Mozilla-CA-#{version.split('-')[0]}.tar.gz"
-  source_sha256 'b29dfd05d0f0038091fab9d7a184e8e476bc24fb5de5963cd23d21d262e0be10'
+  source_sha256 'f945bd61c5188c36587981d89884f3c4d0e77f5eba759372da405eae71755966'
   binary_compression 'tar.zst'
 
   binary_sha256({
