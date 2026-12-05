@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Magic < Autotools
   description 'Magic is a venerable VLSI layout tool'
   homepage 'http://opencircuitdesign.com/magic/'
-  version '8.3.517'
+  version '8.3.710'
   license 'HPND-UC-export-US'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/RTimothyEdwards/magic.git'
@@ -11,20 +11,34 @@ class Magic < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6dd41c31cc3855ffd216f1fda31700dca201a536ec8788c52a851adfb7cb0655',
-     armv7l: '6dd41c31cc3855ffd216f1fda31700dca201a536ec8788c52a851adfb7cb0655',
-     x86_64: 'fdf7c8b642b10643fda9fe0f01f003fde0acfde5d9732acca905bbb896547e4f'
+    aarch64: '8691da29f4da4436ad0a515ab6dc0a29bdc1ffc9c2367b685ace89a7cbee6085',
+     armv7l: '8691da29f4da4436ad0a515ab6dc0a29bdc1ffc9c2367b685ace89a7cbee6085',
+     x86_64: '31543b3bacf12c2409003ce162642aada41d35995b97880cdc48ff37c00508ff'
   })
 
-  depends_on 'cairo' # R
-  depends_on 'fontconfig' # R
-  depends_on 'freetype' # R
-  depends_on 'glibc' # R
-  depends_on 'harfbuzz' # R
-  depends_on 'libx11' # R
-  depends_on 'tcl' # R
-  depends_on 'tk' # R
-  depends_on 'zlib' # R
+  depends_on 'cairo' => :executable
+  depends_on 'fontconfig' => :build
+  depends_on 'freetype' => :build
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
+  depends_on 'harfbuzz' => :build
+  depends_on 'libglu' => :executable
+  depends_on 'libglvnd' => :executable
+  depends_on 'libx11' => :executable
+  depends_on 'libxext' => :executable
+  depends_on 'mesa' => :build
+  depends_on 'readline' => :executable
+  depends_on 'tcl' => :build
+  depends_on 'tk' => :build
+  depends_on 'zlib' => :executable
 
-  autotools_configure_options "--with-tcl=#{CREW_LIB_PREFIX} --with-tk=#{CREW_LIB_PREFIX}"
+  tcl_ver = `grep version #{CREW_PACKAGES_PATH}/tcl.rb | head -1 | cut -d\\' -f2 | cut -d. -f1,2`.chomp
+  autotools_configure_options " \
+    --with-tcl=#{CREW_PREFIX}/include/tcl#{tcl_ver} \
+    --with-tk=#{CREW_PREFIX}/include \
+    --with-opengl"
+
+  autotools_install_extras do
+    FileUtils.mv "#{CREW_DEST_PREFIX}/lib", CREW_DEST_LIB_PREFIX if ARCH.eql?('x86_64')
+  end
 end

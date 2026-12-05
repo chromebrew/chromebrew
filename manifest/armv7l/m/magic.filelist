@@ -1,13 +1,12 @@
-# Total size: 6733963
-/usr/local/bin/ext2sim
-/usr/local/bin/ext2spice
+# Total size: 5325501
 /usr/local/bin/magic
+/usr/local/bin/net2ir
 /usr/local/lib/magic/doc/addendum6_5.ps
 /usr/local/lib/magic/doc/copyright.ps
-/usr/local/lib/magic/doc/html/Makefile
 /usr/local/lib/magic/doc/html/addcommandentry.html
 /usr/local/lib/magic/doc/html/addpath.html
 /usr/local/lib/magic/doc/html/antennacheck.html
+/usr/local/lib/magic/doc/html/archive.html
 /usr/local/lib/magic/doc/html/array.html
 /usr/local/lib/magic/doc/html/box.html
 /usr/local/lib/magic/doc/html/calma.html
@@ -54,8 +53,6 @@
 /usr/local/lib/magic/doc/html/ext2spice.html
 /usr/local/lib/magic/doc/html/extract.html
 /usr/local/lib/magic/doc/html/extresist.html
-/usr/local/lib/magic/doc/html/exttosim.html
-/usr/local/lib/magic/doc/html/exttospice.html
 /usr/local/lib/magic/doc/html/feedback.html
 /usr/local/lib/magic/doc/html/fill.html
 /usr/local/lib/magic/doc/html/findbox.html
@@ -174,6 +171,7 @@
 /usr/local/lib/magic/doc/html/tool.html
 /usr/local/lib/magic/doc/html/undo.html
 /usr/local/lib/magic/doc/html/unexpand.html
+/usr/local/lib/magic/doc/html/units.html
 /usr/local/lib/magic/doc/html/unmeasure.html
 /usr/local/lib/magic/doc/html/updatedisplay.html
 /usr/local/lib/magic/doc/html/upsidedown.html
@@ -242,7 +240,6 @@
 /usr/local/lib/magic/doc/tuttcl4.ps
 /usr/local/lib/magic/doc/tuttcl5.ps
 /usr/local/lib/magic/doc/tutwrl1.ps
-/usr/local/lib/magic/sys/.initrc
 /usr/local/lib/magic/sys/.magicrc
 /usr/local/lib/magic/sys/FreeMono.pt3
 /usr/local/lib/magic/sys/FreeSans.pt3
@@ -272,35 +269,6 @@
 /usr/local/lib/magic/sys/windows14.glyphs
 /usr/local/lib/magic/sys/windows22.glyphs
 /usr/local/lib/magic/sys/windows7.glyphs
-/usr/local/lib/magic/tcl/bitmaps/down.gif
-/usr/local/lib/magic/tcl/bitmaps/left.gif
-/usr/local/lib/magic/tcl/bitmaps/lock.xbm
-/usr/local/lib/magic/tcl/bitmaps/right.gif
-/usr/local/lib/magic/tcl/bitmaps/up.gif
-/usr/local/lib/magic/tcl/bitmaps/zoom.gif
-/usr/local/lib/magic/tcl/bsitools.tcl
-/usr/local/lib/magic/tcl/cellmgr.tcl
-/usr/local/lib/magic/tcl/console.tcl
-/usr/local/lib/magic/tcl/drcmgr.tcl
-/usr/local/lib/magic/tcl/libmgr.tcl
-/usr/local/lib/magic/tcl/magic.tcl
-/usr/local/lib/magic/tcl/magicdnull
-/usr/local/lib/magic/tcl/magicexec
-/usr/local/lib/magic/tcl/mazeroute.tcl
-/usr/local/lib/magic/tcl/readspice.tcl
-/usr/local/lib/magic/tcl/reorderLayers.tcl
-/usr/local/lib/magic/tcl/socketcmd.tcl
-/usr/local/lib/magic/tcl/strip_reflibs.tcl
-/usr/local/lib/magic/tcl/tclmagic.so
-/usr/local/lib/magic/tcl/techbuilder.tcl
-/usr/local/lib/magic/tcl/texthelper.tcl
-/usr/local/lib/magic/tcl/tkcon.tcl
-/usr/local/lib/magic/tcl/tkshell.tcl
-/usr/local/lib/magic/tcl/toolbar.tcl
-/usr/local/lib/magic/tcl/toolkit.tcl
-/usr/local/lib/magic/tcl/toolkit_rev0.tcl
-/usr/local/lib/magic/tcl/tools.tcl
-/usr/local/lib/magic/tcl/wrapper.tcl
 /usr/local/lib/magic/tutorial/m3a.mag
 /usr/local/lib/magic/tutorial/maint2a.mag
 /usr/local/lib/magic/tutorial/tut1.mag
