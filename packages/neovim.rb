@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Neovim < CMake
   description 'Neovim is a refactor, and sometimes redactor, in the tradition of Vim (which itself derives from Stevie).'
   homepage 'https://neovim.io/'
-  version '0.12.6'
+  version '0.12.7'
   license 'Apache-2.0 and vim'
   compatibility 'all'
   source_url 'https://github.com/neovim/neovim.git'
@@ -11,16 +11,17 @@ class Neovim < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7d6113b6ff45367bdecf99c36faca3531a04302903bd41343e9676174194680e',
-     armv7l: '7d6113b6ff45367bdecf99c36faca3531a04302903bd41343e9676174194680e',
-       i686: '7f2d054d90641056a942738e5f163c657b224c5a2594f07e266f90b769c5add1',
-     x86_64: '878b643ecb81e0c36d572a50e94ca4aa36b06222eff3db912b818bb4e18aa2ef'
+    aarch64: '66a544e6d0e556bf3328c90bf44866cba0683f77da082dfd95292dee983b2a17',
+     armv7l: '66a544e6d0e556bf3328c90bf44866cba0683f77da082dfd95292dee983b2a17',
+       i686: '4317b611a2a8a3c7d6b05020ce423aea0cf87d0f4b9fd7363a43a21f37e6d4a3',
+     x86_64: 'e7179ffff083f0a5b53c13ce075f422f087dc4cbf3bf8b52cd56c84e6af6d14c'
   })
 
   depends_on 'gcc_lib' => :executable
   depends_on 'glibc' => :executable
   depends_on 'glibc_lib' => :executable
   depends_on 'libluv' => :executable
+  depends_on 'libnsl' => :executable
   depends_on 'libuv' => :build
   depends_on 'luajit' => :build
   depends_on 'luajit_bitop' => :build

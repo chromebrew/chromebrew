@@ -3,17 +3,17 @@ require 'package'
 class Scite < Package
   description 'A free source code editing component for Win32, GTK+, and OS X'
   homepage 'https://www.scintilla.org/'
-  version '5.6.9'
+  version '5.7.0'
   license 'HPND and MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.scintilla.org/scite#{version.gsub('.', '')}.tgz"
-  source_sha256 '34ceb63e91c3e895f364c3a6afa46fa3d21fc21af40644c23172fdff30b23acc'
+  source_sha256 'ef6b263c262912f8fd58cca3d5b9affe5ed45c73625a80d12c8aa934757ad24f'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'edf1339562b3474095adaff12325df4bbd7c4dc39c8214d5e229ef99786eb7a4',
-     armv7l: 'edf1339562b3474095adaff12325df4bbd7c4dc39c8214d5e229ef99786eb7a4',
-     x86_64: '1be4a2e08e519481bb1f4ae050385eb98bb32e02aab53de69bdd9fcd7f6f0397'
+    aarch64: 'a60411ce3a71236b80439c36d2cc1266025f05d98c1a2de50b0c0c2f241cb74f',
+     armv7l: 'a60411ce3a71236b80439c36d2cc1266025f05d98c1a2de50b0c0c2f241cb74f',
+     x86_64: 'da87c5995852c87e7baa4b506b2bdf39645c5dcec5f08c576b26f914ba1b3625'
   })
 
   depends_on 'at_spi2_core' => :library

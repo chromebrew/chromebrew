@@ -134,7 +134,7 @@ class Package
     end
   end
 
-  def self.load_package(pkg_file, reload = nil, output_to_null = nil)
+  def self.load_package(pkg_file, reload: false, output_to_null: false)
     if output_to_null
       original_stderr = $stderr.clone
       original_stdout = $stdout.clone
@@ -150,9 +150,7 @@ class Package
       end
     end
 
-    reload = !reload.nil?
     # self.load_package: load a package under 'Package' class scope
-    #
     pkg_name = File.basename(pkg_file, '.rb')
     class_name = pkg_name.capitalize
 
