@@ -1,12 +1,12 @@
-# Total size: 23715881
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.44.18.dist-info/top_level.txt
+# Total size: 23734574
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.44.19.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -1491,6 +1491,10 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-account/2025-04-04/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-account/2025-04-04/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-account/2025-04-04/waiters-2.json
+/usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-analytics/2018-05-10/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-analytics/2018-05-10/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-analytics/2018-05-10/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-analytics/2018-05-10/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-benefits/2018-05-10/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-benefits/2018-05-10/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/partnercentral-benefits/2018-05-10/service-2.json.gz

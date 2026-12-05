@@ -3,12 +3,12 @@ require 'package'
 class Pnpm < Package
   description 'Fast, disk space efficient package manager'
   homepage 'https://pnpm.io/'
-  version '12.26.0'
+  version '12.27.0'
   license 'MIT'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/pnpm/pnpm/releases/download/v#{version}/pnpm-linux-x64.tar.gz"
-  source_sha256 '1b27412c9d86763b5722a6e563c34f894e9ddcfa8f613d8778a476633b4e4402'
+  source_sha256 '6b0aafd6ce9018203dc8121818f011f74a822dbc55c172f96061f67f9e0d2e0a'
 
   no_compile_needed
 

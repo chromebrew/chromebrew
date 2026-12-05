@@ -3,18 +3,18 @@ require 'package'
 class Perl_mozilla_ca < Package
   description "Mozilla::CA - Mozilla's CA cert bundle in PEM format"
   homepage 'https://metacpan.org/pod/Mozilla::CA'
-  version "20261105-#{CREW_PERL_VER}"
+  version "20261204-#{CREW_PERL_VER}"
   license 'GPL2'
   compatibility 'all'
   source_url "https://cpan.metacpan.org/authors/id/L/LW/LWP/Mozilla-CA-#{version.split('-')[0]}.tar.gz"
-  source_sha256 'b29dfd05d0f0038091fab9d7a184e8e476bc24fb5de5963cd23d21d262e0be10'
+  source_sha256 'f945bd61c5188c36587981d89884f3c4d0e77f5eba759372da405eae71755966'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f9bf68cfed8868dc5844ca51e102e6938d3c66591639ace40f3de852dcfe1182',
-     armv7l: 'f9bf68cfed8868dc5844ca51e102e6938d3c66591639ace40f3de852dcfe1182',
-       i686: '37c6e5bfa1f75b80ed378a2329ce2d3a634471998310dbeaaf62c6fd849ff1fd',
-     x86_64: '9496c526be085c72d779e8bdb53e5f29ac05d32abfdc820f482e7d99430efab0'
+    aarch64: 'c7c90fdff0fbadfd59d57d104ef45e6ed869c18c08c97764aae15b204077baeb',
+     armv7l: 'c7c90fdff0fbadfd59d57d104ef45e6ed869c18c08c97764aae15b204077baeb',
+       i686: 'c930a72dfe18f9e1023c22d7214443a75677707d589c0bc3d3044c9cbb492029',
+     x86_64: '71d9116db41cb68364e93b182539347a134b3e701634d5bdd339d23fdca919c7'
   })
 
   def self.prebuild
