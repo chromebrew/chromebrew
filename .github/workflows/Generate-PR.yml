@@ -1,5 +1,5 @@
 ---
-# Version 3.2
+# Version 3.3
 name: Generate PR
 run-name: Generate PR for ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
 on:
@@ -176,12 +176,12 @@ jobs:
         arch: ${{ fromJSON(needs.gen-matrix.outputs.matrix) }}
         runner:
           - ubuntu-26.04
-          - ubuntu-26.04-arm
+          - ubuntu-24.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: i686
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: armv7l
             runner: ubuntu-26.04
     runs-on: ${{ matrix.runner }}
@@ -397,7 +397,7 @@ jobs:
             git log --oneline -10
           fi
   build-check:
-    runs-on: ubuntu-26.04-arm
+    runs-on: ubuntu-24.04-arm
     needs:
       - setup
       - get-compatibility

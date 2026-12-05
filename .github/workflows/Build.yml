@@ -1,5 +1,5 @@
 ---
-# Version 2.0
+# Version 2.1
 name: Build
 run-name: Build ${{ inputs.packages_to_build }} for ${{ inputs.build-on }} on branch ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} requested by @${{ github.actor }}
 on:
@@ -187,14 +187,14 @@ jobs:
         runner:
           - ubuntu-24.04
           - ubuntu-26.04
-          - ubuntu-26.04-arm
+          - ubuntu-24.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: x86_64
             runner: ubuntu-24.04
           - arch: i686
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: i686
             runner: ubuntu-26.04
           - arch: armv7l
