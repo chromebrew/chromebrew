@@ -1,0 +1,3 @@
+#!/bin/bash
+magic -h 2>&1
+net2ir 2>&1
