@@ -1,4 +1,4 @@
-# Total size: 2906384
+# Total size: 1308581
 /usr/local/bin/jack_control
 /usr/local/bin/jackd
 /usr/local/bin/jackdbus
@@ -36,4 +36,4 @@
 /usr/local/lib/libjackserver.so.0.1.0
 /usr/local/lib/pkgconfig/jack.pc
 /usr/local/share/dbus-1/services/org.jackaudio.service
-/usr/local/share/man/man1/jackd.1.gz
+/usr/local/share/man/man1/jackd.1.zst
