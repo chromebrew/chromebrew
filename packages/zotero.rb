@@ -3,11 +3,11 @@ require 'package'
 class Zotero < Package
   description 'Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share research.'
   homepage 'https://www.zotero.org/'
-  version '10.0.8'
+  version '10.0.10'
   license 'GPL-3'
   compatibility 'x86_64'
   source_url "https://download.zotero.org/client/release/#{version}/Zotero-#{version}_linux-x86_64.tar.xz"
-  source_sha256 'a704cfd49f5de65507910e0cada4acf72097572201b3576583f0a92a32c1032b'
+  source_sha256 '2b2fbf300b3264e62a8acb5d944696001c3ff6631934620ce5f0b9621e85354d'
 
   depends_on 'dbus_glib'
   depends_on 'gtk3'

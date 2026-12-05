@@ -3,7 +3,7 @@ require 'package'
 class Xterm < Package
   description 'The xterm program is a terminal emulator for the X Window System.'
   homepage 'https://invisible-island.net/xterm/'
-  version '412'
+  version '413'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/ThomasDickey/xterm-snapshots.git'
@@ -11,9 +11,9 @@ class Xterm < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eb14f1ea39afbde8ac804905fbd759b56ffd6d80577ce243f52ebad8cc1058e1',
-     armv7l: 'eb14f1ea39afbde8ac804905fbd759b56ffd6d80577ce243f52ebad8cc1058e1',
-     x86_64: 'ca7a0ac81a97b50f9bca5529d87a9f3469789b89f25ac3c2b1175de473cd559c'
+    aarch64: 'fef3da3166af503de64c0b1875a1168a893ee393901ce5b38e1a23ebac58a90e',
+     armv7l: 'fef3da3166af503de64c0b1875a1168a893ee393901ce5b38e1a23ebac58a90e',
+     x86_64: '9ddfdba5079e95af52e4c468f28d97f04d57600432af0f1407d2f7b3f7f85bc7'
   })
 
   depends_on 'fontconfig' => :executable
