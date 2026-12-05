@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Mpg123 < Autotools
   description 'Fast console MPEG Audio Player and decoder library.'
   homepage 'http://www.mpg123.org/'
-  version '1.33.7'
+  version '1.34.1'
   license 'GPL-2 and LGPL-2.1'
   compatibility 'all'
   source_url "https://sourceforge.net/projects/mpg123/files/mpg123/#{version}/mpg123-#{version}.tar.bz2"
-  source_sha256 '31d0e35a4ca567ec9b5ebda6c3062bb4435d6d3eacd6ef0d95cadd7854dc03ee'
+  source_sha256 'e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad'
   binary_compression 'tar.zst'
 
   binary_sha256({
