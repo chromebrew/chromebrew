@@ -1,4 +1,4 @@
-# Total size: 7533566
+# Total size: 7577986
 /usr/local/bin/spirv-as
 /usr/local/bin/spirv-cfg
 /usr/local/bin/spirv-diff
@@ -13,6 +13,7 @@
 /usr/local/include/spirv-tools/libspirv.h
 /usr/local/include/spirv-tools/libspirv.hpp
 /usr/local/include/spirv-tools/linker.hpp
+/usr/local/include/spirv-tools/linter.hpp
 /usr/local/include/spirv-tools/optimizer.hpp
 /usr/local/lib/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffConfig.cmake
 /usr/local/lib/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffTargets-release.cmake
@@ -27,14 +28,14 @@
 /usr/local/lib/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets-release.cmake
 /usr/local/lib/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets.cmake
 /usr/local/lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceConfig.cmake
-/usr/local/lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget-release.cmake
-/usr/local/lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget.cmake
+/usr/local/lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets-release.cmake
+/usr/local/lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets.cmake
 /usr/local/lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsConfig.cmake
 /usr/local/lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets-release.cmake
 /usr/local/lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets.cmake
 /usr/local/lib/cmake/SPIRV-Tools/SPIRV-ToolsConfig.cmake
-/usr/local/lib/cmake/SPIRV-Tools/SPIRV-ToolsTarget-release.cmake
-/usr/local/lib/cmake/SPIRV-Tools/SPIRV-ToolsTarget.cmake
+/usr/local/lib/cmake/SPIRV-Tools/SPIRV-ToolsTargets-release.cmake
+/usr/local/lib/cmake/SPIRV-Tools/SPIRV-ToolsTargets.cmake
 /usr/local/lib/libSPIRV-Tools-diff.so
 /usr/local/lib/libSPIRV-Tools-link.so
 /usr/local/lib/libSPIRV-Tools-lint.so
