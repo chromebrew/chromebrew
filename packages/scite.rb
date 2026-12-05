@@ -11,9 +11,9 @@ class Scite < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'edf1339562b3474095adaff12325df4bbd7c4dc39c8214d5e229ef99786eb7a4',
-     armv7l: 'edf1339562b3474095adaff12325df4bbd7c4dc39c8214d5e229ef99786eb7a4',
-     x86_64: '1be4a2e08e519481bb1f4ae050385eb98bb32e02aab53de69bdd9fcd7f6f0397'
+    aarch64: 'a60411ce3a71236b80439c36d2cc1266025f05d98c1a2de50b0c0c2f241cb74f',
+     armv7l: 'a60411ce3a71236b80439c36d2cc1266025f05d98c1a2de50b0c0c2f241cb74f',
+     x86_64: 'da87c5995852c87e7baa4b506b2bdf39645c5dcec5f08c576b26f914ba1b3625'
   })
 
   depends_on 'at_spi2_core' => :library
