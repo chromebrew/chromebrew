@@ -11,9 +11,9 @@ class Vte < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ba9134e990b090055263edd81938b8f4b8a359732208e6b93d27710d01f19964',
-     armv7l: 'ba9134e990b090055263edd81938b8f4b8a359732208e6b93d27710d01f19964',
-     x86_64: '29a82c1ebd026a11ce051a295f354ebc3157aa6101c8a102e45f80ed592586e5'
+    aarch64: '55fd8ea0eae0e5b1e26bd9aaa91f2d5487c21af0fb351c283d3800bbfed591b4',
+     armv7l: '55fd8ea0eae0e5b1e26bd9aaa91f2d5487c21af0fb351c283d3800bbfed591b4',
+     x86_64: '3fa14786fd609e3ba3d61776acd43fe11d6d13ea7414579f3acdb996577bafa3'
   })
 
   depends_on 'at_spi2_core' => :library
