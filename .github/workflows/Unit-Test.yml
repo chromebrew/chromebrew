@@ -1,5 +1,5 @@
 ---
-# Version 2.5
+# Version 2.6
 name: Unit Tests
 on:
   check_run:
@@ -159,14 +159,14 @@ jobs:
         runner:
           - ubuntu-24.04
           - ubuntu-26.04
-          - ubuntu-26.04-arm
+          - ubuntu-24.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: x86_64
             runner: ubuntu-24.04
           - arch: i686
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: i686
             runner: ubuntu-26.04
           - arch: armv7l

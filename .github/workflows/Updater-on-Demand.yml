@@ -1,5 +1,5 @@
 ---
-# Version 1.8
+# Version 1.9
 name: Generate Updates PRs on Demand
 run-name: Generating Updates PRs on Demand using ${{ inputs.version_cmd_input }}
 on:
@@ -46,7 +46,7 @@ jobs:
           git config user.email "${{ github.actor }}@users.noreply.github.com"
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '4.0.6'
+          ruby-version: '4.0.10'
       - name: Install bin/crew gem dependencies
         run: |
           # Install required gems.
@@ -56,7 +56,7 @@ jobs:
               install_gem=0
               # Check to see if the gem is recorded as installed AND if there are
               # gem contents before assuming that the gem is installed.
-              if gem list --no-update-sources -l -e "$g" 2>/dev/null | grep -q "$g"; then
+              if grep -q "$g" < <(gem list --no-update-sources -l -e "$g" 2>/dev/null); then
                 :
               else
                 install_gem=1

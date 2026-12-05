@@ -1,5 +1,5 @@
 ---
-# Version 1.4
+# Version 1.5
 name: No-Compile-Needed
 run-name: Generate No-Compile-Needed PR for ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
 on:
@@ -159,12 +159,12 @@ jobs:
         arch: [i686, x86_64, armv7l]
         runner:
           - ubuntu-26.04
-          - ubuntu-26.04-arm
+          - ubuntu-24.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: i686
-            runner: ubuntu-26.04-arm
+            runner: ubuntu-24.04-arm
           - arch: armv7l
             runner: ubuntu-26.04
     runs-on: ${{ matrix.runner }}
