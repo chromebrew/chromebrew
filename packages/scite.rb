@@ -3,11 +3,11 @@ require 'package'
 class Scite < Package
   description 'A free source code editing component for Win32, GTK+, and OS X'
   homepage 'https://www.scintilla.org/'
-  version '5.6.9'
+  version '5.7.0'
   license 'HPND and MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.scintilla.org/scite#{version.gsub('.', '')}.tgz"
-  source_sha256 '34ceb63e91c3e895f364c3a6afa46fa3d21fc21af40644c23172fdff30b23acc'
+  source_sha256 'ef6b263c262912f8fd58cca3d5b9affe5ed45c73625a80d12c8aa934757ad24f'
   binary_compression 'tar.zst'
 
   binary_sha256({
