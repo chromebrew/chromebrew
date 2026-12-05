@@ -1,4 +1,4 @@
-# Total size: 190411623
+# Total size: 160972112
 /usr/local/bin/glslang
 /usr/local/bin/glslangValidator
 /usr/local/bin/glslc
@@ -35,6 +35,7 @@
 /usr/local/include/spirv-tools/libspirv.h
 /usr/local/include/spirv-tools/libspirv.hpp
 /usr/local/include/spirv-tools/linker.hpp
+/usr/local/include/spirv-tools/linter.hpp
 /usr/local/include/spirv-tools/optimizer.hpp
 /usr/local/lib64/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffConfig.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffTargets-release.cmake
@@ -49,14 +50,14 @@
 /usr/local/lib64/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets-release.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceConfig.cmake
-/usr/local/lib64/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget-release.cmake
-/usr/local/lib64/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget.cmake
+/usr/local/lib64/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets-release.cmake
+/usr/local/lib64/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsConfig.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets-release.cmake
 /usr/local/lib64/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets.cmake
 /usr/local/lib64/cmake/SPIRV-Tools/SPIRV-ToolsConfig.cmake
-/usr/local/lib64/cmake/SPIRV-Tools/SPIRV-ToolsTarget-release.cmake
-/usr/local/lib64/cmake/SPIRV-Tools/SPIRV-ToolsTarget.cmake
+/usr/local/lib64/cmake/SPIRV-Tools/SPIRV-ToolsTargets-release.cmake
+/usr/local/lib64/cmake/SPIRV-Tools/SPIRV-ToolsTargets.cmake
 /usr/local/lib64/cmake/glslang/glslang-config-version.cmake
 /usr/local/lib64/cmake/glslang/glslang-config.cmake
 /usr/local/lib64/cmake/glslang/glslang-targets-release.cmake
@@ -70,13 +71,13 @@
 /usr/local/lib64/libSPIRV-Tools.a
 /usr/local/lib64/libSPIRV.so
 /usr/local/lib64/libSPIRV.so.16
-/usr/local/lib64/libSPIRV.so.16.6.0
+/usr/local/lib64/libSPIRV.so.16.7.0
 /usr/local/lib64/libglslang-default-resource-limits.so
 /usr/local/lib64/libglslang-default-resource-limits.so.16
-/usr/local/lib64/libglslang-default-resource-limits.so.16.6.0
+/usr/local/lib64/libglslang-default-resource-limits.so.16.7.0
 /usr/local/lib64/libglslang.so
 /usr/local/lib64/libglslang.so.16
-/usr/local/lib64/libglslang.so.16.6.0
+/usr/local/lib64/libglslang.so.16.7.0
 /usr/local/lib64/libshaderc.a
 /usr/local/lib64/libshaderc_combined.a
 /usr/local/lib64/libshaderc_shared.so

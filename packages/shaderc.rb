@@ -14,9 +14,9 @@ class Shaderc < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6578ff90fa9d693b6b875245bca7bb19defa0fda969ad0efdcb0cb325ac13b25',
-     armv7l: '6578ff90fa9d693b6b875245bca7bb19defa0fda969ad0efdcb0cb325ac13b25',
-     x86_64: 'eada61a82bc79603b70a2500b9b1188bdc2ff9e875cdf7a867a811692cb27ef8'
+    aarch64: '0785fdcc091704041077cea9bbb118a2cfb56f014b03b8bb6e1eb7108dfdf3d6',
+     armv7l: '0785fdcc091704041077cea9bbb118a2cfb56f014b03b8bb6e1eb7108dfdf3d6',
+     x86_64: '383244f0d3b70ac89c9b8866b22bd7f44672b3326dee962ecb4a1902ae6137f0'
   })
 
   depends_on 'gcc_lib' => :library
