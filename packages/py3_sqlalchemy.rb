@@ -16,8 +16,8 @@ class Py3_sqlalchemy < Pip
      x86_64: 'a39173b4fd4272111398382924441edbda1e8dfe65ae8b737e86631b69e0b96c'
   })
 
-  depends_on 'glibc' => :library
-  depends_on 'glibc_lib' => :library
+  depends_on 'glibc' => :build
+  depends_on 'glibc_lib' => :build
   depends_on 'python3' => :logical
 
   no_source_build
