@@ -54,7 +54,7 @@ jobs:
           token: ${{ steps.get_workflow_token.outputs.token }}
           owner: ${{ github.repository_owner }}
       - name: Run approval check
-        uses: hayawata3626/team-approval-checker@v2.0.0
+        uses: hayawata3626/team-approval-checker@v2.1.0
         with:
           conditions:
             '[{"team": "active", "minimumCount": 1}]'

@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Libdeflate < CMake
   description 'Heavily optimized library for DEFLATE compression and decompression'
   homepage 'https://github.com/ebiggers/libdeflate/'
-  version '1.26'
+  version '1.27'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/ebiggers/libdeflate.git'
@@ -11,10 +11,10 @@ class Libdeflate < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '09f4ba09ee4140b65bffede9d32abede0688a71b2b5eb818fd95579036ed0d7d',
-     armv7l: '09f4ba09ee4140b65bffede9d32abede0688a71b2b5eb818fd95579036ed0d7d',
-       i686: '1dc88235b7c2923bb463d9345ead40114c67ae253fb17a504d5f0012e13980b2',
-     x86_64: 'acc4b438a35a797fe58c128755b3b10e0f2e34c512098eb18b9e9019003b2dd4'
+    aarch64: 'ad58d4ea97433bed9b7cd53f75809bb77bb0a710d8da6fe9850b6071f279d513',
+     armv7l: 'ad58d4ea97433bed9b7cd53f75809bb77bb0a710d8da6fe9850b6071f279d513',
+       i686: 'ad79f3c57ca32944967fa675759b3bc0d7f2270d150967d4dd0e26595993ce61',
+     x86_64: 'd1aa3cd4aefda31419d80bb8a5b1afd139bcf12b67762941ce2fef9ce0c9582b'
   })
 
   depends_on 'glibc' => :library
