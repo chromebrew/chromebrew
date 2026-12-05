@@ -84,8 +84,8 @@ class Command
       EOT
     when 'prop'
       puts <<~EOT
-        Explain the purpose of various package boolean properties.
-        Usage: crew prop <property>
+        Explain the purpose of various package boolean properties, and give a property of a package if specified.
+        Usage: crew prop <property> <name>
         Available properties: #{Package.available_boolean_properties.join(', ')}
       EOT
     when 'reinstall'
