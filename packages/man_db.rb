@@ -3,28 +3,32 @@ require 'package'
 class Man_db < Package
   description 'mandb is used to initialize or manually update index database caches that are usually maintained by man.'
   homepage 'https://man-db.nongnu.org/'
-  version '2.13.1-2'
+  version '2.13.3'
   license 'GPL-3'
   compatibility 'all'
-  source_url "https://download.savannah.gnu.org/releases/man-db/man-db-#{version.split('-').first}.tar.xz"
-  source_sha256 '8afebb6f7eb6bb8542929458841f5c7e6f240e30c86358c1fbcefbea076c87d9'
+  source_url 'https://gitlab.com/man-db/man-db.git'
+  git_hashtag version
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5f9759c170629554b82425a440984bee6bbf95b00dedd08e7bebfcae8fb00747',
-     armv7l: '5f9759c170629554b82425a440984bee6bbf95b00dedd08e7bebfcae8fb00747',
-       i686: '4e251b2f85b4270f318d855f4f12e59753daee21f876d0ea186a497e33b51cb1',
-     x86_64: 'bd60a033eeb940d61e1a478aeb7617e649565e50251efbda5d327cb824d60d87'
+    aarch64: '48279f19e159f5f1126214f6d4bb543395f4cc2ce2c5e8368152176b638cb1fa',
+     armv7l: '48279f19e159f5f1126214f6d4bb543395f4cc2ce2c5e8368152176b638cb1fa',
+       i686: '48d1405ed1261ec16cb7127375ef5f1c8919ad14828c713547fd87ee06a8ad3c',
+     x86_64: '7092164ce3ce62dc8a46b0f0e9bc94a17405a112fd74a9b4a1f6507d3cc02470'
   })
 
   no_fhs
 
-  depends_on 'gcc_lib' # R
+  depends_on 'gcc_lib' => :library
   depends_on 'gdbm' => :library
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'groff' => :logical
+  depends_on 'libpipeline' => :executable
   depends_on 'libpipeline' => :library
   depends_on 'libseccomp' => :library
+  depends_on 'wget2' => :build
+  depends_on 'zlib' => :executable
   depends_on 'zlib' => :library
 
   def self.patch
@@ -38,7 +42,8 @@ class Man_db < Package
     # we can't write to /usr/lib/tmpfiles.d
     # we can't create the user 'man'
     # the pager is not at the default location
-    year2038 = ARCH == 'x86_64' ? '' : ' --disable-year2038'
+    system './bootstrap'
+    year2038 = ARCH.eql?('x86_64') ? '' : ' --disable-year2038'
     options = CREW_CONFIGURE_OPTIONS + year2038
     system "./configure #{options} \
       --disable-cache-owner \
@@ -62,8 +67,11 @@ class Man_db < Package
   end
 
   def self.postinstall
-    puts "Starting backgrounded mandb cache rebuild. This will be logged to #{CREW_PREFIX}/var/log/man-db-rebuild.log.".yellow
-    puts '(Errors from this can either be ignored or reported upstream to the relevant package maintainers.)'.yellow
+    ExitMessage.add <<~EOM
+
+      Starting backgrounded mandb cache rebuild. This will be logged to #{CREW_PREFIX}/var/log/man-db-rebuild.log.
+      (Errors from this can either be ignored or reported upstream to the relevant package maintainers.)
+    EOM
     # See https://gitlab.com/man-db/man-db/-/issues/4
     # Also https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1003089
     FileUtils.mkdir_p "#{CREW_PREFIX}/var/log"

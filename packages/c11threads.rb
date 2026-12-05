@@ -17,13 +17,15 @@ class C11threads < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '222deff81600390a763f62ddab5793947810464e713a4747f65935076e8a78bd',
-     armv7l: '222deff81600390a763f62ddab5793947810464e713a4747f65935076e8a78bd',
-       i686: '97f73194b454290dbe96d203c343b3ae122f2a1b8a10854e10835fb35f893145',
-     x86_64: '940583a703a900893295ff1b0217b5837218250a7957ed415022eb5cf04af487'
+    aarch64: '93d6d65b51eb3f7dc853f1405dcf6196409fc70698596f535b8187a10a572d1b',
+     armv7l: '93d6d65b51eb3f7dc853f1405dcf6196409fc70698596f535b8187a10a572d1b',
+       i686: 'cf894fbde234352b98b1791ad13459427ec6c5ea552fb602d81193cfc0dc92aa',
+     x86_64: '357af27ddebdf1566d0bb64e59a2c60d507b13ab32919dc8c7f4281fcc2c904a'
   })
 
   def self.install
+    # Fix error: weak declaration of 'thrd_exit' must be public.
+    system "sed -i 's,static C11THREADS_INLINE void thrd_exit,public C11THREADS_INLINE void thrd_exit,' c11threads.h"
     FileUtils.install 'c11threads.h', "#{CREW_DEST_PREFIX}/include/threads.h", mode: 0o644
   end
 end
