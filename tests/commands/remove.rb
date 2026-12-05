@@ -27,43 +27,44 @@ class RemoveCommandTest < Minitest::Test
     expected_output = "zstd_static: /usr/local/bin/zstd\n\nzstd removed!\n"
     assert_output expected_output, nil do
       Command.remove(Package.load_package('zstd.rb'), force: true)
+      # We did just remove an essential package, so let's reinstall that now before it causes any issues.
+      system 'crew install zstd', %i[out err] => File::NULL
     end
-    # We did just remove an essential package, so let's reinstall that now before it causes any issues.
-    system 'crew install zstd', %i[out err] => File::NULL
   end
 
   def test_remove_package_with_essential_file
-    essential_file = File.join(CREW_LIB_PREFIX, 'libstdc++.so.6')
-    puts "Testing the removal of package gcc_build. This should succeed, but essential file #{essential_file} should not be removed."
+    essential_file = File.join(CREW_LIB_PREFIX, 'libtinfo.so.6')
+    puts "Testing the removal of package libtinfo. This should succeed, but essential file #{essential_file} should not be removed."
 
-    system 'crew install gcc_build', %i[out err] => File::NULL
-    capture_io { Command.remove(Package.load_package('gcc_build.rb')) }
+    capture_io do
+      system 'crew install libtinfo', %i[out err] => File::NULL
+      Command.remove(Package.load_package('libtinfo.rb'))
+    end
     assert File.file?(essential_file), nil
   end
 
   def test_remove_normal_package
-    puts 'Testing the removal of normal package xxd_standalone. This should succeed.'
+    puts 'Testing the removal of normal package libaec. This should succeed.'
 
-    expected_output = "xxd_standalone removed!\n"
+    expected_output = "libaec removed!\n"
     assert_output expected_output, nil do
-      system 'crew install xxd_standalone', %i[out err] => File::NULL
-      Command.remove(Package.load_package('xxd_standalone.rb'))
+      system 'crew install libaec', %i[out err] => File::NULL
+      Command.remove(Package.load_package('libaec.rb'))
     end
   end
 
   def test_verbosely_remove_normal_package
-    puts 'Testing the verbose removal of normal package xxd_standalone. This should succeed.'
+    puts 'Testing the verbose removal of normal package b64. This should succeed.'
 
     expected_output = <<~EOT
       Checking for conflicts with files from installed packages...
-      Removing file #{CREW_PREFIX}/bin/xxd
-      Removing file #{CREW_PREFIX}/share/man/man1/xxd.1.zst
-      Removing package xxd_standalone from device.json
-      xxd_standalone removed!
+      Removing file #{CREW_PREFIX}/bin/b64
+      Removing package b64 from device.json
+      b64 removed!
     EOT
     assert_output expected_output, nil do
-      system 'crew install xxd_standalone', %i[out err] => File::NULL
-      Command.remove(Package.load_package('xxd_standalone.rb'), verbose: true)
+      system 'crew install b64', %i[out err] => File::NULL
+      Command.remove(Package.load_package('b64.rb'), verbose: true)
     end
   end
 end
