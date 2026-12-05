@@ -3,12 +3,12 @@ require 'package'
 class Copilot < Package
   description 'AI coding assistant that helps you write code faster and with less effort.'
   homepage 'https://github.com/github/copilot-cli'
-  version '1.0.119'
+  version '1.0.121'
   license 'GitHub Copilot CLI License'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/github/copilot-cli/releases/download/v#{version}/copilot-linux-x64.tar.gz"
-  source_sha256 '196e9265e0cc37308c99b9286244833bdc82db572284595b2ff08969fa745fce'
+  source_sha256 '27a269d41bd5436a1cca1f8763cedc957c52e5cf185999374a9f679114a0f267'
 
   depends_on 'nodebrew' # R
 
