@@ -1,0 +1,3 @@
+#!/bin/bash
+jack_control -h 2>&1 | head
+jackd -V
