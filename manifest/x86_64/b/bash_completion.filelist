@@ -1,4 +1,4 @@
-# Total size: 1044047
+# Total size: 1051038
 /usr/local/etc/profile.d/bash_completion.sh
 /usr/local/share/bash-completion/bash_completion
 /usr/local/share/bash-completion/completions-core/2to3.bash
@@ -800,6 +800,8 @@
 /usr/local/share/bash-completion/completions-fallback/asdf.bash
 /usr/local/share/bash-completion/completions-fallback/atlas.bash
 /usr/local/share/bash-completion/completions-fallback/atmos.bash
+/usr/local/share/bash-completion/completions-fallback/awless.bash
+/usr/local/share/bash-completion/completions-fallback/aws.bash
 /usr/local/share/bash-completion/completions-fallback/bao.bash
 /usr/local/share/bash-completion/completions-fallback/bashbot.bash
 /usr/local/share/bash-completion/completions-fallback/black.bash
@@ -851,6 +853,7 @@
 /usr/local/share/bash-completion/completions-fallback/dlv.bash
 /usr/local/share/bash-completion/completions-fallback/dmesg.bash
 /usr/local/share/bash-completion/completions-fallback/docker.bash
+/usr/local/share/bash-completion/completions-fallback/dockerfmt.bash
 /usr/local/share/bash-completion/completions-fallback/dpkg-deb.bash
 /usr/local/share/bash-completion/completions-fallback/dpkg-query.bash
 /usr/local/share/bash-completion/completions-fallback/dpkg-source.bash
@@ -866,6 +869,7 @@
 /usr/local/share/bash-completion/completions-fallback/etcdutl.bash
 /usr/local/share/bash-completion/completions-fallback/flamegraph.bash
 /usr/local/share/bash-completion/completions-fallback/flask.bash
+/usr/local/share/bash-completion/completions-fallback/flutter.bash
 /usr/local/share/bash-completion/completions-fallback/flux.bash
 /usr/local/share/bash-completion/completions-fallback/furyctl.bash
 /usr/local/share/bash-completion/completions-fallback/fx.bash
@@ -885,6 +889,7 @@
 /usr/local/share/bash-completion/completions-fallback/glen.bash
 /usr/local/share/bash-completion/completions-fallback/glow.bash
 /usr/local/share/bash-completion/completions-fallback/go-licenses.bash
+/usr/local/share/bash-completion/completions-fallback/go.bash
 /usr/local/share/bash-completion/completions-fallback/golangci-lint.bash
 /usr/local/share/bash-completion/completions-fallback/gomarklint.bash
 /usr/local/share/bash-completion/completions-fallback/gopass.bash
@@ -896,6 +901,8 @@
 /usr/local/share/bash-completion/completions-fallback/hd.bash
 /usr/local/share/bash-completion/completions-fallback/helm.bash
 /usr/local/share/bash-completion/completions-fallback/helmfile.bash
+/usr/local/share/bash-completion/completions-fallback/herdr.bash
+/usr/local/share/bash-completion/completions-fallback/hermes.bash
 /usr/local/share/bash-completion/completions-fallback/hexdump.bash
 /usr/local/share/bash-completion/completions-fallback/hostctl.bash
 /usr/local/share/bash-completion/completions-fallback/httpx.bash
@@ -981,7 +988,9 @@
 /usr/local/share/bash-completion/completions-fallback/nfpm.bash
 /usr/local/share/bash-completion/completions-fallback/ngrok.bash
 /usr/local/share/bash-completion/completions-fallback/nmcli.bash
+/usr/local/share/bash-completion/completions-fallback/node.bash
 /usr/local/share/bash-completion/completions-fallback/nomad.bash
+/usr/local/share/bash-completion/completions-fallback/nono.bash
 /usr/local/share/bash-completion/completions-fallback/notation.bash
 /usr/local/share/bash-completion/completions-fallback/nova.bash
 /usr/local/share/bash-completion/completions-fallback/nox.bash
@@ -996,14 +1005,19 @@
 /usr/local/share/bash-completion/completions-fallback/oras.bash
 /usr/local/share/bash-completion/completions-fallback/ory.bash
 /usr/local/share/bash-completion/completions-fallback/packer.bash
+/usr/local/share/bash-completion/completions-fallback/pandoc.bash
+/usr/local/share/bash-completion/completions-fallback/pass-cli.bash
+/usr/local/share/bash-completion/completions-fallback/pew.bash
 /usr/local/share/bash-completion/completions-fallback/pip.bash
 /usr/local/share/bash-completion/completions-fallback/pip3.bash
 /usr/local/share/bash-completion/completions-fallback/pipenv.bash
+/usr/local/share/bash-completion/completions-fallback/pipx.bash
 /usr/local/share/bash-completion/completions-fallback/pitchfork.bash
 /usr/local/share/bash-completion/completions-fallback/pluto.bash
 /usr/local/share/bash-completion/completions-fallback/pnpm.bash
 /usr/local/share/bash-completion/completions-fallback/polygon-edge.bash
 /usr/local/share/bash-completion/completions-fallback/popeye.bash
+/usr/local/share/bash-completion/completions-fallback/prek.bash
 /usr/local/share/bash-completion/completions-fallback/pulumi.bash
 /usr/local/share/bash-completion/completions-fallback/px.bash
 /usr/local/share/bash-completion/completions-fallback/qrpc.bash
@@ -1024,6 +1038,7 @@
 /usr/local/share/bash-completion/completions-fallback/runuser.bash
 /usr/local/share/bash-completion/completions-fallback/rustic.bash
 /usr/local/share/bash-completion/completions-fallback/rustup.bash
+/usr/local/share/bash-completion/completions-fallback/sbx.bash
 /usr/local/share/bash-completion/completions-fallback/secret-tool.bash
 /usr/local/share/bash-completion/completions-fallback/sentry-cli.bash
 /usr/local/share/bash-completion/completions-fallback/shtab.bash
@@ -1045,11 +1060,13 @@
 /usr/local/share/bash-completion/completions-fallback/svn.bash
 /usr/local/share/bash-completion/completions-fallback/svnadmin.bash
 /usr/local/share/bash-completion/completions-fallback/svnlook.bash
+/usr/local/share/bash-completion/completions-fallback/svu.bash
 /usr/local/share/bash-completion/completions-fallback/syft.bash
 /usr/local/share/bash-completion/completions-fallback/syncthing.bash
 /usr/local/share/bash-completion/completions-fallback/talhelper.bash
 /usr/local/share/bash-completion/completions-fallback/tanzu-core.bash
 /usr/local/share/bash-completion/completions-fallback/tanzu.bash
+/usr/local/share/bash-completion/completions-fallback/taplo.bash
 /usr/local/share/bash-completion/completions-fallback/task.bash
 /usr/local/share/bash-completion/completions-fallback/tctl.bash
 /usr/local/share/bash-completion/completions-fallback/tendermint.bash
@@ -1063,6 +1080,7 @@
 /usr/local/share/bash-completion/completions-fallback/todoist.bash
 /usr/local/share/bash-completion/completions-fallback/tofu.bash
 /usr/local/share/bash-completion/completions-fallback/tokio-console.bash
+/usr/local/share/bash-completion/completions-fallback/topgrade.bash
 /usr/local/share/bash-completion/completions-fallback/tox.bash
 /usr/local/share/bash-completion/completions-fallback/trash-empty.bash
 /usr/local/share/bash-completion/completions-fallback/trash-list.bash
@@ -1090,6 +1108,7 @@
 /usr/local/share/bash-completion/completions-fallback/waydroid.bash
 /usr/local/share/bash-completion/completions-fallback/write.bash
 /usr/local/share/bash-completion/completions-fallback/xc.bash
+/usr/local/share/bash-completion/completions-fallback/xh.bash
 /usr/local/share/bash-completion/completions-fallback/xm.bash
 /usr/local/share/bash-completion/completions-fallback/yq.bash
 /usr/local/share/bash-completion/completions-fallback/ytt.bash
@@ -1097,6 +1116,7 @@
 /usr/local/share/bash-completion/completions-fallback/zarf.bash
 /usr/local/share/bash-completion/completions-fallback/zed.bash
 /usr/local/share/bash-completion/completions-fallback/zitadel.bash
+/usr/local/share/bash-completion/completions-fallback/zizmor.bash
 /usr/local/share/bash-completion/completions-fallback/zola.bash
 /usr/local/share/bash-completion/completions/README.md
 /usr/local/share/bash-completion/helpers-core/make-extract-targets.awk
