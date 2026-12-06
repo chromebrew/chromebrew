@@ -187,7 +187,7 @@
     "name": "aliyun_cli",
     "description": "Alibaba Cloud CLI",
     "homepage": "https://www.alibabacloud.com/help/en/cli/",
-    "version": "3.5.4",
+    "version": "3.6.0",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -259,7 +259,7 @@
     "name": "android_sdk_tools",
     "description": "Android SDK Command-Line Tools",
     "homepage": "https://developer.android.com/studio",
-    "version": "16111833",
+    "version": "17093898",
     "license": "Apache-2.0",
     "compatibility": "x86_64"
   },
@@ -283,7 +283,7 @@
     "name": "ansible",
     "description": "Ansible is a radically simple IT automation engine that automates cloud provisioning, configuration management, application deployment, intra-service orchestration, and many other IT needs.",
     "homepage": "https://www.ansible.com/",
-    "version": "15.0.0",
+    "version": "15.1.0",
     "license": "GPL-3",
     "compatibility": "all"
   },
@@ -627,7 +627,7 @@
     "name": "atuin",
     "description": "Sync, search and backup shell history.",
     "homepage": "https://atuin.sh/",
-    "version": "18.25.1",
+    "version": "18.26.0",
     "license": "MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -851,7 +851,7 @@
     "name": "balena_etcher",
     "description": "Flash OS images to SD cards & USB drives, safely and easily.",
     "homepage": "https://etcher.balena.io",
-    "version": "2.1.9",
+    "version": "2.1.10",
     "license": "Apache-2.0",
     "compatibility": "x86_64"
   },
@@ -909,7 +909,7 @@
     "homepage": "https://github.com/sharkdp/bat",
     "version": "0.27.0",
     "license": "Apache-2.0, MIT",
-    "compatibility": "aarch64 armv7l x86_64"
+    "compatibility": "all"
   },
   {
     "name": "bats",
@@ -971,7 +971,7 @@
     "name": "bearly",
     "description": "Bearly makes you 10x faster by adding state of the art AI to your workflow.",
     "homepage": "https://bearly.ai/",
-    "version": "5.2.13",
+    "version": "5.2.14",
     "license": "Unknown",
     "compatibility": "x86_64"
   },
@@ -1451,7 +1451,7 @@
     "name": "ccache",
     "description": "Compiler cache that speeds up recompilation by caching previous compilations",
     "homepage": "https://ccache.dev/",
-    "version": "4.14.3",
+    "version": "4.14.4",
     "license": "GPL-3 and LGPL-3",
     "compatibility": "all"
   },
@@ -1755,7 +1755,7 @@
     "name": "clojure",
     "description": "Clojure is a robust, practical, and fast programming language with a set of useful features that together form a simple, coherent, and powerful tool.",
     "homepage": "https://clojure.org/",
-    "version": "1.12.7",
+    "version": "1.12.8",
     "license": "EPL-1.0, Apache-2.0 and BSD",
     "compatibility": "all"
   },
@@ -1819,7 +1819,7 @@
     "name": "cmocka",
     "description": "Elegant unit testing framework for C with support for mock objects",
     "homepage": "https://cmocka.org/",
-    "version": "2.0.2",
+    "version": "2.0.4",
     "license": "Apache-2.0",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -1867,7 +1867,7 @@
     "name": "codex",
     "description": "Lightweight coding agent that runs in your terminal",
     "homepage": "https://github.com/openai/codex",
-    "version": "0.172.0",
+    "version": "0.174.0",
     "license": "Apache-2.0",
     "compatibility": "x86_64"
   },
@@ -1995,7 +1995,7 @@
     "name": "copilot",
     "description": "AI coding assistant that helps you write code faster and with less effort.",
     "homepage": "https://github.com/github/copilot-cli",
-    "version": "1.0.117",
+    "version": "1.0.121",
     "license": "GitHub Copilot CLI License",
     "compatibility": "x86_64"
   },
@@ -2267,7 +2267,7 @@
     "name": "cursor",
     "description": "The AI Code Editor",
     "homepage": "https://www.cursor.com/",
-    "version": "3.28.5",
+    "version": "3.32.10",
     "license": "Cursor EULA",
     "compatibility": "x86_64"
   },
@@ -2323,7 +2323,7 @@
     "name": "dart",
     "description": "The Dart SDK is a set of tools and libraries for the Dart programming language.  You can find information about Dart online at dartlang.org.",
     "homepage": "https://dart.dev",
-    "version": "3.14.1",
+    "version": "3.14.2",
     "license": "BSD-3",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -2355,7 +2355,7 @@
     "name": "dbeaver",
     "description": "Free Universal Database Tool",
     "homepage": "https://dbeaver.io",
-    "version": "26.2.5.2",
+    "version": "26.3.0",
     "license": "Apache-2.0",
     "compatibility": "x86_64"
   },
@@ -2363,7 +2363,7 @@
     "name": "dbus",
     "description": "D-Bus is a message bus system, a simple way for applications to talk to one another.",
     "homepage": "https://www.freedesktop.org/wiki/Software/dbus/",
-    "version": "1.16.2",
+    "version": "1.16.4",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -2467,7 +2467,7 @@
     "name": "desktop_file_utils",
     "description": "contains a few command line utilities for working with desktop entries",
     "homepage": "https://www.freedesktop.org/wiki/Software/desktop-file-utils/",
-    "version": "0.28",
+    "version": "0.29",
     "license": "GPL-2+",
     "compatibility": "all"
   },
@@ -2787,9 +2787,9 @@
     "name": "duplicity",
     "description": "Duplicity backs directories by producing encrypted tar-format volumes and uploading them to a remote or local file server.",
     "homepage": "http://duplicity.nongnu.org/",
-    "version": "0.8.20",
-    "license": "GPL-3",
-    "compatibility": "all"
+    "version": "3.2.2",
+    "license": "GPL-2.0+",
+    "compatibility": "aarch64 armv7l x86_64"
   },
   {
     "name": "dust",
@@ -3035,7 +3035,7 @@
     "name": "eudev",
     "description": "Gentoo standalone udev",
     "homepage": "https://wiki.gentoo.org/wiki/Project:Eudev",
-    "version": "3.3.0",
+    "version": "3.3.1",
     "license": "LGPL-2.1, MIT and GPL-2",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -3043,7 +3043,7 @@
     "name": "eudev_header",
     "description": "Gentoo standalone udev libudev.h for util_linux build.",
     "homepage": "https://wiki.gentoo.org/wiki/Project:Eudev",
-    "version": "3.3.0",
+    "version": "3.3.1",
     "license": "LGPL-2.1, MIT and GPL-2",
     "compatibility": "all"
   },
@@ -3123,7 +3123,7 @@
     "name": "expat",
     "description": "James Clark's Expat XML parser library in C.",
     "homepage": "https://github.com/libexpat/libexpat",
-    "version": "2.10.0",
+    "version": "2.11.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -3355,7 +3355,7 @@
     "name": "firefox",
     "description": "Mozilla Firefox (or simply Firefox) is a free and open-source web browser",
     "homepage": "https://www.mozilla.org/en-US/firefox/",
-    "version": "161.0",
+    "version": "161.0.1",
     "license": "MPL-2.0, GPL-2 and LGPL-2.1",
     "compatibility": "x86_64"
   },
@@ -3411,7 +3411,7 @@
     "name": "flex",
     "description": "Flex (The Fast Lexical Analyzer) is a fast lexical analyser generator tool for generating programs that perform pattern-matching on text.",
     "homepage": "https://www.gnu.org/software/flex/",
-    "version": "2.6.4-2",
+    "version": "2.7.15",
     "license": "BSD",
     "compatibility": "all"
   },
@@ -3435,7 +3435,7 @@
     "name": "flutter",
     "description": "Flutter is Google's UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.",
     "homepage": "https://flutter.dev/",
-    "version": "3.50.1",
+    "version": "3.50.2",
     "license": "BSD-3",
     "compatibility": "x86_64"
   },
@@ -3795,7 +3795,7 @@
     "name": "freellmapi",
     "description": "Aggregate free tiers from dozens of LLM providers",
     "homepage": "https://freellmapi.co/",
-    "version": "0.16.53",
+    "version": "0.16.66",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -3803,7 +3803,7 @@
     "name": "freerdp",
     "description": "FreeRDP is a free implementation of the Remote Desktop Protocol.",
     "homepage": "https://www.freerdp.com/",
-    "version": "3.33.1",
+    "version": "3.34.1",
     "license": "Apache-2.0",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -3811,7 +3811,7 @@
     "name": "freetds",
     "description": "FreeTDS is a set of libraries for Unix and Linux that allows your programs to natively talk to Microsoft SQL Server and Sybase databases.",
     "homepage": "https://www.freetds.org/",
-    "version": "1.5.22",
+    "version": "1.6",
     "license": "GPL-2",
     "compatibility": "all"
   },
@@ -3827,7 +3827,7 @@
     "name": "freetype",
     "description": "FreeType is a freely available software library to render fonts.",
     "homepage": "https://freetype.org/",
-    "version": "2.14.3",
+    "version": "2.15.0",
     "license": "FTL or GPL-2+",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -4019,7 +4019,7 @@
     "name": "gdal",
     "description": "The Geospatial Data Abstraction Library is a translator for raster and vector geospatial data formats.",
     "homepage": "https://gdal.org/",
-    "version": "3.7.3",
+    "version": "3.13.3",
     "license": "BSD, Info-ZIP and MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -4171,7 +4171,7 @@
     "name": "get_iplayer",
     "description": "A utility for downloading TV and radio programmes from BBC iPlayer",
     "homepage": "https://github.com/get-iplayer/get_iplayer",
-    "version": "3.36",
+    "version": "3.37",
     "license": "GPL-3",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -4331,7 +4331,7 @@
     "name": "github_cli",
     "description": "Official Github CLI tool",
     "homepage": "https://cli.github.com/",
-    "version": "2.106.0",
+    "version": "2.106.1",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -4379,7 +4379,7 @@
     "name": "gjc",
     "description": "Gajae-Code (gjc) is an external coding-agent harness",
     "homepage": "https://github.com/Yeachan-Heo/gajae-code",
-    "version": "0.22.3",
+    "version": "0.22.4",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -4403,7 +4403,7 @@
     "name": "glab",
     "description": "A GitLab CLI tool bringing GitLab to your command line",
     "homepage": "https://gitlab.com/gitlab-org/cli",
-    "version": "1.132.0",
+    "version": "1.135.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -4603,7 +4603,7 @@
     "name": "glow",
     "description": "Glow is a terminal based markdown reader.",
     "homepage": "https://github.com/charmbracelet/glow",
-    "version": "3.0.0",
+    "version": "3.1.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -4619,7 +4619,7 @@
     "name": "glslang",
     "description": "OpenGL and OpenGL ES shader front end and validator",
     "homepage": "https://github.com/KhronosGroup/glslang",
-    "version": "16.6.0",
+    "version": "16.7.0",
     "license": "BSD-3, MIT, BSD-2, Apache-2.0 and NVIDIA",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -4635,7 +4635,7 @@
     "name": "gmic",
     "description": "GREYC's Magic for Image Computing: A Full-Featured Open-Source Framework for Image Processing",
     "homepage": "https://gmic.eu/",
-    "version": "4.0.7",
+    "version": "4.1.1",
     "license": "CeCILL and CeCILL-C",
     "compatibility": "x86_64"
   },
@@ -4667,7 +4667,7 @@
     "name": "gn",
     "description": "GN is a meta-build system that generates build files for Ninja.",
     "homepage": "https://gn.googlesource.com/gn/",
-    "version": "b2afae1",
+    "version": "5ba02df",
     "license": "BSD",
     "compatibility": "all"
   },
@@ -4955,7 +4955,7 @@
     "name": "google_chrome",
     "description": "Google Chrome is a fast, easy to use, and secure web browser.",
     "homepage": "https://www.google.com/chrome/",
-    "version": "158.0.8127.88",
+    "version": "158.0.8127.107",
     "license": "google-chrome",
     "compatibility": "x86_64"
   },
@@ -5115,7 +5115,7 @@
     "name": "graphicsmagick",
     "description": "GraphicsMagick is the swiss army knife of image processing.",
     "homepage": "http://www.graphicsmagick.org/",
-    "version": "1.3.49",
+    "version": "1.3.50",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -5251,7 +5251,7 @@
     "name": "gtk_doc",
     "description": "Documentation tool for public library API",
     "homepage": "https://www.gtk.org/gtk-doc/",
-    "version": "1.37.0",
+    "version": "1.37.1",
     "license": "GPL-2 and FDL-1.1",
     "compatibility": "all"
   },
@@ -5459,7 +5459,7 @@
     "name": "haproxy",
     "description": "The Reliable, High Performance TCP/HTTP Load Balancer.",
     "homepage": "https://www.haproxy.org/",
-    "version": "3.4.9",
+    "version": "3.5.0",
     "license": "GPL-2 and LGPL-2.1",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -5651,7 +5651,7 @@
     "name": "httrack",
     "description": "HTTrack is a free (GPL, libre/free software) and easy-to-use offline browser utility. It allows you to download a World Wide Web site from the Internet to a local directory, building recursively all directories, getting HTML, images, and other files from the server to your computer.",
     "homepage": "http://www.httrack.com/",
-    "version": "3.51.0",
+    "version": "3.52.0",
     "license": "GPL-3",
     "compatibility": "all"
   },
@@ -5667,7 +5667,7 @@
     "name": "hugo",
     "description": "Hugo is one of the most popular open-source static site generators.",
     "homepage": "https://gohugo.io",
-    "version": "0.170.1",
+    "version": "0.171.1",
     "license": "Apache-2.0, Unlicense, BSD, BSD-2 and MPL-2.0",
     "compatibility": "all"
   },
@@ -5723,7 +5723,7 @@
     "name": "hwdata",
     "description": "hardware identification databases",
     "homepage": "https://github.com/vcrhonek/hwdata",
-    "version": "0.413",
+    "version": "0.414",
     "license": "GPL2",
     "compatibility": "all"
   },
@@ -5739,7 +5739,7 @@
     "name": "hyperfine",
     "description": "A command-line benchmarking tool",
     "homepage": "https://github.com/sharkdp/hyperfine",
-    "version": "1.20.0",
+    "version": "2.0.0",
     "license": "Apache-2.0, MIT",
     "compatibility": "all"
   },
@@ -5950,14 +5950,6 @@
     "version": "3.22.1",
     "license": "BSD-3",
     "compatibility": "aarch64 armv7l x86_64"
-  },
-  {
-    "name": "ipfs",
-    "description": "A peer-to-peer hypermedia protocol",
-    "homepage": "https://ipfs.tech/",
-    "version": "0.4.13",
-    "license": "MIT and Apache-2.0",
-    "compatibility": "all"
   },
   {
     "name": "iproute2",
@@ -6528,6 +6520,14 @@
     "compatibility": "all"
   },
   {
+    "name": "kubo",
+    "description": "Daemon that stores and serves content-addressed data, with a CLI, HTTP Gateway, and RPC API",
+    "homepage": "https://docs.ipfs.tech/how-to/command-line-quick-start/",
+    "version": "0.43.2",
+    "license": "MIT and Apache-2.0",
+    "compatibility": "all"
+  },
+  {
     "name": "kupfer",
     "description": "a smart, quick launcher",
     "homepage": "https://kupferlauncher.github.io/",
@@ -6579,7 +6579,7 @@
     "name": "lazygit",
     "description": "A simple terminal UI for git commands",
     "homepage": "https://github.com/jesseduffield/lazygit",
-    "version": "0.66.3",
+    "version": "0.67.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -6627,7 +6627,7 @@
     "name": "lego",
     "description": "Let's Encrypt/ACME client and library written in Go",
     "homepage": "https://go-acme.github.io/lego/",
-    "version": "5.8.1",
+    "version": "5.9.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -6931,7 +6931,7 @@
     "name": "libcap_ng",
     "description": "The libcap-ng library is intended to make programming with posix capabilities much easier than the traditional libcap library.",
     "homepage": "https://people.redhat.com/sgrubb/libcap-ng/",
-    "version": "0.9.3",
+    "version": "1.0",
     "license": "LGPL-2.1",
     "compatibility": "all"
   },
@@ -6995,7 +6995,7 @@
     "name": "libclc",
     "description": "Library requirements of the OpenCL C programming language",
     "homepage": "https://libclc.llvm.org/",
-    "version": "23.1.6",
+    "version": "23.1.7",
     "license": "Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -7147,7 +7147,7 @@
     "name": "libdeflate",
     "description": "Heavily optimized library for DEFLATE compression and decompression",
     "homepage": "https://github.com/ebiggers/libdeflate/",
-    "version": "1.26",
+    "version": "1.27",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -7155,7 +7155,7 @@
     "name": "libdex",
     "description": "A library supporting Deferred Execution",
     "homepage": "https://gitlab.gnome.org/chergert/libdex",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "license": "LGPL",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -9587,7 +9587,7 @@
     "name": "linux_pam",
     "description": "Linux PAM (Pluggable Authentication Modules for Linux) project",
     "homepage": "https://github.com/linux-pam/linux-pam",
-    "version": "1.7.3",
+    "version": "1.7.4",
     "license": "BSD-3",
     "compatibility": "all"
   },
@@ -9611,7 +9611,7 @@
     "name": "live555",
     "description": "This code forms a set of C++ libraries for multimedia streaming, using open standard protocols (RTP/RTCP, RTSP, SIP).",
     "homepage": "http://www.live555.com",
-    "version": "2026.11.22",
+    "version": "2026.12.04",
     "license": "LGPL",
     "compatibility": "all"
   },
@@ -9787,7 +9787,7 @@
     "name": "llvm23_build",
     "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. The packages included are: bolt clang clang-tools-extra lld lldb compiler-rt polly",
     "homepage": "https://llvm.org/",
-    "version": "23.1.6",
+    "version": "23.1.7",
     "license": "Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT",
     "compatibility": "all"
   },
@@ -9795,7 +9795,7 @@
     "name": "llvm23_dev",
     "description": "LLVM: Everything except libLLVM & llvm-strip",
     "homepage": "https://llvm.org/",
-    "version": "23.1.6",
+    "version": "23.1.7",
     "license": "Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT",
     "compatibility": "all"
   },
@@ -9803,7 +9803,7 @@
     "name": "llvm23_lib",
     "description": "LibLLVM and llvm-strip",
     "homepage": "https://llvm.org/",
-    "version": "23.1.6",
+    "version": "23.1.7",
     "license": "Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT",
     "compatibility": "all"
   },
@@ -9827,7 +9827,7 @@
     "name": "lmdb",
     "description": "Symas Lightning Memory-Mapped Database",
     "homepage": "https://www.symas.com/mdb",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "license": "OpenLDAP Public License",
     "compatibility": "all"
   },
@@ -10131,7 +10131,7 @@
     "name": "magic",
     "description": "Magic is a venerable VLSI layout tool",
     "homepage": "http://opencircuitdesign.com/magic/",
-    "version": "8.3.517",
+    "version": "8.3.710",
     "license": "HPND-UC-export-US",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -10171,7 +10171,7 @@
     "name": "man_db",
     "description": "mandb is used to initialize or manually update index database caches that are usually maintained by man.",
     "homepage": "https://man-db.nongnu.org/",
-    "version": "2.13.1-2",
+    "version": "2.13.3",
     "license": "GPL-3",
     "compatibility": "all"
   },
@@ -10307,7 +10307,7 @@
     "name": "megatools",
     "description": "Megatools is a collection of programs for accessing Mega.nz service from a command line of your desktop or server.",
     "homepage": "https://megatools.megous.com/",
-    "version": "1.12.2.20261116",
+    "version": "1.12.3.20261204",
     "license": "GPL-2",
     "compatibility": "all"
   },
@@ -10403,7 +10403,7 @@
     "name": "mimalloc",
     "description": "General-purpose allocator with excellent performance characteristics",
     "homepage": "https://github.com/microsoft/mimalloc",
-    "version": "3.7.1",
+    "version": "3.7.2",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -10683,7 +10683,7 @@
     "name": "mpg123",
     "description": "Fast console MPEG Audio Player and decoder library.",
     "homepage": "http://www.mpg123.org/",
-    "version": "1.33.7",
+    "version": "1.34.1",
     "license": "GPL-2 and LGPL-2.1",
     "compatibility": "all"
   },
@@ -11291,7 +11291,7 @@
     "name": "neovim",
     "description": "Neovim is a refactor, and sometimes redactor, in the tradition of Vim (which itself derives from Stevie).",
     "homepage": "https://neovim.io/",
-    "version": "0.12.6",
+    "version": "0.12.7",
     "license": "Apache-2.0 and vim",
     "compatibility": "all"
   },
@@ -11547,7 +11547,7 @@
     "name": "ntfs_3g",
     "description": "NTFS-3G Safe Read/Write NTFS Driver",
     "homepage": "https://github.com/tuxera/ntfs-3g",
-    "version": "2026.11.23",
+    "version": "2026.11.30",
     "license": "GPL-2",
     "compatibility": "all"
   },
@@ -11659,7 +11659,7 @@
     "name": "ollama",
     "description": "Get up and running with large language models.",
     "homepage": "https://ollama.com/",
-    "version": "0.40.19",
+    "version": "0.40.21",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -11787,7 +11787,7 @@
     "name": "opencode",
     "description": "The open source coding agent.",
     "homepage": "https://opencode.ai/",
-    "version": "2.4.2",
+    "version": "2.4.5",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -11923,7 +11923,7 @@
     "name": "openmp",
     "description": "LLVM OpenMP Runtime Library",
     "homepage": "https://openmp.llvm.org/",
-    "version": "23.1.6",
+    "version": "23.1.7",
     "license": "Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT",
     "compatibility": "all"
   },
@@ -11971,7 +11971,7 @@
     "name": "openssl",
     "description": "The Open Source toolkit for Secure Sockets Layer and Transport Layer Security",
     "homepage": "https://openssl-library.org",
-    "version": "3.5.9",
+    "version": "3.5.10",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -11987,7 +11987,7 @@
     "name": "openvpn",
     "description": "OpenVPN is an open source VPN daemon",
     "homepage": "https://openvpn.net/",
-    "version": "2.7.9",
+    "version": "2.7.10",
     "license": "GPL-2",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -11995,7 +11995,7 @@
     "name": "openvr",
     "description": "OpenVR is an API and runtime that allows access to VR hardware from multiple vendors without requiring that applications have specific knowledge of the hardware they are targeting.",
     "homepage": "https://github.com/ValveSoftware/openvr",
-    "version": "2.15.6",
+    "version": "2.18.4",
     "license": "BSD-3",
     "compatibility": "all"
   },
@@ -12003,7 +12003,7 @@
     "name": "opera",
     "description": "Opera is a multi-platform web browser based on Chromium and developed by Opera Software.",
     "homepage": "https://www.opera.com/",
-    "version": "141.0.6089.33",
+    "version": "141.0.6089.55",
     "license": "OPERA-2018",
     "compatibility": "x86_64"
   },
@@ -12131,7 +12131,7 @@
     "name": "pango",
     "description": "Pango is a library for laying out and rendering of text, with an emphasis on internationalization.",
     "homepage": "https://www.pango.org/",
-    "version": "1.58.2",
+    "version": "1.58.3",
     "license": "LGPL-2+ and FTL",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -12179,7 +12179,7 @@
     "name": "passt",
     "description": "Plug A Simple Socket Transport",
     "homepage": "https://passt.top/passt/about/",
-    "version": "2026_10_02.cba3570",
+    "version": "2026_12_04.a39d958",
     "license": "MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -12315,7 +12315,7 @@
     "name": "pdm",
     "description": "Python Development Master (aka PDM) is a modern Python package manager with PEP 582 support.",
     "homepage": "https://pdm.fming.dev/",
-    "version": "2.29.7",
+    "version": "2.29.8",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -12323,7 +12323,7 @@
     "name": "peazip",
     "description": "Free file archiver utility to open and extract RAR, TAR and ZIP archives",
     "homepage": "https://peazip.github.io/",
-    "version": "11.4.0",
+    "version": "11.5.0",
     "license": "LGPL-3",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -12451,7 +12451,7 @@
     "name": "perl_date_manip",
     "description": "Date::Manip - Date manipulation routines",
     "homepage": "https://metacpan.org/pod/Date::Manip",
-    "version": "7.00",
+    "version": "7.01",
     "license": "GPL-1+ or Artistic",
     "compatibility": "all"
   },
@@ -12651,7 +12651,7 @@
     "name": "perl_mozilla_ca",
     "description": "Mozilla::CA - Mozilla's CA cert bundle in PEM format",
     "homepage": "https://metacpan.org/pod/Mozilla::CA",
-    "version": "20261105",
+    "version": "20261204",
     "license": "GPL2",
     "compatibility": "all"
   },
@@ -12811,7 +12811,7 @@
     "name": "perl_xml_parser",
     "description": "Perl XML::Parser - A perl module for parsing XML documents",
     "homepage": "https://metacpan.org/pod/XML::Parser",
-    "version": "2.59",
+    "version": "2.61",
     "license": "GPL-1+ or Artistic",
     "compatibility": "all"
   },
@@ -13219,7 +13219,7 @@
     "name": "pnpm",
     "description": "Fast, disk space efficient package manager",
     "homepage": "https://pnpm.io/",
-    "version": "12.24.0",
+    "version": "12.27.0",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -13267,7 +13267,7 @@
     "name": "poppler",
     "description": "Poppler is a PDF rendering library based on the xpdf-3.0 code base.",
     "homepage": "https://poppler.freedesktop.org/",
-    "version": "26.11.0",
+    "version": "26.12.0",
     "license": "GPL-2",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -13467,7 +13467,7 @@
     "name": "pupnp",
     "description": "PUPnP is the Portable SDK for UPnP devices.",
     "homepage": "https://pupnp.github.io/pupnp/",
-    "version": "22.2.5",
+    "version": "22.3.0",
     "license": "BSD-3",
     "compatibility": "all"
   },
@@ -13627,7 +13627,7 @@
     "name": "py3_azure_cli",
     "description": "Next generation multi-platform command line experience for Azure.",
     "homepage": "https://pypi.org/project/azure-cli/",
-    "version": "2.93.0",
+    "version": "2.94.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -13643,7 +13643,7 @@
     "name": "py3_bcrypt",
     "description": "Modern password hashing for your software and your servers.",
     "homepage": "https://github.com/pyca/bcrypt/",
-    "version": "5.0.0",
+    "version": "5.1.0",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -13667,7 +13667,7 @@
     "name": "py3_botocore",
     "description": "Low-level, data-driven core of boto 3.",
     "homepage": "https://github.com/boto/botocore",
-    "version": "1.44.13",
+    "version": "1.44.19",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -13787,7 +13787,7 @@
     "name": "py3_cryptography",
     "description": "Cryptography provides cryptographic recipes and primitives to Python developers.",
     "homepage": "https://cryptography.io/",
-    "version": "50.0.2",
+    "version": "51.0.1",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -13875,7 +13875,7 @@
     "name": "py3_docutils",
     "description": "Docutils is an open-source text processing system for processing plaintext documentation into useful formats, such as HTML, LaTeX, man-pages, open-document or XML.",
     "homepage": "http://docutils.sourceforge.net/",
-    "version": "0.23",
+    "version": "0.23.1",
     "license": "BSD-2, GPL-3 and public-domain",
     "compatibility": "all"
   },
@@ -13947,7 +13947,7 @@
     "name": "py3_filelock",
     "description": "FileLock implements a platform independent file lock in Python.",
     "homepage": "https://github.com/tox-dev/filelock",
-    "version": "4.3.2",
+    "version": "4.3.3",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -14075,7 +14075,7 @@
     "name": "py3_idna",
     "description": "IDNA provides internationalized domain names for Python.",
     "homepage": "https://github.com/kjd/idna/",
-    "version": "3.20",
+    "version": "3.21",
     "license": "BSD-3",
     "compatibility": "all"
   },
@@ -14251,7 +14251,7 @@
     "name": "py3_lxml",
     "description": "LXML is a Python library for processing XML and HTML.",
     "homepage": "https://lxml.de/",
-    "version": "6.2.0",
+    "version": "6.2.1",
     "license": "BSD-3",
     "compatibility": "all"
   },
@@ -14323,7 +14323,7 @@
     "name": "py3_mercurial",
     "description": "Mercurial is a free, distributed source control management tool. It efficiently handles projects of any size and offers an easy and intuitive interface.",
     "homepage": "https://www.mercurial-scm.org/",
-    "version": "7.2.4",
+    "version": "7.2.6",
     "license": "GPL-2+",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -14387,7 +14387,7 @@
     "name": "py3_nuitka",
     "description": "Nuitka is a Python to binary compiler written in Python. You feed it your Python app, it does a lot of clever things, and spits out an executable or extension module.",
     "homepage": "https://nuitka.net/",
-    "version": "4.4",
+    "version": "4.4.1",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -14515,7 +14515,7 @@
     "name": "py3_pipdeptree",
     "description": "Displays a dependency tree of the installed Python packages.",
     "homepage": "https://github.com/naiquevin/pipdeptree/",
-    "version": "4.2.16",
+    "version": "4.2.18",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -14611,7 +14611,7 @@
     "name": "py3_pycryptodome",
     "description": "Pycryptodome is a cryptographic library for Python.",
     "homepage": "https://www.pycryptodome.org/",
-    "version": "4.6.0",
+    "version": "4.7.0",
     "license": "BSD and public-domain",
     "compatibility": "all"
   },
@@ -14667,7 +14667,7 @@
     "name": "py3_pylint",
     "description": "Analyzes Python code looking for bugs and signs of poor quality",
     "homepage": "https://pylint.pycqa.org",
-    "version": "4.1.4",
+    "version": "4.1.5",
     "license": "GPL",
     "compatibility": "all"
   },
@@ -14683,7 +14683,7 @@
     "name": "py3_pyopenssl",
     "description": "PyOpenSSL is a Python wrapper module around the OpenSSL library.",
     "homepage": "https://www.pyopenssl.org/",
-    "version": "26.4.0",
+    "version": "26.5.1",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -14755,7 +14755,7 @@
     "name": "py3_python_discovery",
     "description": "Python interpreter discovery",
     "homepage": "https://github.com/tox-dev/python-discovery",
-    "version": "1.9.8",
+    "version": "1.9.10",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -14947,7 +14947,7 @@
     "name": "py3_setuptools_rust",
     "description": "Setuptools-rust provides rust support for setuptools.",
     "homepage": "https://github.com/PyO3/setuptools-rust",
-    "version": "1.13.0",
+    "version": "1.14.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -14987,7 +14987,7 @@
     "name": "py3_snowballstemmer",
     "description": "Snowball stemming library collection for Python",
     "homepage": "https://snowballstem.org",
-    "version": "3.1.1",
+    "version": "3.2.1",
     "license": "BSD",
     "compatibility": "all"
   },
@@ -15003,7 +15003,7 @@
     "name": "py3_soupsieve",
     "description": "CSS selector library designed to be used with Beautiful Soup 4.",
     "homepage": "https://github.com/facelessuser/soupsieve",
-    "version": "4.1.3",
+    "version": "4.1.4",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15011,7 +15011,7 @@
     "name": "py3_speechrecognition",
     "description": "SpeechRecognition is a library for performing speech recognition, with support for several engines and APIs, online and offline.",
     "homepage": "https://github.com/Uberi/speech_recognition/",
-    "version": "3.17.0",
+    "version": "3.18.0",
     "license": "BSD",
     "compatibility": "all"
   },
@@ -15083,7 +15083,7 @@
     "name": "py3_sqlalchemy",
     "description": "SQLalchemy is a database toolkit for Python.",
     "homepage": "https://sqlalchemy.org",
-    "version": "2.1.9",
+    "version": "2.1.10",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15099,7 +15099,7 @@
     "name": "py3_streamlit",
     "description": "A faster way to build and share data apps",
     "homepage": "https://streamlit.io/",
-    "version": "1.67.0",
+    "version": "1.68.0",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -15147,7 +15147,7 @@
     "name": "py3_tox",
     "description": "Command line driven CI frontend and development task automation tool.",
     "homepage": "https://tox.readthedocs.io/",
-    "version": "4.67.17",
+    "version": "4.67.20",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15227,7 +15227,7 @@
     "name": "py3_virtualenv",
     "description": "Virtualenv is a Virtual Environment builder for Python.",
     "homepage": "https://virtualenv.pypa.io/",
-    "version": "21.15.14",
+    "version": "21.16.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15243,7 +15243,7 @@
     "name": "py3_wcwidth",
     "description": "WCWidth measures the displayed width of unicode strings in a terminal.",
     "homepage": "https://github.com/jquast/wcwidth/",
-    "version": "0.9.5",
+    "version": "0.9.6",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15291,7 +15291,7 @@
     "name": "py3_xlsxwriter",
     "description": "XlsxWriter is a Python module for creating Excel XLSX files.",
     "homepage": "https://xlsxwriter.readthedocs.io/",
-    "version": "3.3.4",
+    "version": "3.3.5",
     "license": "BSD",
     "compatibility": "all"
   },
@@ -15299,7 +15299,7 @@
     "name": "py3_xmltodict",
     "description": "XMLtoDict makes working with XML feel like you are working with JSON.",
     "homepage": "https://github.com/martinblech/xmltodict/",
-    "version": "1.0.4",
+    "version": "1.0.6",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -15971,7 +15971,7 @@
     "name": "rqlite",
     "description": "The lightweight, user-friendly, distributed relational database built on SQLite.",
     "homepage": "https://rqlite.io/",
-    "version": "10.8.0",
+    "version": "10.8.1",
     "license": "MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -16203,7 +16203,7 @@
     "name": "ruby_diff_lcs",
     "description": "Diff::LCS computes the difference between two Enumerable sequences using the McIlroy-Hunt longest common subsequence (LCS) algorithm.",
     "homepage": "https://github.com/halostatue/diff-lcs",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -16731,7 +16731,7 @@
     "name": "ruby_psych",
     "description": "| psych is a yaml parser and emitter.",
     "homepage": "https://github.com/ruby/psych",
-    "version": "5.5.0",
+    "version": "5.5.1",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -16851,7 +16851,7 @@
     "name": "ruby_rexml",
     "description": "An XML toolkit for Ruby",
     "homepage": "https://github.com/ruby/rexml",
-    "version": "3.4.4",
+    "version": "3.4.5",
     "license": "BSD-2-Clause",
     "compatibility": "all"
   },
@@ -17067,7 +17067,7 @@
     "name": "ruby_tilt",
     "description": "Generic interface to multiple Ruby template engines.",
     "homepage": "https://github.com/jeremyevans/tilt",
-    "version": "2.9.0",
+    "version": "2.10.0",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -17379,7 +17379,7 @@
     "name": "sbcl",
     "description": "Steel Bank Common Lisp (SBCL) is a high performance Common Lisp compiler.",
     "homepage": "http://www.sbcl.org/index.html",
-    "version": "2.6.10",
+    "version": "2.6.11",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -17403,7 +17403,7 @@
     "name": "scbi",
     "description": "Setup Configure Build Install - Tool to build from sources with local developers checkout support",
     "homepage": "https://github.com/TurboGit/scbi",
-    "version": "12.6",
+    "version": "13.0",
     "license": "Copyright (C) Pascal Obry",
     "compatibility": "all"
   },
@@ -17435,7 +17435,7 @@
     "name": "scite",
     "description": "A free source code editing component for Win32, GTK+, and OS X",
     "homepage": "https://www.scintilla.org/",
-    "version": "5.6.9",
+    "version": "5.7.0",
     "license": "HPND and MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -17515,7 +17515,7 @@
     "name": "sdl3",
     "description": "A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard Version 3",
     "homepage": "https://www.libsdl.org",
-    "version": "3.4.20",
+    "version": "3.4.22",
     "license": "zlib",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -17523,7 +17523,7 @@
     "name": "sdl3_image",
     "description": "SDL3_image is an image loading library that is used with the SDL2 library.",
     "homepage": "https://github.com/libsdl-org/SDL_image",
-    "version": "3.4.8",
+    "version": "3.4.10",
     "license": "zlib",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -17643,7 +17643,7 @@
     "name": "shaderc",
     "description": "Collection of tools, libraries and tests for shader compilation",
     "homepage": "https://github.com/google/shaderc",
-    "version": "2026.4",
+    "version": "2026.5",
     "license": "Apache-2.0",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -17667,7 +17667,7 @@
     "name": "shellcheck",
     "description": "Static analysis tool for shell scripts",
     "homepage": "https://www.shellcheck.net/",
-    "version": "0.11.0",
+    "version": "0.12.0",
     "license": "GPL-3.0",
     "compatibility": "all"
   },
@@ -17755,7 +17755,7 @@
     "name": "signal_desktop",
     "description": "Private Messenger for Windows, Mac, and Linux",
     "homepage": "https://signal.org/",
-    "version": "8.36.0",
+    "version": "8.37.0",
     "license": "AGPL-3.0",
     "compatibility": "x86_64"
   },
@@ -17835,7 +17835,7 @@
     "name": "smbclient",
     "description": "Tools to access a servers filespace and printers via SMB",
     "homepage": "https://www.samba.org",
-    "version": "4.25.1",
+    "version": "4.25.2",
     "license": "GPLv3",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -18059,7 +18059,7 @@
     "name": "spirv_llvm_translator",
     "description": "Tool and a library for bi-directional translation between SPIR-V and LLVM IR",
     "homepage": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
-    "version": "23.1.3",
+    "version": "23.1.4",
     "license": "Apache-2.0 WITH LLVM-exception",
     "compatibility": "all"
   },
@@ -18067,7 +18067,7 @@
     "name": "spirv_tools",
     "description": "API and commands for processing SPIR-V modules",
     "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
-    "version": "2026.4",
+    "version": "2026.5",
     "license": "Apache-2.0",
     "compatibility": "all"
   },
@@ -18091,7 +18091,7 @@
     "name": "sqlmap",
     "description": "sqlmap is an open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers.",
     "homepage": "https://sqlmap.org/",
-    "version": "1.10.11",
+    "version": "1.10.12",
     "license": "GPL-2",
     "compatibility": "all"
   },
@@ -18251,7 +18251,7 @@
     "name": "strata",
     "description": "Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
     "homepage": "https://github.com/niko1221/strata",
-    "version": "0.2.23",
+    "version": "0.2.28",
     "license": "MIT",
     "compatibility": "x86_64"
   },
@@ -18555,7 +18555,7 @@
     "name": "telegram",
     "description": "Telegram is a messaging app with a focus on speed and security, it's super-fast, simple and free.",
     "homepage": "https://telegram.org/",
-    "version": "7.4.7",
+    "version": "7.5.1",
     "license": "BSD, LGPL-2+ and GPL-3-with-openssl-exception",
     "compatibility": "x86_64"
   },
@@ -18619,7 +18619,7 @@
     "name": "terraform",
     "description": "Terraform is a tool for building, changing, and combining infrastructure safely and efficiently.",
     "homepage": "https://www.terraform.io/",
-    "version": "1.17.2",
+    "version": "1.17.3",
     "license": "Apache-2.0, BSD-2, BSD-4, ECL-2.0, imagemagick, ISC, JSON, MIT, MIT-with-advertising, MPL-2.0 and unicode",
     "compatibility": "all"
   },
@@ -18955,7 +18955,7 @@
     "name": "tssh",
     "description": "Highly OpenSSH-compatible client with extended features.",
     "homepage": "https://trzsz.github.io/tssh",
-    "version": "0.1.27",
+    "version": "0.1.28",
     "license": "MIT",
     "compatibility": "all"
   },
@@ -19171,7 +19171,7 @@
     "name": "unsloth",
     "description": "Local UI to run and train LLMs and diffusion models",
     "homepage": "https://unsloth.ai/",
-    "version": "0.1.925-beta",
+    "version": "0.1.929-beta",
     "license": "Apache-2.0, AGPL-3.0",
     "compatibility": "x86_64"
   },
@@ -19299,7 +19299,7 @@
     "name": "uv",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "homepage": "https://docs.astral.sh/uv/",
-    "version": "0.13.10",
+    "version": "0.13.13",
     "license": "Apache-2.0, MIT",
     "compatibility": "all"
   },
@@ -19475,7 +19475,7 @@
     "name": "vivaldi",
     "description": "Vivaldi is a new browser that blocks unwanted ads, protects you from trackers, and puts you in control with unique built-in features.",
     "homepage": "https://vivaldi.com/",
-    "version": "8.3.4191.47",
+    "version": "8.3.4191.52",
     "license": "Vivaldi",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -19547,7 +19547,7 @@
     "name": "vte",
     "description": "Virtual Terminal Emulator widget for use with GTK",
     "homepage": "https://wiki.gnome.org/Apps/Terminal/VTE",
-    "version": "0.84.2",
+    "version": "0.84.3",
     "license": "LGPL-2+ and GPL-3+",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -19563,7 +19563,7 @@
     "name": "vulkan_headers",
     "description": "Vulkan header files",
     "homepage": "https://www.khronos.org/vulkan",
-    "version": "1.4.369",
+    "version": "1.4.370",
     "license": "Apache-2.0",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -19571,7 +19571,7 @@
     "name": "vulkan_icd_loader",
     "description": "Vulkan Installable Client Driver ICD Loader",
     "homepage": "https://github.com/KhronosGroup/Vulkan-Loader",
-    "version": "1.4.369",
+    "version": "1.4.370",
     "license": "Apache-2.0",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -19579,7 +19579,7 @@
     "name": "vulkan_tools",
     "description": "Vulkan Utilities and Tools",
     "homepage": "https://github.com/KhronosGroup/Vulkan-Tools",
-    "version": "1.4.369",
+    "version": "1.4.370",
     "license": "custom",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -20443,7 +20443,7 @@
     "name": "xterm",
     "description": "The xterm program is a terminal emulator for the X Window System.",
     "homepage": "https://invisible-island.net/xterm/",
-    "version": "412",
+    "version": "413",
     "license": "MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -20499,7 +20499,7 @@
     "name": "xzutils",
     "description": "XZ Utils is free general-purpose data compression software with a high compression ratio.",
     "homepage": "https://tukaani.org/xz/",
-    "version": "5.8.4",
+    "version": "5.8.5",
     "license": "GPL-3",
     "compatibility": "all"
   },
@@ -20642,8 +20642,8 @@
   {
     "name": "z_library",
     "description": "Z-Library launcher for desktop",
-    "homepage": "https://z-lib.fm/z-access#desktop_app_tab",
-    "version": "2.4.3",
+    "homepage": "https://z-library.biz/",
+    "version": "3.3.2",
     "license": "Apache-2.0, BSD, MIT, others",
     "compatibility": "aarch64 armv7l x86_64"
   },
@@ -20675,7 +20675,7 @@
     "name": "zed",
     "description": "Zed is a high-performance, multiplayer code editor",
     "homepage": "https://zed.dev/",
-    "version": "1.30.2",
+    "version": "1.31.0",
     "license": "GPL-3, AGPL-3, Apache-2.0",
     "compatibility": "x86_64"
   },
@@ -20795,7 +20795,7 @@
     "name": "zotero",
     "description": "Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share research.",
     "homepage": "https://www.zotero.org/",
-    "version": "10.0.8",
+    "version": "10.0.10",
     "license": "GPL-3",
     "compatibility": "x86_64"
   },
@@ -20803,7 +20803,7 @@
     "name": "zoxide",
     "description": "zoxide is a smarter cd command, inspired by z and autojump.",
     "homepage": "https://github.com/ajeetdsouza/zoxide",
-    "version": "0.10.0",
+    "version": "0.11.0",
     "license": "MIT",
     "compatibility": "aarch64 armv7l x86_64"
   },
