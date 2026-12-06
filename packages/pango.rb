@@ -12,9 +12,9 @@ class Pango < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8c4997e4e0a65d1caa4083d79a92c43c0351a88e144af16e2f266f0f3315b1a1',
-     armv7l: '8c4997e4e0a65d1caa4083d79a92c43c0351a88e144af16e2f266f0f3315b1a1',
-     x86_64: '0f32e2a530f1f7051758bb25cb49aa7e0c68b8c768d81bdab6df067d1dfcae23'
+    aarch64: 'e49f468f573871f6bab17d9f74475509fa65f35aa7f1c5ab7659dccf56bc0b8a',
+     armv7l: 'e49f468f573871f6bab17d9f74475509fa65f35aa7f1c5ab7659dccf56bc0b8a',
+     x86_64: '835907d5611edb3b556bde272f85e798e0ad5bc49642b53f44ee03268e935f18'
   })
 
   depends_on 'cairo' => :library
