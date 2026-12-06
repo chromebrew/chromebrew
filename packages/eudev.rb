@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Eudev < Autotools
   description 'Gentoo standalone udev'
   homepage 'https://wiki.gentoo.org/wiki/Project:Eudev'
-  version '3.3.0'
+  version '3.3.1'
   license 'LGPL-2.1, MIT and GPL-2'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/gentoo/eudev.git'
@@ -11,9 +11,9 @@ class Eudev < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'bc5e02fc6d2ca0683d051ffeb10a43f8b6526ca21e9545284d0addcaa1adba17',
-     armv7l: 'bc5e02fc6d2ca0683d051ffeb10a43f8b6526ca21e9545284d0addcaa1adba17',
-     x86_64: '2d9b7cece81d0f605006e776274c0b69d10ae16bd57885226a401904892cc495'
+    aarch64: 'f9d6d77434d19e605e4ab103c2aa3046fa76269e8efbbef87abe5e5ebe345483',
+     armv7l: 'f9d6d77434d19e605e4ab103c2aa3046fa76269e8efbbef87abe5e5ebe345483',
+     x86_64: '3e9afb2e39719b654e38e5540f4fd89edd4f3029fc76567ae35d182bf1eb9e0c'
   })
 
   depends_on 'acl' => :library
