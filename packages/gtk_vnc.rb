@@ -11,9 +11,9 @@ class Gtk_vnc < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e6ea7a95ef8a9181af1b00715563d5f348dd09f69590d9301894317e9c3e49b5',
-     armv7l: 'e6ea7a95ef8a9181af1b00715563d5f348dd09f69590d9301894317e9c3e49b5',
-     x86_64: '719a740ed6702d99710723797a40a82a69a8e157f89cad3b8f4b037d810ba77c'
+    aarch64: 'db7636d95809ba82078d54b321ad21a390ad457f97dff9594a40cd162df5c57a',
+     armv7l: 'db7636d95809ba82078d54b321ad21a390ad457f97dff9594a40cd162df5c57a',
+     x86_64: 'dba7430348a4ac65f1d3f3eaba6eabdf274ddc23a55dee08bcc0c31f7737ba55'
   })
 
   depends_on 'cairo' => :library
