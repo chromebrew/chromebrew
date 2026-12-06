@@ -1,4 +1,4 @@
-# Total size: 13974862
+# Total size: 14090157
 /usr/local/bin/systemd-hwdb
 /usr/local/bin/udevadm
 /usr/local/etc/udev/udev.conf
@@ -7,7 +7,7 @@
 /usr/local/lib/libudev.la
 /usr/local/lib/libudev.so
 /usr/local/lib/libudev.so.1
-/usr/local/lib/libudev.so.1.7.15
+/usr/local/lib/libudev.so.1.7.16
 /usr/local/lib/pkgconfig/libudev.pc
 /usr/local/lib/udev/ata_id
 /usr/local/lib/udev/cdrom_id
@@ -29,12 +29,14 @@
 /usr/local/lib/udev/hwdb.d/60-autosuspend-chromiumos.hwdb
 /usr/local/lib/udev/hwdb.d/60-autosuspend-fingerprint-reader.hwdb
 /usr/local/lib/udev/hwdb.d/60-autosuspend.hwdb
+/usr/local/lib/udev/hwdb.d/60-block.hwdb
 /usr/local/lib/udev/hwdb.d/60-evdev.hwdb
 /usr/local/lib/udev/hwdb.d/60-input-id.hwdb
 /usr/local/lib/udev/hwdb.d/60-keyboard.hwdb
 /usr/local/lib/udev/hwdb.d/60-seat.hwdb
 /usr/local/lib/udev/hwdb.d/60-sensor.hwdb
 /usr/local/lib/udev/hwdb.d/60-tpm2.hwdb
+/usr/local/lib/udev/hwdb.d/60-usb-interface.hwdb
 /usr/local/lib/udev/hwdb.d/70-analyzers.hwdb
 /usr/local/lib/udev/hwdb.d/70-av-production.hwdb
 /usr/local/lib/udev/hwdb.d/70-cameras.hwdb
@@ -71,10 +73,12 @@
 /usr/local/lib/udev/rules.d/60-persistent-storage-mtd.rules
 /usr/local/lib/udev/rules.d/60-persistent-storage-tape.rules
 /usr/local/lib/udev/rules.d/60-persistent-storage.rules
+/usr/local/lib/udev/rules.d/60-persistent-usb.rules
 /usr/local/lib/udev/rules.d/60-persistent-v4l.rules
 /usr/local/lib/udev/rules.d/60-sensor.rules
 /usr/local/lib/udev/rules.d/60-serial.rules
 /usr/local/lib/udev/rules.d/60-tpm2-id.rules
+/usr/local/lib/udev/rules.d/61-block-hwdb.rules
 /usr/local/lib/udev/rules.d/64-btrfs.rules
 /usr/local/lib/udev/rules.d/65-integration.rules
 /usr/local/lib/udev/rules.d/70-camera.rules
@@ -87,6 +91,7 @@
 /usr/local/lib/udev/rules.d/75-probe_mtd.rules
 /usr/local/lib/udev/rules.d/78-sound-card.rules
 /usr/local/lib/udev/rules.d/80-net-altnames.rules
+/usr/local/lib/udev/rules.d/80-thunderbolt.rules
 /usr/local/lib/udev/rules.d/81-net-dhcp.rules
 /usr/local/lib/udev/rules.d/90-image-dissect.rules
 /usr/local/lib/udev/scsi_id
