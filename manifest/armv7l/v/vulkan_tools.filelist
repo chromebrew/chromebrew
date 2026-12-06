@@ -1,5 +1,9 @@
-# Total size: 1728968
+# Total size: 1743203
 /usr/local/bin/vkcube
 /usr/local/bin/vkcube-wayland
 /usr/local/bin/vkcubepp
 /usr/local/bin/vulkaninfo
+/usr/local/share/applications/vkcube.desktop
+/usr/local/share/applications/vkcubepp.desktop
+/usr/local/share/icons/hicolor/256x256/apps/vkcube.png
+/usr/local/share/icons/hicolor/256x256/apps/vkcubepp.png
