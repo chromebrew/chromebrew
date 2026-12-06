@@ -11,10 +11,10 @@ class Flex < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '58dcdd48018c089a6f26256527de85602a03acacb6c6c97b938fe0729b04a1fa',
-     armv7l: '58dcdd48018c089a6f26256527de85602a03acacb6c6c97b938fe0729b04a1fa',
-       i686: '72e03ac0da21af27364916de9943aa5995d4a076a155167f3b54c2fb57140cc4',
-     x86_64: '3eaca114633164c777d39145f94b5e273510095fcee64e06ce2aa06e6759015c'
+    aarch64: 'affb9eaf66688d5195fdaf118bd96d6449503a1173c3d19c806b4354e28aa339',
+     armv7l: 'affb9eaf66688d5195fdaf118bd96d6449503a1173c3d19c806b4354e28aa339',
+       i686: '3c4c790dd59d55abe6067c43fc52b38ad92b48045deab3a8be3cdcbf55ca8efd',
+     x86_64: 'a2e9275c09dfe23972e0190213822ca7c0e65f35babcb5d3012d05cbe6ffaca6'
   })
 
   depends_on 'bison' => :build
