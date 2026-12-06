@@ -1,14 +1,14 @@
-# Total size: 8637429
+# Total size: 5241263
 /usr/local/bin/virtualenv
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/licenses/LICENSE
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/licenses/THIRD-PARTY-NOTICES.md
-/usr/local/lib/python3.15/site-packages/virtualenv-21.15.14.dist-info/sboms/virtualenv.cdx.json
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/licenses/THIRD-PARTY-NOTICES.md
+/usr/local/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/sboms/virtualenv.cdx.json
 /usr/local/lib/python3.15/site-packages/virtualenv/__init__.py
 /usr/local/lib/python3.15/site-packages/virtualenv/__main__.py
 /usr/local/lib/python3.15/site-packages/virtualenv/__pycache__/__init__.cpython-315.pyc
@@ -90,13 +90,11 @@
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__init__.py
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/_venv_scripts.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/_virtualenv.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/api.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/store.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/venv.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__pycache__/venv_copied.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/_venv_scripts.py
-/usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/_virtualenv.py
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/api.py
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/builtin/__init__.py
 /usr/local/lib/python3.15/site-packages/virtualenv/create/via_global_ref/builtin/__pycache__/__init__.cpython-315.pyc
@@ -197,9 +195,7 @@
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/bundle.py
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/__init__.py
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/__pycache__/__init__.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/pip-26.0.1-py3-none-any.whl
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/pip-26.3-py3-none-any.whl
-/usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/setuptools-82.0.1-py3-none-any.whl
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/setuptools-84.2.1-py3-none-any.whl
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/index.py
 /usr/local/lib/python3.15/site-packages/virtualenv/seed/wheels/periodic_update.py
