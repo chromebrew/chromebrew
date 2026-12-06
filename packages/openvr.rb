@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Openvr < CMake
   description 'OpenVR is an API and runtime that allows access to VR hardware from multiple vendors without requiring that applications have specific knowledge of the hardware they are targeting.'
   homepage 'https://github.com/ValveSoftware/openvr'
-  version '2.15.6'
+  version '2.18.4'
   license 'BSD-3'
   compatibility 'all'
   source_url 'https://github.com/ValveSoftware/openvr.git'
