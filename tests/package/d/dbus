@@ -1,0 +1,6 @@
+#!/bin/bash
+dbus-cleanup-sockets --version
+dbus-daemon --version
+dbus-launch --version
+dbus-run-session --version
+dbus-uuidgen --version

@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Passt < Autotools
   description 'Plug A Simple Socket Transport'
   homepage 'https://passt.top/passt/about/'
-  version '2026_10_02.cba3570'
+  version '2026_12_04.a39d958'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://passt.top/passt'
@@ -11,9 +11,9 @@ class Passt < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9a36bbe28ed559275bd2d7508730b4f730cb4ea0d3ad2e9b43c69717bb50e7ca',
-     armv7l: '9a36bbe28ed559275bd2d7508730b4f730cb4ea0d3ad2e9b43c69717bb50e7ca',
-     x86_64: 'f015b49eea0ee17c0aa0aba79e40cca4f9b1c494afe9489545bd90cd194038de'
+    aarch64: '34f9a049b134c023e068db62a84b7d225b3e8b129b6297a66a41cc84e7a2cdca',
+     armv7l: '34f9a049b134c023e068db62a84b7d225b3e8b129b6297a66a41cc84e7a2cdca',
+     x86_64: 'd7127e14bf6f12ae35a6f26e710be0625a6732d360e00aebc81df76db52c9b3c'
   })
 
   depends_on 'glibc' => :executable
