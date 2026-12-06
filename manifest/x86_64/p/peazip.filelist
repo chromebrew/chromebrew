@@ -1,4 +1,4 @@
-# Total size: 45279887
+# Total size: 46183000
 /usr/local/bin/pea
 /usr/local/bin/peazip
 /usr/local/share/application/peazip.desktop
@@ -27,6 +27,12 @@
 /usr/local/share/peazip/res/bin/zstd/zstd
 /usr/local/share/peazip/res/conf/conf.txt
 /usr/local/share/peazip/res/portable
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/Add to 7Z.bat
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/Add to ZIP.bat
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/Add to archive with PeaZip.bat
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/Extract here.bat
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/Extract with PeaZip.bat
+/usr/local/share/peazip/res/share/batch/Windows/Open with helpers/readme Open with helpers.txt
 /usr/local/share/peazip/res/share/batch/Windows/SendTo/SendTo_Program Files (x86)/Add to 7Z and send by mail.lnk
 /usr/local/share/peazip/res/share/batch/Windows/SendTo/SendTo_Program Files (x86)/Add to 7Z.lnk
 /usr/local/share/peazip/res/share/batch/Windows/SendTo/SendTo_Program Files (x86)/Add to BZip2.lnk
@@ -211,6 +217,9 @@
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/alternative-icons/svg/peazip.svg
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/alternative-icons/svg/peazip_add.svg
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/alternative-icons/svg/peazip_extract.svg
+/usr/local/share/peazip/res/share/batch/freedesktop_integration/multi-desktop/add_peazip_context_menu.sh
+/usr/local/share/peazip/res/share/batch/freedesktop_integration/multi-desktop/delete_peazip_context_menu.sh
+/usr/local/share/peazip/res/share/batch/freedesktop_integration/multi-desktop/readme-multi-desktop.txt
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/peazip-add-to-archive.desktop
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/peazip-extract.desktop
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/peazip.desktop
@@ -220,6 +229,9 @@
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/readme_freedesktop_integration.txt
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/thunar-archive-plugin/README.md
 /usr/local/share/peazip/res/share/batch/freedesktop_integration/thunar-archive-plugin/peazip.tap
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to 7Z.workflow/Contents/Info.plist
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to 7Z.workflow/Contents/QuickLook/Thumbnail.png
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to 7Z.workflow/Contents/document.wflow
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to BZ2.workflow/Contents/Info.plist
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to BZ2.workflow/Contents/QuickLook/Thumbnail.png
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to BZ2.workflow/Contents/document.wflow
@@ -235,6 +247,12 @@
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to XZ.workflow/Contents/Info.plist
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to XZ.workflow/Contents/QuickLook/Thumbnail.png
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to XZ.workflow/Contents/document.wflow
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to ZIP.workflow/Contents/Info.plist
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to ZIP.workflow/Contents/QuickLook/Thumbnail.png
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to ZIP.workflow/Contents/document.wflow
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zpaq.workflow/Contents/Info.plist
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zpaq.workflow/Contents/QuickLook/Thumbnail.png
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zpaq.workflow/Contents/document.wflow
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zstd.workflow/Contents/Info.plist
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zstd.workflow/Contents/QuickLook/Thumbnail.png
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, add to Zstd.workflow/Contents/document.wflow
@@ -256,9 +274,9 @@
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract to Downloads.workflow/Contents/Info.plist
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract to Downloads.workflow/Contents/QuickLook/Thumbnail.png
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract to Downloads.workflow/Contents/document.wflow
-/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract....workflow/Contents/Info.plist
-/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract....workflow/Contents/QuickLook/Thumbnail.png
-/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract....workflow/Contents/document.wflow
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract.workflow/Contents/Info.plist
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract.workflow/Contents/QuickLook/Thumbnail.png
+/usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, extract.workflow/Contents/document.wflow
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, open file or folder.workflow/Contents/Info.plist
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, open file or folder.workflow/Contents/QuickLook/Thumbnail.png
 /usr/local/share/peazip/res/share/batch/macOS service menus/PeaZip, open file or folder.workflow/Contents/document.wflow
@@ -403,6 +421,7 @@
 /usr/local/share/peazip/res/share/lang/is.txt
 /usr/local/share/peazip/res/share/lang/it.txt
 /usr/local/share/peazip/res/share/lang/ja.txt
+/usr/local/share/peazip/res/share/lang/kab.txt
 /usr/local/share/peazip/res/share/lang/ko.txt
 /usr/local/share/peazip/res/share/lang/lv.txt
 /usr/local/share/peazip/res/share/lang/nl.txt
@@ -436,6 +455,7 @@
 /usr/local/share/peazip/res/share/presets/13.txt
 /usr/local/share/peazip/res/share/presets/14.txt
 /usr/local/share/peazip/res/share/presets/15.txt
+/usr/local/share/peazip/res/share/presets/16.txt
 /usr/local/share/peazip/res/share/presets/2.txt
 /usr/local/share/peazip/res/share/presets/3.txt
 /usr/local/share/peazip/res/share/presets/4.txt

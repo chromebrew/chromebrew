@@ -6,7 +6,7 @@ require 'package'
 class Lmdb < Package
   description 'Symas Lightning Memory-Mapped Database'
   homepage 'https://www.symas.com/mdb'
-  version '1.0.3'
+  version '1.0.4'
   license 'OpenLDAP Public License'
   compatibility 'all'
   source_url 'https://git.openldap.org/openldap/openldap.git'
@@ -14,10 +14,10 @@ class Lmdb < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '87afd912f8e9162ae34c67ec0bb78de01101b3a14231ad1676fccac84c584558',
-     armv7l: '87afd912f8e9162ae34c67ec0bb78de01101b3a14231ad1676fccac84c584558',
-       i686: '8dd4a64e914e4255aa7407495d99bfd0b32112e49ebf6c380a3300c2257e1995',
-     x86_64: 'b0d83d84fc7a9ee7a70aaa249c6f576d24d35a6c228baa32c601682e04cbc6b3'
+    aarch64: 'fdceb69d510f4e6a81b2eae1ffec6c28fcc55cc483ab327d0d42e66082bb81cc',
+     armv7l: 'fdceb69d510f4e6a81b2eae1ffec6c28fcc55cc483ab327d0d42e66082bb81cc',
+       i686: 'ee228acb5eca135c4df399647e4ea5c86740e3a52290e96f7d417c286b8add4d',
+     x86_64: '8a7b43a1d709e47e5bfb4ab72615edc05e83feecc5b9e58372df718ad23880b5'
   })
 
   depends_on 'gcc_lib' # R
