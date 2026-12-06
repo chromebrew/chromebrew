@@ -16,6 +16,7 @@ end
 task :lib_test do
   ruby 'tests/lib/docopt.rb'
   ruby 'tests/lib/package_utils.rb'
+  ruby 'tests/lib/ruby_gem_dependencies.rb'
 end
 
 # Tool tests
