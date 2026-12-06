@@ -14,9 +14,9 @@ class Libdex < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c1760163739866c5313218f055a4e6a2484038c79edc5f2d76b5ecf7318dbfa7',
-     armv7l: 'c1760163739866c5313218f055a4e6a2484038c79edc5f2d76b5ecf7318dbfa7',
-     x86_64: 'dd1d89b36858f6b0e77836c759f9b67e931cc7f4ff98029cf3d42ba4f03aade8'
+    aarch64: '4d24469e5420e7c5a87f689234b02a740a954b51e6a3d9c2bd90bb03a657bf32',
+     armv7l: '4d24469e5420e7c5a87f689234b02a740a954b51e6a3d9c2bd90bb03a657bf32',
+     x86_64: 'be03d14909b6e3f8db8acccefe3203337718a6549a1a436109beb15496d280cf'
   })
 
   depends_on 'gcc_lib' => :library
