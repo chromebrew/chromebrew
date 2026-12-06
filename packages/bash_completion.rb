@@ -11,10 +11,10 @@ class Bash_completion < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '244347bcaa7ada008bde73de29e1d7c87b891396f6c97ad0b548686cafcc185d',
-     armv7l: '244347bcaa7ada008bde73de29e1d7c87b891396f6c97ad0b548686cafcc185d',
-       i686: '1a54d7be53043f8fb99166a8128485913d62346c4e309907fd32e2639627e7d0',
-     x86_64: '744c714d2b06c589c895f7c4fd696ca67fd282598f7ffa3f7416bdcbb8b15425'
+    aarch64: 'e6cdea747aad6a7086080785ebd8acbe626d34e27ed36959455a8b0c269d4bbe',
+     armv7l: 'e6cdea747aad6a7086080785ebd8acbe626d34e27ed36959455a8b0c269d4bbe',
+       i686: '66dc9fbcd717b4f84d34e71e258b9ee64013416a4c1cfc04ca9af363d1824e01',
+     x86_64: 'e0f18085df5f0e2ccf1921d5ab4ed0655be4ee00ae1130ef1201ccc2c0053a45'
   })
 
   depends_on 'bash' => :logical
