@@ -1,4 +1,4 @@
-# Total size: 1088179
+# Total size: 1052976
 /usr/local/bin/dbus-cleanup-sockets
 /usr/local/bin/dbus-daemon
 /usr/local/bin/dbus-launch
@@ -33,7 +33,7 @@
 /usr/local/lib64/dbus-1.0/include/dbus/dbus-arch-deps.h
 /usr/local/lib64/libdbus-1.so
 /usr/local/lib64/libdbus-1.so.3
-/usr/local/lib64/libdbus-1.so.3.38.3
+/usr/local/lib64/libdbus-1.so.3.38.5
 /usr/local/lib64/pkgconfig/dbus-1.pc
 /usr/local/libexec/dbus-daemon-launch-helper
 /usr/local/share/dbus-1/session.conf
