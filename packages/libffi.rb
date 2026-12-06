@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Libffi < Autotools
   description 'The libffi library provides a portable, high level programming interface to various calling conventions.'
   homepage 'https://sourceware.org/libffi/'
-  version '3.8.2'
+  version '3.8.3'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/libffi/libffi.git'
@@ -11,10 +11,10 @@ class Libffi < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '20878510c6286245b5505c5c9bfebf0d45f884f147a2de4f5fcf159007b76fb6',
-     armv7l: '20878510c6286245b5505c5c9bfebf0d45f884f147a2de4f5fcf159007b76fb6',
-       i686: '28aad331e35781573597191187245a28ee8115a9e860db42e5bd0ecdfeeea3e5',
-     x86_64: '8dd4a75677b714576715264203785cf095b330af64a7ca347d9bd205cd09e047'
+    aarch64: 'ff1fc6304254bb462c98a3cc677f50528efe24ea56aced4c3f88c8f4cddc56ad',
+     armv7l: 'ff1fc6304254bb462c98a3cc677f50528efe24ea56aced4c3f88c8f4cddc56ad',
+       i686: '930709f1cc511b780a9811bd867a5b3bcd129d72294f45ac89906673e0ba765e',
+     x86_64: 'af34a52fff31f72e2077a05b63bc5e8207dafea34d06ac4843a4232a21f81fa9'
   })
 
   depends_on 'gcc_lib' => :library
