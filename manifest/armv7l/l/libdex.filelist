@@ -1,4 +1,4 @@
-# Total size: 835357
+# Total size: 838253
 /usr/local/include/libdex-1/dex-aio.h
 /usr/local/include/libdex-1/dex-async-pair.h
 /usr/local/include/libdex-1/dex-async-result.h
@@ -41,6 +41,6 @@
 /usr/local/lib/libdex-1.so.1
 /usr/local/lib/libdex-1.so.1.0.0
 /usr/local/lib/pkgconfig/libdex-1.pc
-/usr/local/lib/python3.14/site-packages/gi/overrides/Dex.py
-/usr/local/lib/python3.14/site-packages/gi/overrides/__pycache__/Dex.cpython-314.pyc
+/usr/local/lib/python3.15/site-packages/gi/overrides/Dex.py
+/usr/local/lib/python3.15/site-packages/gi/overrides/__pycache__/Dex.cpython-315.pyc
 /usr/local/share/gir-1.0/Dex-1.gir
