@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Mimalloc < CMake
   description 'General-purpose allocator with excellent performance characteristics'
   homepage 'https://github.com/microsoft/mimalloc'
-  version '3.7.1'
+  version '3.7.2'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/microsoft/mimalloc.git'
@@ -11,10 +11,10 @@ class Mimalloc < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd1f83e324f4513d2bfaa91058748f72e8de471634964e4d8a8af2595d1b6cf56',
-     armv7l: 'd1f83e324f4513d2bfaa91058748f72e8de471634964e4d8a8af2595d1b6cf56',
-       i686: '33e3dfd99e6e5f0a906566f68347864ad04bbae9f5f202ded96310b1fcf7d4c6',
-     x86_64: '7de817c28737625e645c4959529b03a40a7e80087136c831a0a437be86161316'
+    aarch64: '44a8d16331af08a85dc693866164f78cd71aaaf8301341e58fd575e0b4f77392',
+     armv7l: '44a8d16331af08a85dc693866164f78cd71aaaf8301341e58fd575e0b4f77392',
+       i686: '6c8fbde1ceb2c10aa14168a74a646bb8b389dc1ca5f7191a58a72bbc965efff6',
+     x86_64: 'f54eaf48e21c56dfabf5aa69533b40b6ca35bc8230ecf56e11bbfd0a1155fc24'
   })
 
   depends_on 'gcc_lib' => :library
