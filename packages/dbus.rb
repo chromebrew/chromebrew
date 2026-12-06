@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Dbus < Meson
   description 'D-Bus is a message bus system, a simple way for applications to talk to one another.'
   homepage 'https://www.freedesktop.org/wiki/Software/dbus/'
-  version '1.16.2'
+  version '1.16.4'
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'https://gitlab.freedesktop.org/dbus/dbus.git'
@@ -11,18 +11,22 @@ class Dbus < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9ba0963aed2de17697928e7d3ce9527c684ec061216b815d7c1ceb99eac8ef3e',
-     armv7l: '9ba0963aed2de17697928e7d3ce9527c684ec061216b815d7c1ceb99eac8ef3e',
-       i686: 'c8c844aea251b77c0c476aa7057d51a28ae29484064515a2c84933a40530a486',
-     x86_64: '35187f9b328840273764745c73d119b25ad19d355a58db9a439efa29e90315b5'
+    aarch64: '9021b7a12c519c1041288538d62c106e4c6d57ac2e048d1df89727282ac32ebf',
+     armv7l: '9021b7a12c519c1041288538d62c106e4c6d57ac2e048d1df89727282ac32ebf',
+       i686: 'd76eb5ed2784aa7f1dbc255f57cc805e9be9ec714b179f44e8f25bd360f7154c',
+     x86_64: 'a5b19b466e8ee6bfef6c10630f6470fce6a2ea1b0c50e57b404fa1343ffbd9e8'
   })
 
-  depends_on 'expat' # R
-  depends_on 'gcc_lib' # R
-  depends_on 'glibc' # R
+  depends_on 'expat' => :executable
+  depends_on 'gcc_lib' => :library
+  depends_on 'glib' => :library
+  depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'libice' => :build unless ARCH == 'i686'
   depends_on 'libsm' => :build unless ARCH == 'i686'
-  depends_on 'libx11' unless ARCH == 'i686' # R
+  depends_on 'libx11' => :executable unless ARCH == 'i686'
+  depends_on 'qt5_tools' => :library unless ARCH == 'i686'
+  depends_on 'yelp_tools' => :executable
 
   print_source_bashrc
 

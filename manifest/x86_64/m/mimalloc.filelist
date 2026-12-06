@@ -1,6 +1,7 @@
-# Total size: 3291642
+# Total size: 3566859
 /usr/local/include/mimalloc-3.7/mimalloc-new-delete.h
 /usr/local/include/mimalloc-3.7/mimalloc-override.h
+/usr/local/include/mimalloc-3.7/mimalloc-profile.h
 /usr/local/include/mimalloc-3.7/mimalloc-stats.h
 /usr/local/include/mimalloc-3.7/mimalloc.h
 /usr/local/lib64/cmake/mimalloc-3.7/mimalloc-config-version.cmake

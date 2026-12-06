@@ -1100,6 +1100,11 @@ url: https://github.com/MasterSoft24/CloudCross/releases
 activity: none
 ---
 kind: url
+name: cloudroom
+url: https://github.com/davidondrej/cloudroom/releases
+activity: high
+---
+kind: url
 name: clutter
 url: https://ftp.gnome.org/pub/GNOME/sources/clutter/
 activity: low
