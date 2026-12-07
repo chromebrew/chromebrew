@@ -1,23 +1,20 @@
-# Adapted from Arch Linux mpfi PKGBUILD at:
-# https://github.com/archlinux/svntogit-community/raw/packages/mpfi/trunk/PKGBUILD
-
 require 'buildsystems/autotools'
 
 class Mpfi < Autotools
   description 'C library for interval arithmetic'
   homepage 'http://perso.ens-lyon.fr/nathalie.revol/software.html'
-  version '1.5.4'
+  version '1.5.5'
   license 'GPL'
   compatibility 'all'
-  source_url 'https://github.com/arpra-project/mpfi.git'
+  source_url 'https://gitlab.inria.fr/mpfi/mpfi.git'
   git_hashtag version
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8ecfafd1af8d377d2523c9168f7b04b17547b498a4ba6250c9bf9f618fda12de',
-     armv7l: '8ecfafd1af8d377d2523c9168f7b04b17547b498a4ba6250c9bf9f618fda12de',
-       i686: '0fc2834be57f62b6ec6ee6526b3c111831ec2764f6fdbcf99fda79cb3ec22570',
-     x86_64: '073a932216160d49d18221eb11067fed5e41d7d69bc55007c1df3eae80cab9de'
+    aarch64: 'c5d63ef7f7f0beba780a91ede3bcfa9dc3d7020adf0ad5e049e5b653d81bdbee',
+     armv7l: 'c5d63ef7f7f0beba780a91ede3bcfa9dc3d7020adf0ad5e049e5b653d81bdbee',
+       i686: 'ab66b4ca606744afecc82c319e8dc76cbee10e6254ae82781e39f58f1b2274de',
+     x86_64: 'cec8f114218114900cc2ddf90a3395d3b4e43c8f412ef3f3c6a11f7ca8b5690d'
   })
 
   depends_on 'glibc' => :library
@@ -34,8 +31,6 @@ class Mpfi < Autotools
       ['https://salsa.debian.org/science-team/mpfi/-/raw/master/debian/patches/upstream-autotools-refresh.patch?ref_type=heads&inline=false', '7710936284bce2ed669690d75f811bbdd85936175490aa6105902324ce46de0c'],
       ['https://salsa.debian.org/science-team/mpfi/-/raw/master/debian/patches/upstream-libtoolization-version_script.patch?ref_type=heads&inline=false', 'fe16c1d76e9465368ebd39650993a6aebac1c3f4e2f20ada5ee1c9d7d58d31f2']
     ]
-    ConvenienceFunctions.patch(patches)
+    ConvenienceFunctions.patch(patches) if version.eql?('1.5.4')
   end
-
-  autotools_configure_options '--enable-maintainer-mode'
 end
