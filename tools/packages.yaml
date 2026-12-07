@@ -10520,6 +10520,11 @@ url: https://httpredir.debian.org/debian/pool/main/h/hollywood/
 activity: medium
 ---
 kind: url
+name: warp
+url: https://www.warp.dev/download
+activity: medium
+---
+kind: url
 name: wavpack
 url: https://github.com/dbry/WavPack/releases
 activity: none
