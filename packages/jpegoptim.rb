@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Jpegoptim < Autotools
   description 'Utility to optimize/compress JPEG files'
   homepage 'https://github.com/tjko/jpegoptim'
-  version '1.5.6'
+  version '1.5.7'
   license 'GPL-3.0'
   compatibility 'all'
   source_url 'https://github.com/tjko/jpegoptim.git'
