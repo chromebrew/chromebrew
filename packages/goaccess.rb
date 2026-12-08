@@ -11,10 +11,10 @@ class Goaccess < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4e9be6d913d322f13fc15325acafa0b622ee9724db3c534f94f5ebee248f3efa',
-     armv7l: '4e9be6d913d322f13fc15325acafa0b622ee9724db3c534f94f5ebee248f3efa',
-       i686: '57143e3f7539d01c727ac7bba4e9656c5de15cca2526ac445e003ac87e631789',
-     x86_64: '4c0cfe235306c41da9ecad3d30f754747df85eddcf5b58ebefa7b7908c54183a'
+    aarch64: '77bf92653b134123305e17c98e07d4b2182c9aaebf05ed1b79de36e46166264a',
+     armv7l: '77bf92653b134123305e17c98e07d4b2182c9aaebf05ed1b79de36e46166264a',
+       i686: '2c0c8583b5eb4e98ca923f735e3166b9790152f872f5d8420d662ba6dcb7ac00',
+     x86_64: '392c8a7c663c75f2f82eaba7c4cf0d1e0a2eee131d2b67eb4e907ddf82fa3bfb'
   })
 
   depends_on 'geoip' => :executable
