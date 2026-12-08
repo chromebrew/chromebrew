@@ -1,4 +1,4 @@
-# Total size: 33140009
+# Total size: 33220594
 /usr/local/bin/fix-qdf
 /usr/local/bin/qpdf
 /usr/local/bin/zlib-flate
@@ -82,7 +82,7 @@
 /usr/local/lib/libqpdf.a
 /usr/local/lib/libqpdf.so
 /usr/local/lib/libqpdf.so.30
-/usr/local/lib/libqpdf.so.30.4.2
+/usr/local/lib/libqpdf.so.30.4.3
 /usr/local/lib/pkgconfig/libqpdf.pc
 /usr/local/share/doc/qpdf/README-doc.txt
 /usr/local/share/doc/qpdf/examples/extend-c-api-impl.cc

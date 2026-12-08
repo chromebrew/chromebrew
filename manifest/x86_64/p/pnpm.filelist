@@ -1,4 +1,4 @@
-# Total size: 66663466
+# Total size: 66784352
 /usr/local/bin/pnpm
 /usr/local/libexec/pnpm/dist/node-gyp-bin/node-gyp
 /usr/local/libexec/pnpm/dist/node_modules/abbrev/LICENSE
@@ -288,6 +288,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/server/index.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/server/index.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-absolute-path.js
+/usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-dot-slash.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-trailing-slashes.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/symlink-error.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/to-stream.js
@@ -331,6 +332,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/server/index.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/server/index.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-absolute-path.js
+/usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-dot-slash.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-trailing-slashes.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/symlink-error.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/to-stream.js

@@ -3,7 +3,7 @@ require 'package'
 class Miller < Package
   description 'Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON'
   homepage 'https://miller.readthedocs.io/'
-  version '6.23.1'
+  version '6.24.0'
   license 'Copyright (c) 2015 - John Kerl'
   compatibility 'all'
 
@@ -14,10 +14,10 @@ class Miller < Package
      x86_64: "https://github.com/johnkerl/miller/releases/download/v#{version}/miller-#{version}-linux-amd64.tar.gz"
   })
   source_sha256({
-    aarch64: '1a4e8ba310f7ab8ddc264ee935266eb305d0118c87a11e8391a7b6a9edbc6965',
-     armv7l: '1a4e8ba310f7ab8ddc264ee935266eb305d0118c87a11e8391a7b6a9edbc6965',
-       i686: '6860d18ccf0fb69c4899992ea7f574c5492fe5c04cd626f8f5d6627814f26ac7',
-     x86_64: '498de90c308618aac0b4d5197c35c954f339e33d6cd574c945530a2c7054f027'
+    aarch64: '2a52dd63685fbd10b158d161a5703f5a1597de3f52445fecb20f29b5a1945e58',
+     armv7l: '2a52dd63685fbd10b158d161a5703f5a1597de3f52445fecb20f29b5a1945e58',
+       i686: '6449882dfc2f7dfc107ccdd0f364739024e00d2bf62baed8125ea9b14e78fef1',
+     x86_64: '2077af0043ad9e65e9037a86d137779c6b48ee4e199810c7d58ddcf2068cb0d9'
   })
 
   no_compile_needed

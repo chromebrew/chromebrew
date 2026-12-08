@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Yt_dlp < Pip
   description 'A fork of youtube-dl with additional features and patches'
   homepage 'https://github.com/yt-dlp/yt-dlp'
-  version "2026.11.23-#{CREW_PY_VER}"
+  version "2026.12.6-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '49376e88578d933bdf48da5c7711bdae032d4dcc312b0106ae5d5fe518c3ff79',
-     armv7l: '49376e88578d933bdf48da5c7711bdae032d4dcc312b0106ae5d5fe518c3ff79',
-       i686: '5d12c917aad3472f9a9b229e2c1864a6c3988afd4f33a204c7f1cd57886c65bd',
-     x86_64: '73168aa9c8360e05809f410a188385b4f108dd20c53a214e1a3d1b144d32742d'
+    aarch64: 'aff57e5e01c30d8e40d9912560506acbf4ffef5959b27b5647377550c5cedade',
+     armv7l: 'aff57e5e01c30d8e40d9912560506acbf4ffef5959b27b5647377550c5cedade',
+       i686: '0f700ea62d57b5ddfc8ce5c492d341ceda148ef7f8a064fb6aaa4b2ecb994d5c',
+     x86_64: '508a86129a63cf3719bc6f6badbc0c3c85ba30330c5a62f9efaf590da0496e30'
   })
 
   depends_on 'py3_brotlicffi'
