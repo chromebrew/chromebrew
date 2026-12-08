@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Qpdf < CMake
   description 'QPDF is a command-line program that does structural, content-preserving transformations on PDF files.'
   homepage 'https://qpdf.sourceforge.io/'
-  version '12.4.2'
+  version '12.4.3'
   license 'Apache-2.0 or Artistic-2'
   compatibility 'all'
   source_url 'https://github.com/qpdf/qpdf.git'
