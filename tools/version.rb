@@ -134,6 +134,7 @@ CREW_ANITYA_PACKAGE_NAME_MAPPINGS = Set[
   { pkg_name: 'tcpwrappers', anitya_pkg: 'tcp_wrappers', comments: '' },
   { pkg_name: 'tepl_6', anitya_pkg: 'libgedit-tepl', comments: '' },
   { pkg_name: 'texlive_bin', anitya_pkg: 'texlive-source', comments: '' },
+  { pkg_name: 'trzsz', anitya_pkg: 'trzsz-go', comments: 'Use Go implementation repository instead of PyPI trzsz' },
   { pkg_name: 'upx', anitya_pkg: 'upx', comments: 'Prefer to GitHub' },
   { pkg_name: 'vidstab', anitya_pkg: 'vid.stab', comments: 'Prefer to GitHub' },
   { pkg_name: 'vim_runtime', anitya_pkg: 'vim', comments: '' },
