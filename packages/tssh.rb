@@ -3,7 +3,7 @@ require 'package'
 class Tssh < Package
   description 'Highly OpenSSH-compatible client with extended features.'
   homepage 'https://trzsz.github.io/tssh'
-  version '0.1.28'
+  version '0.1.29'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/trzsz/trzsz-ssh.git'
@@ -11,10 +11,10 @@ class Tssh < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a936b0e6072c380b04ddf06ec8ac43a6e97267195c66b9e4aceafe71e6e51521',
-     armv7l: 'a936b0e6072c380b04ddf06ec8ac43a6e97267195c66b9e4aceafe71e6e51521',
-       i686: '459ac3bba8a5f053d046d256ed49153ff1b0ad0822f1fddee18a8c37a0c75261',
-     x86_64: '2cd85c407233c0ba2e941638455c45e42ff6393eb04b77a2ad5f2d30339c9188'
+    aarch64: 'abd822be064153d2858a60bb63eca26687bd1fc0e438bf500146cd37a8be9612',
+     armv7l: 'abd822be064153d2858a60bb63eca26687bd1fc0e438bf500146cd37a8be9612',
+       i686: '5f055be583bf92386026b29a800e40604e6c976ec4a2017376955ec37fa92a9e',
+     x86_64: 'f77879c823260976313165b8cef6f20f78a7c46e82eb2e6e22c1011c3596ecda'
   })
 
   depends_on 'glibc' => :executable
