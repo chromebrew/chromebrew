@@ -1,4 +1,4 @@
-# Total size: 2860704
+# Total size: 3012081
 /usr/local/bin/goaccess
 /usr/local/etc/goaccess/browsers.list
 /usr/local/etc/goaccess/goaccess.conf
@@ -10,6 +10,8 @@
 /usr/local/share/locale/ja/LC_MESSAGES/goaccess.mo
 /usr/local/share/locale/ka/LC_MESSAGES/goaccess.mo
 /usr/local/share/locale/ko/LC_MESSAGES/goaccess.mo
+/usr/local/share/locale/nb/LC_MESSAGES/goaccess.mo
+/usr/local/share/locale/nn/LC_MESSAGES/goaccess.mo
 /usr/local/share/locale/pt_BR/LC_MESSAGES/goaccess.mo
 /usr/local/share/locale/ru/LC_MESSAGES/goaccess.mo
 /usr/local/share/locale/sv/LC_MESSAGES/goaccess.mo
