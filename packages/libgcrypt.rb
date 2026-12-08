@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Libgcrypt < Autotools
   description 'Libgcrypt is a general purpose cryptographic library originally based on code from GnuPG.'
   homepage 'https://www.gnupg.org/related_software/libgcrypt/index.html'
-  version '1.12.4'
+  version '1.12.5'
   license 'LGPL-2.1 and MIT'
   compatibility 'all'
   source_url "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-#{version}.tar.bz2"
-  source_sha256 'd77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e'
+  source_sha256 'e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd'
   binary_compression 'tar.zst'
 
   binary_sha256({
