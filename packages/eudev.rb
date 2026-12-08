@@ -11,9 +11,9 @@ class Eudev < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f9d6d77434d19e605e4ab103c2aa3046fa76269e8efbbef87abe5e5ebe345483',
-     armv7l: 'f9d6d77434d19e605e4ab103c2aa3046fa76269e8efbbef87abe5e5ebe345483',
-     x86_64: '3e9afb2e39719b654e38e5540f4fd89edd4f3029fc76567ae35d182bf1eb9e0c'
+    aarch64: 'a38c080b13385b1b1769c10caff17c1e311c2361950427f59393be802f45e84d',
+     armv7l: 'a38c080b13385b1b1769c10caff17c1e311c2361950427f59393be802f45e84d',
+     x86_64: 'bfb985aebfd7395773fc06b5cace4b8b743e497642a69005dd8c986652e153ac'
   })
 
   depends_on 'acl' => :library
