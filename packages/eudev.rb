@@ -5,7 +5,7 @@ class Eudev < Autotools
   homepage 'https://wiki.gentoo.org/wiki/Project:Eudev'
   version '3.3.2'
   license 'LGPL-2.1, MIT and GPL-2'
-  compatibility 'aarch64 armv7l x86_64'
+  compatibility 'all'
   source_url 'https://github.com/gentoo/eudev.git'
   git_hashtag "v#{version}"
   binary_compression 'tar.zst'
@@ -13,6 +13,7 @@ class Eudev < Autotools
   binary_sha256({
     aarch64: 'a38c080b13385b1b1769c10caff17c1e311c2361950427f59393be802f45e84d',
      armv7l: 'a38c080b13385b1b1769c10caff17c1e311c2361950427f59393be802f45e84d',
+       i686: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
      x86_64: 'bfb985aebfd7395773fc06b5cace4b8b743e497642a69005dd8c986652e153ac'
   })
 
