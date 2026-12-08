@@ -3,7 +3,7 @@ require 'package'
 class Sccache < Package
   description 'Shared Compilation Cache'
   homepage 'https://github.com/mozilla/sccache/'
-  version '0.20.1'
+  version '0.21.0'
   license 'Apache-2.0, Apache-2.0-with-LLVM-exceptions, BSD, BSD-2, Boost-1.0, ISC, MIT, Unlicense and ZLIB'
   compatibility 'all'
   source_url 'https://github.com/mozilla/sccache.git'
@@ -11,10 +11,10 @@ class Sccache < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1107c8fa13a029404c859b09f26992d2d5252a41936e0115d9bdb546364dce9d',
-     armv7l: '1107c8fa13a029404c859b09f26992d2d5252a41936e0115d9bdb546364dce9d',
-       i686: '29c365769308a60ab4b8d08948e59a6935139e750094405610cb4460fb6d9291',
-     x86_64: '7346d1c4daf4544be3bca28abbbd9820fbbe26f0acc28d3af57766b4f93657d1'
+    aarch64: 'b9f0b64b919e6f3a75ef90f7de5d19097e66c045ab079f340dc3a7cfb20dd3ee',
+     armv7l: 'b9f0b64b919e6f3a75ef90f7de5d19097e66c045ab079f340dc3a7cfb20dd3ee',
+       i686: '9f3058503f26d21fd6afd325e7f61c6049d4cc2f67732d0a44f4cc4a337531f5',
+     x86_64: '6a7cb462b0368931cf6c48f977835b630c187f8504b037dc4b348df04f8fbc2b'
   })
 
   depends_on 'gcc_lib' => :executable
