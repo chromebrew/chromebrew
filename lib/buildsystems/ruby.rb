@@ -104,7 +104,7 @@ def add_gem_binary_compression(pkg_name = nil)
   end
 end
 
-def install_gem_deps(gem_name = nil, gem_version = nil, gem_deps = nil)
+def install_gem_deps(gem_deps = nil)
   return if gem_deps.nil? || gem_deps.blank?
   puts 'Dependencies:'.orange
   puts gem_deps
@@ -113,12 +113,13 @@ def install_gem_deps(gem_name = nil, gem_version = nil, gem_deps = nil)
     if File.file?(File.join(CREW_PACKAGES_PATH, "#{gem_dep}.rb"))
       crewlog "#{gem_dep.capitalize} package exists."
       install_pkg = Package.load_package("packages/#{gem_dep}.rb")
-      installed_gem_search = [`gem list --no-update-sources -l -e #{gem_name}`.chomp.to_s].grep(/#{gem_name}/)[0]
+      dep_gem_name = install_pkg.upstream_name.nil? ? gem_dep.delete_prefix('ruby_').gsub('_', '-') : install_pkg.upstream_name
+      dep_gem_version = PackageUtils.get_clean_version(install_pkg.version)
+      installed_gem_search = [`gem list --no-update-sources -l -e #{dep_gem_name}`.chomp.to_s].grep(/#{dep_gem_name}/)[0]
       if installed_gem_search
         installed_gem_info = installed_gem_search.delete('()').gsub('default:', '').gsub(',', '').split
         gem_installed_version = installed_gem_info[1]
-        (Gem::Version.new(gem_version) > Gem::Version.new(gem_installed_version))
-        gem_latest_version_installed = Gem::Version.new(gem_version) <= Gem::Version.new(gem_installed_version)
+        gem_latest_version_installed = Gem::Version.new(dep_gem_version) <= Gem::Version.new(gem_installed_version)
       else
         gem_latest_version_installed = false
       end
@@ -150,7 +151,7 @@ class RUBY < Package
     # Check for gem dependencies before installing, in case those gems
     # already have packages or binary packages, so we can avoid
     # compiling those on end-user devices.
-    install_gem_deps(@ruby_gem_name, @ruby_gem_version, @gem_deps)
+    install_gem_deps(@gem_deps)
 
     # Create a filelist from the gem if the latest gem version is
     # installed.
