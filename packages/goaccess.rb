@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Goaccess < Autotools
   description 'GoAccess is an open source real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.'
   homepage 'https://goaccess.io/'
-  version '1.12'
+  version '1.13.1'
   license 'MIT'
   compatibility 'all'
   source_url "https://tar.goaccess.io/goaccess-#{version}.tar.gz"
-  source_sha256 '3aef5f6d5061decc6fc4946339b3a61b170bd256f80b4e861194b095df83ec86'
+  source_sha256 '52d4ccaecba4d17342f5c2eb7a89f1ba23b3218289d79f598497d0b36feeeaaf'
   binary_compression 'tar.zst'
 
   binary_sha256({
