@@ -1,9 +1,15 @@
-# Total size: 1409919
+# Total size: 1575294
 /usr/local/include/mpfi.h
 /usr/local/include/mpfi_io.h
 /usr/local/lib64/libmpfi.a
 /usr/local/lib64/libmpfi.la
 /usr/local/lib64/libmpfi.so
 /usr/local/lib64/libmpfi.so.0
-/usr/local/lib64/libmpfi.so.0.0.0
+/usr/local/lib64/libmpfi.so.0.0.1
+/usr/local/lib64/pkgconfig/mpfi.pc
+/usr/local/share/doc/mpfi/AUTHORS
+/usr/local/share/doc/mpfi/COPYING
+/usr/local/share/doc/mpfi/COPYING.LESSER
+/usr/local/share/doc/mpfi/NEWS
+/usr/local/share/doc/mpfi/TODO
 /usr/local/share/info/mpfi.info.zst

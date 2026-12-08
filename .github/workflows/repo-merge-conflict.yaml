@@ -1,14 +1,14 @@
 ---
-# Version 1.1
+# Version 1.2
 name: Repo / Label merge conflict
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize]
 
 jobs:
   triage:
     name: Triage
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     if: ${{ contains(github.repository_owner, 'chromebrew') }}
     steps:
       - name: Get GH Token

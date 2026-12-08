@@ -1,5 +1,5 @@
 ---
-# Version 2.6
+# Version 2.7
 name: Unit Tests
 on:
   check_run:
@@ -28,7 +28,7 @@ cache-mode: read
 
 jobs:
   debug:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     steps:
       - name: Dump GitHub context
         env:
@@ -43,7 +43,7 @@ jobs:
           STEPS_CONTEXT: ${{ toJson(steps) }}
         run: echo "$STEPS_CONTEXT"
   setup:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     concurrency:
       group: ${{ github.workflow }}-${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }}-${{ github.sha }}
       cancel-in-progress: true
@@ -127,7 +127,7 @@ jobs:
 
   gen-matrix:
     needs: get-compatibility
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     outputs:
       matrix: ${{ steps.set-generate-matrix.outputs.matrix }}
     steps:
@@ -159,14 +159,14 @@ jobs:
         runner:
           - ubuntu-24.04
           - ubuntu-26.04
-          - ubuntu-24.04-arm
+          - ubuntu-26.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
           - arch: x86_64
             runner: ubuntu-24.04
           - arch: i686
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
           - arch: i686
             runner: ubuntu-26.04
           - arch: armv7l
@@ -313,6 +313,10 @@ jobs:
               echo "Skipping i686 container unit tests."
               exit 0
             else
+              # Add fallbacks for 32-bit architectures not being supported
+              # by host hardware.
+              docker pull tonistiigi/binfmt
+              docker run --privileged --rm tonistiigi/binfmt --install all
               docker pull --platform "${PLATFORM}" "${CONTAINER}"
               # See https://github.com/containerd/containerd/pull/7566#issuecomment-1461134737 for why we set ulimit.
               docker run \
@@ -331,7 +335,7 @@ jobs:
                 /bin/chromebrewstart /usr/local/lib/crew/tests/unit_test_stub.sh
             fi
   container_test_check:
-    runs-on: ubuntu-26.04-arm
+    runs-on: ubuntu-slim
     needs:
       - container_tests
     if: ${{ !cancelled() }}

@@ -1,5 +1,5 @@
 ---
-# Version 1.5
+# Version 1.6
 name: No-Compile-Needed
 run-name: Generate No-Compile-Needed PR for ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
 on:
@@ -25,7 +25,7 @@ permissions:
 jobs:
   debug:
     if: ${{ ( github.repository_owner == 'chromebrew' ) }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     steps:
       - name: Dump GitHub context
         env:
@@ -41,7 +41,7 @@ jobs:
         run: echo "$STEPS_CONTEXT"
   setup:
     if: ${{ ( github.repository_owner == 'chromebrew' ) && ( inputs.branch != 'master' ) }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     outputs:
       timestamp: ${{ steps.set-timestamp.outputs.TIMESTAMP }}  # https://stackoverflow.com/a/75142892
       changed_packages: ${{ steps.changed-packages.outputs.CHANGED_PACKAGES }}
@@ -159,12 +159,12 @@ jobs:
         arch: [i686, x86_64, armv7l]
         runner:
           - ubuntu-26.04
-          - ubuntu-24.04-arm
+          - ubuntu-26.04-arm
         exclude:
           - arch: x86_64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
           - arch: i686
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
           - arch: armv7l
             runner: ubuntu-26.04
     runs-on: ${{ matrix.runner }}
@@ -274,7 +274,10 @@ jobs:
             git log --oneline -10
             docker pull --platform "${PLATFORM}" "${CONTAINER}"
             sudo setfacl -R -m u:1000:rwx .
-
+            # Add fallbacks for 32-bit architectures not being supported
+            # by host hardware.
+            docker pull tonistiigi/binfmt
+            docker run --privileged --rm tonistiigi/binfmt --install all
             # Use docker-in-docker shim to mount volume inside docker.
             # docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
             # ghcr.io/felipecrs/dond-shim:latest \
@@ -313,7 +316,7 @@ jobs:
             git log --oneline -10
           fi
   update-check:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     needs:
       - setup
       - generate
