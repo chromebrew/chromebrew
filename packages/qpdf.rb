@@ -11,10 +11,10 @@ class Qpdf < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '816a7f63f3d896884c66bb7abcbf1cd49bdf49e657e1c91b930aa0a880404c2d',
-     armv7l: '816a7f63f3d896884c66bb7abcbf1cd49bdf49e657e1c91b930aa0a880404c2d',
-       i686: '8851b26ddcf4fc1f0ec1b7f056705e57efbd6cd179a8616d29c277268a8ef0a7',
-     x86_64: '507d9c8c455b9446ecf715882fc850dc5574f483432134bec69ef898c1a62f82'
+    aarch64: '8c6549e492612e52604c699499b7cc9ef9ca63ca761fa10fec7c50c344c7fbca',
+     armv7l: '8c6549e492612e52604c699499b7cc9ef9ca63ca761fa10fec7c50c344c7fbca',
+       i686: '1462169d010f9b9aa264826a3d3c988e7dc2c572feda28036918fb2fb45c674f',
+     x86_64: 'c532e8d735b0ef20805cefee8bf2c01a311f0a8b350dcf7f9a631588f2f7f2dc'
   })
 
   depends_on 'gcc_lib' => :library
