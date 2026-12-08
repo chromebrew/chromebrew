@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Eudev < Autotools
   description 'Gentoo standalone udev'
   homepage 'https://wiki.gentoo.org/wiki/Project:Eudev'
-  version '3.3.1'
+  version '3.3.2'
   license 'LGPL-2.1, MIT and GPL-2'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/gentoo/eudev.git'
