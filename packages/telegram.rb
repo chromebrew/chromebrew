@@ -3,12 +3,12 @@ require 'package'
 class Telegram < Package
   description "Telegram is a messaging app with a focus on speed and security, it's super-fast, simple and free."
   homepage 'https://telegram.org/'
-  version '7.5.1'
+  version '7.5.2'
   license 'BSD, LGPL-2+ and GPL-3-with-openssl-exception'
   compatibility 'x86_64'
   min_glibc '2.29'
   source_url "https://github.com/telegramdesktop/tdesktop/releases/download/v#{version}/td-setup-linux-x64-#{version}.tar.xz"
-  source_sha256 '63978db83de7e174674db0318db3ad89ac5d7be355cd893c8101709583513485'
+  source_sha256 'c7a750dab53ae250e778d7b9ed2980fc81c78b5e5330ba1343c121e98fc0406b'
 
   depends_on 'mesa'
 
