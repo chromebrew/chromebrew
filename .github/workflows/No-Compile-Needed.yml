@@ -1,5 +1,5 @@
 ---
-# Version 1.6
+# Version 1.7
 name: No-Compile-Needed
 run-name: Generate No-Compile-Needed PR for ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
 on:
@@ -250,6 +250,13 @@ jobs:
                 echo "LIB_SUFFIX=" >> "$GITHUB_ENV"
               ;;
             esac
+      - name: Set up QEMU
+        id: qemu
+        if: ${{ !cancelled() }}
+        uses: docker/setup-qemu-action@v4
+        with:
+          image: tonistiigi/binfmt:latest
+          platforms: all
       - name: Run Updater in container
         id: run-updater
         if: ${{ !cancelled() }}
@@ -274,10 +281,9 @@ jobs:
             git log --oneline -10
             docker pull --platform "${PLATFORM}" "${CONTAINER}"
             sudo setfacl -R -m u:1000:rwx .
-            # Add fallbacks for 32-bit architectures not being supported
-            # by host hardware.
-            docker pull tonistiigi/binfmt
-            docker run --privileged --rm tonistiigi/binfmt --install all
+            # Check platform support
+            echo "Checking to see if ${PLATFORM} is supported..."
+            docker run --rm --platform "${PLATFORM}" alpine uname -m
             # Use docker-in-docker shim to mount volume inside docker.
             # docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
             # ghcr.io/felipecrs/dond-shim:latest \

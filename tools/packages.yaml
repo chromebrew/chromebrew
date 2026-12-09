@@ -6445,6 +6445,11 @@ url: https://sourceforge.net/projects/motif/files/
 activity: none
 ---
 kind: url
+name: movit
+url: https://movit.sesse.net/
+activity: none
+---
+kind: url
 name: mp3cat
 url: https://github.com/dmulholl/mp3cat/releases
 activity: none
