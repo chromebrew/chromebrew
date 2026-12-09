@@ -1525,6 +1525,16 @@ url: https://github.com/DentonW/DevIL/releases
 activity: none
 ---
 kind: url
+name: devin_cli
+url: https://devin.ai/cli
+activity: medium
+---
+kind: url
+name: devin_desktop
+url: https://devin.ai/desktop
+activity: medium
+---
+kind: url
 name: dexed
 url: https://gitlab.com/basile.b/dexed/-/tags
 activity: low
