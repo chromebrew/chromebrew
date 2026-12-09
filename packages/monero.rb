@@ -3,7 +3,7 @@ require 'package'
 class Monero < Package
   description 'Private, decentralized cryptocurrency that keeps your finances confidential and secure.'
   homepage 'https://www.getmonero.org/'
-  version '0.18.5.4'
+  version '0.18.5.5'
   license 'The Cryptonote developers,The Boolberry developers,MIT'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.27'
@@ -14,9 +14,9 @@ class Monero < Package
      x86_64: "https://downloads.getmonero.org/cli/monero-linux-x64-v#{version}.tar.bz2"
   })
   source_sha256({
-    aarch64: '124883ebd8b3e19fb9000bc051dd9a28958a1a383455af78b539362b0d59094f',
-     armv7l: '124883ebd8b3e19fb9000bc051dd9a28958a1a383455af78b539362b0d59094f',
-     x86_64: 'ba2928962c101b609434bf8c1b43ad59ebe96c5525977284ca599d8bf0f02d10'
+    aarch64: '2094a84dea46f0787671ba58e48370a75d399b509a12b3b3ed4f53f7352b133f',
+     armv7l: '2094a84dea46f0787671ba58e48370a75d399b509a12b3b3ed4f53f7352b133f',
+     x86_64: '143522112e46ff2a878e96986302da732fa51a34411e4a3a75e75c3775f82978'
   })
 
   no_compile_needed
