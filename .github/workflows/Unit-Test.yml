@@ -1,5 +1,5 @@
 ---
-# Version 2.7
+# Version 2.8
 name: Unit Tests
 on:
   check_run:
@@ -44,6 +44,8 @@ jobs:
         run: echo "$STEPS_CONTEXT"
   setup:
     runs-on: ubuntu-slim
+    permissions:
+      pull-requests: read
     concurrency:
       group: ${{ github.workflow }}-${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }}-${{ github.sha }}
       cancel-in-progress: true
@@ -88,8 +90,6 @@ jobs:
         id: changed-files
         uses: tj-actions/changed-files@v47
         with:
-          base_sha: ${{ steps.get-current-head.outputs.CURRENT_HEAD }}
-          since_last_remote_commit: true
           files_yaml: |
             non-package-non-workflow-non-manifest:
               - '**'
@@ -272,6 +272,13 @@ jobs:
               echo "LIB_SUFFIX=" >> "$GITHUB_ENV"
               ;;
           esac
+      - name: Set up QEMU
+        id: qemu
+        if: ${{ !cancelled() }}
+        uses: docker/setup-qemu-action@v4
+        with:
+          image: tonistiigi/binfmt:latest
+          platforms: all
       - name: Run unit tests
         env:
           GITHUB_EVENT: ${{ github.event_name }}
@@ -313,10 +320,9 @@ jobs:
               echo "Skipping i686 container unit tests."
               exit 0
             else
-              # Add fallbacks for 32-bit architectures not being supported
-              # by host hardware.
-              docker pull tonistiigi/binfmt
-              docker run --privileged --rm tonistiigi/binfmt --install all
+              # Check platform support
+              echo "Checking to see if ${PLATFORM} is supported..."
+              docker run --rm --platform "${PLATFORM}" alpine uname -m
               docker pull --platform "${PLATFORM}" "${CONTAINER}"
               # See https://github.com/containerd/containerd/pull/7566#issuecomment-1461134737 for why we set ulimit.
               docker run \
