@@ -14,10 +14,10 @@ class Sudo_rs < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f9027c4bc78955b496f7e306084471e242a6ea2d38b23dfe7f5d51b85b87706b',
-     armv7l: 'f9027c4bc78955b496f7e306084471e242a6ea2d38b23dfe7f5d51b85b87706b',
-       i686: '63fbfdce96d1a4ea6720b275d402ac0da62d5375b014fe4838606c0ed3023e8b',
-     x86_64: 'de994a019c6541b1b084f2071db8dc24318783d55c55c2c5b06ee096db69b0a5'
+    aarch64: '264c67712e43669bb82eddbf0446a591f99f4f8d6b11f412efafd87f47fe1e07',
+     armv7l: '264c67712e43669bb82eddbf0446a591f99f4f8d6b11f412efafd87f47fe1e07',
+       i686: 'a4766b3f4d54f325caa0c031ebf1174b97aec192fa6ea440cbc7887490205d37',
+     x86_64: '0b1cfac8fbd080bf06ec7243b141ebcc098d147e28ac948d29c08ecf18733896'
   })
 
   depends_on 'gcc_lib' => :executable
