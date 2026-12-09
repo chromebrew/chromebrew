@@ -1,5 +1,5 @@
 ---
-# Version 2.2
+# Version 2.3
 name: Build
 run-name: Build ${{ inputs.packages_to_build }} for ${{ inputs.build-on }} on branch ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} requested by @${{ github.actor }}
 on:
@@ -300,6 +300,13 @@ jobs:
               echo "LIB_SUFFIX=" >> "$GITHUB_ENV"
               ;;
           esac
+      - name: Set up QEMU
+        id: qemu
+        if: ${{ !cancelled() }}
+        uses: docker/setup-qemu-action@v4
+        with:
+          image: tonistiigi/binfmt:latest
+          platforms: all
       - name: Run Updater in container
         id: run-updater
         if: ${{ !cancelled() }}
@@ -371,10 +378,9 @@ jobs:
               CREW_MAX_BUILD_TIME_PASSTHROUGH+=" "
               CREW_MAX_BUILD_TIME_PASSTHROUGH+=CREW_MAX_BUILD_TIME=${CREW_MAX_BUILD_TIME}
             fi
-            # Add fallbacks for 32-bit architectures not being supported
-            # by host hardware.
-            docker pull tonistiigi/binfmt
-            docker run --privileged --rm tonistiigi/binfmt --install all
+            # Check platform support
+            echo "Checking to see if ${PLATFORM} is supported..."
+            docker run --rm --platform "${PLATFORM}" alpine uname -m
             docker run \
               --rm \
               --platform "${PLATFORM}" \
