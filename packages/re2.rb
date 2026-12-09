@@ -11,10 +11,10 @@ class Re2 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0f320d1720c8a11c0c056fa32d2eab84b6e0bd5acb38af28835134b6e13e6932',
-     armv7l: '0f320d1720c8a11c0c056fa32d2eab84b6e0bd5acb38af28835134b6e13e6932',
-       i686: 'be21ad7660d9d33cf173b1ec366d8b6a41c9d150bb6e2fe3e8b4f93eb4f43c0a',
-     x86_64: '87d1931d3494c8c7b4607e337178705f04952b461ca561e38c7bbad22504476b'
+    aarch64: 'd20b3e3429cea4384ec5d83a8299733cf2e1c91cb6420aa91eda76b6a7b64e56',
+     armv7l: 'd20b3e3429cea4384ec5d83a8299733cf2e1c91cb6420aa91eda76b6a7b64e56',
+       i686: 'b9ad0d63109fbe65ecf4319ab922fe318813f4d97725512f2528f7bfdb4a3a50',
+     x86_64: '99258d5ac01584ae06b11853823cf296e1f11dd421321beb538e7f91e5f0b6f1'
   })
 
   depends_on 'abseil_cpp' => :library
