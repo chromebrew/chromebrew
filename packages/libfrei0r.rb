@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Libfrei0r < CMake
   description 'Minimalistic API for a collection of free video effect plugins.'
   homepage 'https://frei0r.dyne.org/'
-  version '3.7.1'
+  version '3.8.0'
   license 'GPL-2'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/dyne/frei0r.git'
@@ -11,9 +11,9 @@ class Libfrei0r < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '97c9b292c699a6a595085e9c271142520a162ecb917b09063fbb1eec55d7b328',
-     armv7l: '97c9b292c699a6a595085e9c271142520a162ecb917b09063fbb1eec55d7b328',
-     x86_64: '33acc9967300b85bb92c80bcbcf0d060c9207df16fc1ba816ddf67247512fd27'
+    aarch64: '10a6a719d2680a39e1f4cd2352346347d0a373a497ad0e5f88c29457f028c77c',
+     armv7l: '10a6a719d2680a39e1f4cd2352346347d0a373a497ad0e5f88c29457f028c77c',
+     x86_64: '8f2cc4c175de45ad7b912af277fa30d7ef4d18e8f23818b10a8aedda8b0457a4'
   })
 
   depends_on 'cairo' => :library
