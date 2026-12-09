@@ -3,11 +3,11 @@ require 'package'
 class Perl_yaml_tiny < Package
   description 'YAML::Tiny - Read/Write YAML files with as little code as possible'
   homepage 'https://metacpan.org/pod/YAML::Tiny'
-  version "1.76-#{CREW_PERL_VER}"
+  version "1.77-#{CREW_PERL_VER}"
   license 'GPL-1+ or Artistic'
   compatibility 'all'
   source_url "https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-#{version.split('-')[0]}.tar.gz"
-  source_sha256 'a8d584394cf069bf8f17cba3dd5099003b097fce316c31fb094f1b1c171c08a3'
+  source_sha256 'be2be7de3eacc14a384958ea43a23366985447a5a47c5b4294c452771df1f7a3'
   binary_compression 'tar.zst'
 
   binary_sha256({
