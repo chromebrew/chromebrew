@@ -3,11 +3,11 @@ require 'buildsystems/cmake'
 class Re2 < CMake
   description 'RE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python.'
   homepage 'https://github.com/google/re2/'
-  version '2025-11-05'
+  version '2026-12-08'
   license 'BSD'
   compatibility 'all'
   source_url "https://github.com/google/re2/archive/#{version}.tar.gz"
-  source_sha256 '87f6029d2f6de8aa023654240a03ada90e876ce9a4676e258dd01ea4c26ffd67'
+  source_sha256 'd1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e'
   binary_compression 'tar.zst'
 
   binary_sha256({
