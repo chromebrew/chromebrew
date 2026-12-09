@@ -3,7 +3,7 @@ require 'package'
 class Glab < Package
   description 'A GitLab CLI tool bringing GitLab to your command line'
   homepage 'https://gitlab.com/gitlab-org/cli'
-  version '1.135.0'
+  version '1.136.0'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Glab < Package
      x86_64: "https://gitlab.com/gitlab-org/cli/-/releases/v#{version}/downloads/glab_#{version}_linux_amd64.tar.gz"
   })
   source_sha256({
-    aarch64: '1a7f914210b114c596dc04d30a59be2880b9feda6d9fd1fe6a5fa5447bddf719',
-     armv7l: '1a7f914210b114c596dc04d30a59be2880b9feda6d9fd1fe6a5fa5447bddf719',
-       i686: 'e43bf8986902e85d8431abcb15eb8483e3c9f06583e2cef7d67e73312509c708',
-     x86_64: '45d86ac243d76370c5c9e0bcd7766e4fe3096b842a871acf0736d94c8a9a6536'
+    aarch64: '45d98db8b76bc0fea16a50ce687fd7751e3c980ae0741306603f0f78ff6da1f7',
+     armv7l: '45d98db8b76bc0fea16a50ce687fd7751e3c980ae0741306603f0f78ff6da1f7',
+       i686: 'ca6a2b7928f1444774d1cb85a8b29abe5a98a823010f62361d61a5e4a043ebb3',
+     x86_64: 'e2fbfd86f1fd4387e43b65390cc4afaaae4b4c35c774c79c12fb1f5cf149d235'
   })
 
   no_compile_needed
