@@ -10,9 +10,9 @@ class Py3_oci_cli < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e1d48d3ef1bfb2882a6b7582320469003b6ead093cf5f7759857659d96f0943f',
-     armv7l: 'e1d48d3ef1bfb2882a6b7582320469003b6ead093cf5f7759857659d96f0943f',
-     x86_64: 'c925f6fcb85069fa7a000e7b4aaa457169d7fa9516d5ba581ff887d2c626baf0'
+    aarch64: 'ef0ee76b416859ab78ee6d90cba20a09a686c0b081cb56497075869fd36d1290',
+     armv7l: 'ef0ee76b416859ab78ee6d90cba20a09a686c0b081cb56497075869fd36d1290',
+     x86_64: '09f47b7ea2232a985973855866ecda9a86856817b6aafd34fca91622d36856b7'
   })
 
   depends_on 'py3_arrow'
