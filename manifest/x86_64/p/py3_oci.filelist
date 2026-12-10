@@ -1,10 +1,10 @@
-# Total size: 431754390
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/oci-2.193.0.dist-info/top_level.txt
+# Total size: 432309812
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/oci-2.194.0.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/oci/__init__.py
 /usr/local/lib/python3.15/site-packages/oci/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/__pycache__/_log_redaction.cpython-315.pyc
@@ -3204,6 +3204,7 @@
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_backup_configuration.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_backup_configuration_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_backup_summary.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_based_patching_configs.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_level_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_level_manage_bds_certificate_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/bds/models/__pycache__/node_replace_configuration.cpython-315.pyc
@@ -3381,6 +3382,7 @@
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_backup_configuration.py
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_backup_configuration_summary.py
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_backup_summary.py
+/usr/local/lib/python3.15/site-packages/oci/bds/models/node_based_patching_configs.py
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_level_details.py
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_level_manage_bds_certificate_details.py
 /usr/local/lib/python3.15/site-packages/oci/bds/models/node_replace_configuration.py
@@ -6448,6 +6450,7 @@
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/dhcp_option.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/dhcp_options.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/dhcp_search_domain_option.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/diagnostic_reboot_action_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/dpd_config.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/drg.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/core/models/__pycache__/drg_attachment.cpython-315.pyc
@@ -7188,6 +7191,7 @@
 /usr/local/lib/python3.15/site-packages/oci/core/models/dhcp_option.py
 /usr/local/lib/python3.15/site-packages/oci/core/models/dhcp_options.py
 /usr/local/lib/python3.15/site-packages/oci/core/models/dhcp_search_domain_option.py
+/usr/local/lib/python3.15/site-packages/oci/core/models/diagnostic_reboot_action_details.py
 /usr/local/lib/python3.15/site-packages/oci/core/models/dpd_config.py
 /usr/local/lib/python3.15/site-packages/oci/core/models/drg.py
 /usr/local/lib/python3.15/site-packages/oci/core/models/drg_attachment.py
@@ -9976,6 +9980,7 @@
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_collection.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_definition.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_definition_attestation.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_definition_collection.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_definition_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/report_details.cpython-315.pyc
@@ -10149,6 +10154,9 @@
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/template_baseline_diffs.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/template_baseline_diffs_per_target.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/tls_config.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/trail_deviation_collection.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/trail_deviation_item.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/trail_deviation_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/truncate_table_format_entry.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/udf_format_entry.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/__pycache__/unified_audit_policy.cpython-315.pyc
@@ -10598,6 +10606,7 @@
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_collection.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_definition.py
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_definition_attestation.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_definition_collection.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_definition_summary.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/report_details.py
@@ -10771,6 +10780,9 @@
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/template_baseline_diffs.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/template_baseline_diffs_per_target.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/tls_config.py
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/trail_deviation_collection.py
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/trail_deviation_item.py
+/usr/local/lib/python3.15/site-packages/oci/data_safe/models/trail_deviation_summary.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/truncate_table_format_entry.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/udf_format_entry.py
 /usr/local/lib/python3.15/site-packages/oci/data_safe/models/unified_audit_policy.py
@@ -12008,6 +12020,7 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/oci_key_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/oci_provider_set_key_version_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/oci_vault_key_management_system_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/oci_workload_identity_provider_config.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/ocp_us.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/okv_key_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/oneoff_patch.cpython-315.pyc
@@ -12157,6 +12170,7 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/upgrade_database_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/upgrade_db_system_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/vanity_url_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/vector_user_config.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/version_scheme_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/version_scheme_from_version_series_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/vm_cluster.cpython-315.pyc
@@ -12173,6 +12187,8 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/volume_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/window_preference_detail.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/window_type_description.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/workload_identity_config_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/workload_identity_provider_config_base.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/__pycache__/workload_type.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/database/models/acd_avm_resource_stats.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/action_member.py
@@ -12615,6 +12631,7 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/oci_key_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/oci_provider_set_key_version_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/oci_vault_key_management_system_details.py
+/usr/local/lib/python3.15/site-packages/oci/database/models/oci_workload_identity_provider_config.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/ocp_us.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/okv_key_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/oneoff_patch.py
@@ -12764,6 +12781,7 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/upgrade_database_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/upgrade_db_system_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/vanity_url_details.py
+/usr/local/lib/python3.15/site-packages/oci/database/models/vector_user_config.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/version_scheme_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/version_scheme_from_version_series_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/vm_cluster.py
@@ -12780,6 +12798,8 @@
 /usr/local/lib/python3.15/site-packages/oci/database/models/volume_details.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/window_preference_detail.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/window_type_description.py
+/usr/local/lib/python3.15/site-packages/oci/database/models/workload_identity_config_details.py
+/usr/local/lib/python3.15/site-packages/oci/database/models/workload_identity_provider_config_base.py
 /usr/local/lib/python3.15/site-packages/oci/database/models/workload_type.py
 /usr/local/lib/python3.15/site-packages/oci/database_management/__init__.py
 /usr/local/lib/python3.15/site-packages/oci/database_management/__pycache__/__init__.cpython-315.pyc
@@ -21527,6 +21547,11 @@
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/tool_choice_required.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/tool_definition.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/tool_message.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/topic_configuration.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/topic_definition.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/topic_moderation_example.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/topic_moderation_result.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/topic_moderation_topic_result.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/url_citation.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/usage.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/__pycache__/user_message.cpython-315.pyc
@@ -21665,6 +21690,11 @@
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/tool_choice_required.py
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/tool_definition.py
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/tool_message.py
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/topic_configuration.py
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/topic_definition.py
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/topic_moderation_example.py
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/topic_moderation_result.py
+/usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/topic_moderation_topic_result.py
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/url_citation.py
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/usage.py
 /usr/local/lib/python3.15/site-packages/oci/generative_ai_inference/models/user_message.py
@@ -25285,6 +25315,7 @@
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/hostname.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/hostname_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/http_header_rule.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/icmp_config.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/ip_address.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/ip_based_max_connections_rule.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/ip_max_connections.cpython-315.pyc
@@ -25328,6 +25359,7 @@
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_backend_set_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_health_checker_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_hostname_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_icmp_config_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_listener_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_load_balancer_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/__pycache__/update_load_balancer_shape_details.cpython-315.pyc
@@ -25372,6 +25404,7 @@
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/hostname.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/hostname_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/http_header_rule.py
+/usr/local/lib/python3.15/site-packages/oci/load_balancer/models/icmp_config.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/ip_address.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/ip_based_max_connections_rule.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/ip_max_connections.py
@@ -25415,6 +25448,7 @@
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_backend_set_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_health_checker_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_hostname_details.py
+/usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_icmp_config_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_listener_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_load_balancer_details.py
 /usr/local/lib/python3.15/site-packages/oci/load_balancer/models/update_load_balancer_shape_details.py
@@ -32073,6 +32107,12 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/__pycache__/postgresql_client_composite_operations.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__init__.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_execution_schedule.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_metric.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_policy.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_policy_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_target.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/autoscaling_threshold_rule.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/backup.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/backup_collection.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/backup_copy_details.cpython-315.pyc
@@ -32158,10 +32198,13 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/point_in_time_db_system_source_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/primary_db_instance_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/primary_db_system_source_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/read_replicas_autoscaling_target.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/read_replicas_autoscaling_target_capacity.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/replication_config.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/reset_master_user_password_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/restart_db_instance_in_db_system_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/restore_db_system_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/scheduled_autoscaling_policy.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/shape_collection.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/shape_memory_options.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/shape_ocpu_options.cpython-315.pyc
@@ -32174,6 +32217,7 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/start_db_system_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/storage_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/switch_over_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/threshold_autoscaling_policy.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/update_backup_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/update_configuration_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/update_db_config_params.cpython-315.pyc
@@ -32193,6 +32237,12 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/work_request_resource.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/work_request_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/psql/models/__pycache__/work_request_summary_collection.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_execution_schedule.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_metric.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_policy.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_policy_details.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_target.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/autoscaling_threshold_rule.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/backup.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/backup_collection.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/backup_copy_details.py
@@ -32278,10 +32328,13 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/models/point_in_time_db_system_source_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/primary_db_instance_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/primary_db_system_source_details.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/read_replicas_autoscaling_target.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/read_replicas_autoscaling_target_capacity.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/replication_config.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/reset_master_user_password_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/restart_db_instance_in_db_system_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/restore_db_system_details.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/scheduled_autoscaling_policy.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/shape_collection.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/shape_memory_options.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/shape_ocpu_options.py
@@ -32294,6 +32347,7 @@
 /usr/local/lib/python3.15/site-packages/oci/psql/models/start_db_system_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/storage_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/switch_over_details.py
+/usr/local/lib/python3.15/site-packages/oci/psql/models/threshold_autoscaling_policy.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/update_backup_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/update_configuration_details.py
 /usr/local/lib/python3.15/site-packages/oci/psql/models/update_db_config_params.py
@@ -32471,7 +32525,11 @@
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/long_term_backup_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/metrics.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/metrics_summary.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/network_security_group.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database_aggregation.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database_analytics_collection.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database_analytics_metadata.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database_collection.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protected_database_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/protection_policy.cpython-315.pyc
@@ -32484,10 +32542,12 @@
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/recovery_service_subnet_summary.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/retention_period_value.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/schedule_protected_database_deletion_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/subnet.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/update_long_term_backup_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/update_protected_database_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/update_protection_policy_details.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/update_recovery_service_subnet_details.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/vcn.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/work_request.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/work_request_error.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/__pycache__/work_request_error_collection.cpython-315.pyc
@@ -32510,7 +32570,11 @@
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/long_term_backup_summary.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/metrics.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/metrics_summary.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/network_security_group.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database_aggregation.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database_analytics_collection.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database_analytics_metadata.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database_collection.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/protected_database_summary.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/protection_policy.py
@@ -32523,10 +32587,12 @@
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/recovery_service_subnet_summary.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/retention_period_value.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/schedule_protected_database_deletion_details.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/subnet.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/update_long_term_backup_details.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/update_protected_database_details.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/update_protection_policy_details.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/update_recovery_service_subnet_details.py
+/usr/local/lib/python3.15/site-packages/oci/recovery/models/vcn.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/work_request.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/work_request_error.py
 /usr/local/lib/python3.15/site-packages/oci/recovery/models/work_request_error_collection.py
