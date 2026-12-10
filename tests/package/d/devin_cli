@@ -1,0 +1,3 @@
+#!/bin/bash
+devin -h | head
+devin -V
