@@ -1,4 +1,4 @@
-# Total size: 244338457
+# Total size: 244595927
 /usr/local/bin/go
 /usr/local/bin/gofmt
 /usr/local/share/go/CONTRIBUTING.md
@@ -62,7 +62,8 @@
 /usr/local/share/go/lib/fips140/inprocess.txt
 /usr/local/share/go/lib/fips140/v1.0.0-c2097c7c.zip
 /usr/local/share/go/lib/fips140/v1.0.0.txt
-/usr/local/share/go/lib/fips140/v1.26.0.zip
+/usr/local/share/go/lib/fips140/v1.26.0-cd900eea.zip
+/usr/local/share/go/lib/fips140/v1.26.0.txt
 /usr/local/share/go/lib/hg/goreposum.py
 /usr/local/share/go/lib/time/README
 /usr/local/share/go/lib/time/mkzip.go
@@ -1177,6 +1178,7 @@
 /usr/local/share/go/src/cmd/compile/internal/ssa/pair.go
 /usr/local/share/go/src/cmd/compile/internal/ssa/passbm_test.go
 /usr/local/share/go/src/cmd/compile/internal/ssa/phiopt.go
+/usr/local/share/go/src/cmd/compile/internal/ssa/phiopt_test.go
 /usr/local/share/go/src/cmd/compile/internal/ssa/poset.go
 /usr/local/share/go/src/cmd/compile/internal/ssa/poset_test.go
 /usr/local/share/go/src/cmd/compile/internal/ssa/print.go
@@ -3453,6 +3455,7 @@
 /usr/local/share/go/src/cmd/internal/obj/line.go
 /usr/local/share/go/src/cmd/internal/obj/line_test.go
 /usr/local/share/go/src/cmd/internal/obj/link.go
+/usr/local/share/go/src/cmd/internal/obj/link_test.go
 /usr/local/share/go/src/cmd/internal/obj/loong64/anames.go
 /usr/local/share/go/src/cmd/internal/obj/loong64/asm.go
 /usr/local/share/go/src/cmd/internal/obj/loong64/asm_test.go
@@ -4031,6 +4034,8 @@
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/cache.go
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/client.go
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/dirhash/hash.go
+/usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/mldsa.go
+/usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/mldsa_stub.go
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/note.go
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/server.go
 /usr/local/share/go/src/cmd/vendor/golang.org/x/mod/sumdb/test.go
@@ -5540,6 +5545,8 @@
 /usr/local/share/go/src/crypto/tls/key_schedule.go
 /usr/local/share/go/src/crypto/tls/key_schedule_test.go
 /usr/local/share/go/src/crypto/tls/link_test.go
+/usr/local/share/go/src/crypto/tls/policy.go
+/usr/local/share/go/src/crypto/tls/policy_test.go
 /usr/local/share/go/src/crypto/tls/prf.go
 /usr/local/share/go/src/crypto/tls/prf_test.go
 /usr/local/share/go/src/crypto/tls/quic.go
@@ -7716,6 +7723,9 @@
 /usr/local/share/go/src/internal/goversion/goversion.go
 /usr/local/share/go/src/internal/lazyregexp/lazyre.go
 /usr/local/share/go/src/internal/lazytemplate/lazytemplate.go
+/usr/local/share/go/src/internal/mediatype/consume_test.go
+/usr/local/share/go/src/internal/mediatype/mediatype.go
+/usr/local/share/go/src/internal/mediatype/mediatype_test.go
 /usr/local/share/go/src/internal/msan/doc.go
 /usr/local/share/go/src/internal/msan/msan.go
 /usr/local/share/go/src/internal/msan/nomsan.go
@@ -10515,6 +10525,7 @@
 /usr/local/share/go/src/runtime/race/testdata/issue12225_test.go
 /usr/local/share/go/src/runtime/race/testdata/issue12664_test.go
 /usr/local/share/go/src/runtime/race/testdata/issue13264_test.go
+/usr/local/share/go/src/runtime/race/testdata/issue82771_test.go
 /usr/local/share/go/src/runtime/race/testdata/main_test.go
 /usr/local/share/go/src/runtime/race/testdata/map_test.go
 /usr/local/share/go/src/runtime/race/testdata/mop_test.go
@@ -14777,9 +14788,13 @@
 /usr/local/share/go/test/fixedbugs/issue81687.go
 /usr/local/share/go/test/fixedbugs/issue8183.go
 /usr/local/share/go/test/fixedbugs/issue81863.go
+/usr/local/share/go/test/fixedbugs/issue81990.go
 /usr/local/share/go/test/fixedbugs/issue8280.dir/a.go
 /usr/local/share/go/test/fixedbugs/issue8280.dir/b.go
 /usr/local/share/go/test/fixedbugs/issue8280.go
+/usr/local/share/go/test/fixedbugs/issue82825.go
+/usr/local/share/go/test/fixedbugs/issue82865.go
+/usr/local/share/go/test/fixedbugs/issue83036.go
 /usr/local/share/go/test/fixedbugs/issue8311.go
 /usr/local/share/go/test/fixedbugs/issue8325.go
 /usr/local/share/go/test/fixedbugs/issue8336.go
