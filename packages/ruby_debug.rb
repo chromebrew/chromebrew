@@ -3,17 +3,17 @@ require 'buildsystems/ruby'
 class Ruby_debug < RUBY
   description 'The debug library provides debugging functionality to Ruby (MRI) 2.7 and later.'
   homepage 'https://github.com/ruby/debug'
-  version "1.11.1-#{CREW_RUBY_VER}"
+  version "1.11.2-#{CREW_RUBY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0ac1a3cfe5d8e32b22ea1cc40fc43da8101527b3a29527fd377f6d088c4b841e',
-     armv7l: '0ac1a3cfe5d8e32b22ea1cc40fc43da8101527b3a29527fd377f6d088c4b841e',
-       i686: '08a57d34a170a3ae46277d32b5b1afa7aa7ab1c59f356221d0ddf3e39dcfdb44',
-     x86_64: '12cf6ca041125b269134f00c594b3ecfcda9afdd3ad52661679708b1ab03f0bd'
+    aarch64: 'dac159a23e0a767901ae6ecc59f30fae22e513212090915065501d018758724d',
+     armv7l: 'dac159a23e0a767901ae6ecc59f30fae22e513212090915065501d018758724d',
+       i686: 'd84a7d53e457f061fe62b9e393a504124403a2578f49b9e8e48b7d1e0536b4f9',
+     x86_64: 'f12034920667733ed97b9cf535b4bb1c67adca4c3538a446e4261828c73ed065'
   })
 
   depends_on 'glibc' => :library
