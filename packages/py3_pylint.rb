@@ -13,10 +13,10 @@ class Py3_pylint < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fd65119503c676db09f1846c3e5144609af64aa4936d496f337c41c5771d2054',
-     armv7l: 'fd65119503c676db09f1846c3e5144609af64aa4936d496f337c41c5771d2054',
-       i686: '25a06c2c3b89b7ff2b9a1339284a714005ec96ccc3a51f82554573a8ead9cdbc',
-     x86_64: 'da8ed8a115b680efa5f8bbdf0fee6347b5c89c3dce104732e0fdebf7ed8dc429'
+    aarch64: 'a7a6200f3689c50e7e078c4adf26ed39f9ad3a1a9bd72275a2c85c8dcce8d10b',
+     armv7l: 'a7a6200f3689c50e7e078c4adf26ed39f9ad3a1a9bd72275a2c85c8dcce8d10b',
+       i686: 'fed72455a275b0982d507b15eb94a0762f0811fae81d7b425dd3ad083051b612',
+     x86_64: '3e1adc26fd122b8d0e06c2cba7cd7a421a660486be4418c228d2f8ae77974be0'
   })
 
   depends_on 'python3' => :logical
