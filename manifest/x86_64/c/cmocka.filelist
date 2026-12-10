@@ -1,5 +1,6 @@
-# Total size: 327852
+# Total size: 330855
 /usr/local/include/cmocka.h
+/usr/local/include/cmocka_assert.h
 /usr/local/include/cmocka_pbc.h
 /usr/local/include/cmocka_version.h
 /usr/local/lib64/cmake/cmocka/cmocka-config-version.cmake
@@ -8,5 +9,5 @@
 /usr/local/lib64/cmake/cmocka/cmocka-targets.cmake
 /usr/local/lib64/libcmocka.so
 /usr/local/lib64/libcmocka.so.0
-/usr/local/lib64/libcmocka.so.1.0.4
+/usr/local/lib64/libcmocka.so.1.0.5
 /usr/local/lib64/pkgconfig/cmocka.pc
