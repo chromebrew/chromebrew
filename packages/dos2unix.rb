@@ -3,11 +3,11 @@ require 'package'
 class Dos2unix < Package
   description 'dos2unix includes utilities to convert text files with DOS or Mac line endings to Unix line endings and vice versa.'
   homepage 'http://freecode.com/projects/dos2unix'
-  version '7.5.7'
+  version '7.5.8'
   license 'BSD-2'
   compatibility 'all'
   source_url "https://downloads.sourceforge.net/project/dos2unix/dos2unix/#{version}/dos2unix-#{version}.tar.gz"
-  source_sha256 '669ee27120ae71589f638fe3a167d6ea54f8633f5ab1b282551bd7a7c9510dfa'
+  source_sha256 '2f45beb650f3e84c3b8ae7f284d250c270166d0e1bba5a023e1cc64e1f6c4232'
   binary_compression 'tar.zst'
 
   binary_sha256({
