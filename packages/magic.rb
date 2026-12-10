@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Magic < Autotools
   description 'Magic is a venerable VLSI layout tool'
   homepage 'http://opencircuitdesign.com/magic/'
-  version '8.3.710'
+  version '8.3.711'
   license 'HPND-UC-export-US'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/RTimothyEdwards/magic.git'
@@ -11,9 +11,9 @@ class Magic < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8691da29f4da4436ad0a515ab6dc0a29bdc1ffc9c2367b685ace89a7cbee6085',
-     armv7l: '8691da29f4da4436ad0a515ab6dc0a29bdc1ffc9c2367b685ace89a7cbee6085',
-     x86_64: '31543b3bacf12c2409003ce162642aada41d35995b97880cdc48ff37c00508ff'
+    aarch64: '5947002e7d1bf7f3ccbe1828ec248361ed05a876223d4d1fcdd02b20e44fd223',
+     armv7l: '5947002e7d1bf7f3ccbe1828ec248361ed05a876223d4d1fcdd02b20e44fd223',
+     x86_64: '2a0d35aee5d23508c2d84896797ed261f918b0ed977eea6391b6aab9f46ed9da'
   })
 
   depends_on 'cairo' => :executable
