@@ -3,12 +3,12 @@ require 'package'
 class Qwen < Package
   description 'An open-source AI coding agent that lives in your terminal.'
   homepage 'https://qwenlm.github.io/qwen-code-docs/en/users/overview'
-  version '0.24.6'
+  version '0.29.9'
   license 'Apache-2.0'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/QwenLM/qwen-code/releases/download/v#{version}/qwen-code-linux-x64.tar.gz"
-  source_sha256 'e9ba9793a974cb259081ad44998bf3fe24e746ff5108860529968dbc910b7761'
+  source_sha256 'f09c17f2746dba66dcfa6376958a9b351fbe62f01967f0940e3debcc79117301'
 
   no_compile_needed
 
