@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_pystemmer < Pip
   description 'Snowball stemming algorithms, for information retrieval'
   homepage 'http://snowball.tartarus.org'
-  version "3.1.0-#{CREW_PY_VER}"
+  version "3.2.1-#{CREW_PY_VER}"
   license 'BSD MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3468f71f801bf8d16f2bb2fb775e7771ec50500d19a4b430f09d3e1043b0a061',
-     armv7l: '3468f71f801bf8d16f2bb2fb775e7771ec50500d19a4b430f09d3e1043b0a061',
-       i686: '71f2160b6d77cc93bd278430ac1609158004837de2dd1362756ab29cae0b1db5',
-     x86_64: 'f29210d02847c6b7503198484f67bbc8d531f5307d19d5fe9043f695d296b9d4'
+    aarch64: 'f3536c7674a0f1d9a1f280cb70b661c3d926927b93380264d1da4eab2b6cefe3',
+     armv7l: 'f3536c7674a0f1d9a1f280cb70b661c3d926927b93380264d1da4eab2b6cefe3',
+       i686: 'd4e35f6e639f6250554aaaa42ece9bedadcbb9c28b5ff067a7d94054e23af025',
+     x86_64: 'a7958c34695ff2b767ae2ee7f983fa96b0c0b479a2a0bf386883c99d4846d3a0'
   })
 
   depends_on 'glibc' => :library
