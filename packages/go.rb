@@ -3,7 +3,7 @@ require 'package'
 class Go < Package
   description 'Go is an open source programming language that makes it easy to build simple, reliable, and efficient software.'
   homepage 'https://go.dev'
-  version '1.27.4'
+  version '1.27.5'
   license 'BSD'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Go < Package
      x86_64: "https://go.dev/dl/go#{version}.linux-amd64.tar.gz"
   })
   source_sha256({
-    aarch64: 'e50964c41c6e187375387939e2f380de7250eba44e2259dfeb75c540d9d585c3',
-     armv7l: 'e50964c41c6e187375387939e2f380de7250eba44e2259dfeb75c540d9d585c3',
-       i686: '6ecb45737d2315acb0dbbc97ea8e13e7c19d4c796abe8d68907c40bce6f50bf7',
-     x86_64: '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'
+    aarch64: '405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66',
+     armv7l: '405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66',
+       i686: '55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1',
+     x86_64: '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
   })
 
   conflicts_ok # FIXME: Remove this when file conflicts between go and gcc are fixed
