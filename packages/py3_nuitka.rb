@@ -10,10 +10,10 @@ class Py3_nuitka < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4dd5d3cac487443d5b830f54c29f162caf1075e6cd8cf0d313b5bd0182181072',
-     armv7l: '4dd5d3cac487443d5b830f54c29f162caf1075e6cd8cf0d313b5bd0182181072',
-       i686: 'b5b73505efc61156e032cbf0c259404d4075d0941299b15bb7b3b7678da4be72',
-     x86_64: '2fba8eadb3525e6e7a2c79dd54d263ee452753e03a64f32a30bdd7310af5b58e'
+    aarch64: '01f3e38bd01dc4dd5a7a1b07f54b5bc663711cadecb866fcffc6d5a8e211831a',
+     armv7l: '01f3e38bd01dc4dd5a7a1b07f54b5bc663711cadecb866fcffc6d5a8e211831a',
+       i686: '388245ffee02fb3bb48107f193c29fdf21480be6300c6db8b6247822dc04f5ad',
+     x86_64: 'a15f1cd304c545c587184e73acaa9e9941a7b1daab03ecf4e3adcfeec83e43f0'
   })
 
   depends_on 'python3' => :logical
