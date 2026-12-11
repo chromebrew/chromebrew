@@ -11,10 +11,10 @@ class Curl < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9c56ea96f2858668cde8d82452dc9b5fd54d442482742d26e1fea21f6cbcf2df',
-     armv7l: '9c56ea96f2858668cde8d82452dc9b5fd54d442482742d26e1fea21f6cbcf2df',
-       i686: 'd432934e08eb58e8177fdd621f730de2353e8cc1300eeaa43fef4ebbf2b4e1a2',
-     x86_64: '7fe41473b93e08701b5ce75dbf65c170c3a6399cd06abf710ba28e7b445c06d5'
+    aarch64: 'ff04500df83b4e7aed00ac6573a35f6eab374ae1008603ba2f75e671f6179b7c',
+     armv7l: 'ff04500df83b4e7aed00ac6573a35f6eab374ae1008603ba2f75e671f6179b7c',
+       i686: '38220dcb358499cbd3ffb62aec97038a1102e48826b806950775e55964aeffca',
+     x86_64: 'c4e5ee6d94c389fb8ad3ae77c35ae883c034dc49dd0ec1919b764cda80e9f200'
   })
 
   depends_on 'brotli' => :library
