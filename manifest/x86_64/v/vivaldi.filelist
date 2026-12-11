@@ -1,4 +1,4 @@
-# Total size: 493159602
+# Total size: 492976454
 /usr/local/bin/vivaldi
 /usr/local/bin/vivaldi-stable
 /usr/local/etc/cron.daily/vivaldi
@@ -408,7 +408,7 @@
 /usr/local/share/vivaldi/resources/vivaldi/adblocker_resources/redirectable_resources.json
 /usr/local/share/vivaldi/resources/vivaldi/background-bundle.js
 /usr/local/share/vivaldi/resources/vivaldi/background-common-bundle.js
-/usr/local/share/vivaldi/resources/vivaldi/background-service-worker-68d3b9d8d73d2ff1c147301ba3ff8fb2.js
+/usr/local/share/vivaldi/resources/vivaldi/background-service-worker-c9b6ccc557cdb0f60c03f773a86709ae.js
 /usr/local/share/vivaldi/resources/vivaldi/bundle-mailreader-worker.js
 /usr/local/share/vivaldi/resources/vivaldi/bundle.js
 /usr/local/share/vivaldi/resources/vivaldi/components/mail/mail.html
@@ -701,6 +701,7 @@
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_com.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_game.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_net.png
+/usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_radio.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_social.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldi_webmail_com.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/favicons/vivaldia_games.png
@@ -1035,6 +1036,7 @@
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_community.gif
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_community.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_game.png
+/usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_radio.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_social.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldia_games.png
 /usr/local/share/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vk.png
