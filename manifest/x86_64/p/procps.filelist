@@ -1,4 +1,4 @@
-# Total size: 3595442
+# Total size: 3799294
 /usr/local/bin/free
 /usr/local/bin/hugetop
 /usr/local/bin/kill
@@ -28,7 +28,7 @@
 /usr/local/lib64/libproc2.la
 /usr/local/lib64/libproc2.so
 /usr/local/lib64/libproc2.so.1
-/usr/local/lib64/libproc2.so.1.0.2
+/usr/local/lib64/libproc2.so.1.0.3
 /usr/local/lib64/pkgconfig/libproc2.pc
 /usr/local/sbin/sysctl
 /usr/local/share/doc/procps-ng/FAQ
@@ -39,6 +39,7 @@
 /usr/local/share/locale/fr/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/ka/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/ko/LC_MESSAGES/procps-ng.mo
+/usr/local/share/locale/lv/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/pl/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/pt_BR/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/ro/LC_MESSAGES/procps-ng.mo
@@ -46,6 +47,7 @@
 /usr/local/share/locale/uk/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/vi/LC_MESSAGES/procps-ng.mo
 /usr/local/share/locale/zh_CN/LC_MESSAGES/procps-ng.mo
+/usr/local/share/locale/zh_TW/LC_MESSAGES/procps-ng.mo
 /usr/local/share/man/man1/free.1.zst
 /usr/local/share/man/man1/hugetop.1.zst
 /usr/local/share/man/man1/kill.1.zst
