@@ -6,7 +6,7 @@ require 'buildsystems/autotools'
 class Libabigail < Autotools
   description 'ABI Generic Analysis and Instrumentation Library'
   homepage 'https://sourceware.org/libabigail/'
-  version "3.0-#{CREW_PY_VER}"
+  version "3.1-#{CREW_PY_VER}"
   license 'Apache'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://sourceware.org/git/libabigail.git'
@@ -14,9 +14,9 @@ class Libabigail < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '417416e37d9e13cb248dac25347c86ca388499592de7df4b5a2cb2444c4d81d0',
-     armv7l: '417416e37d9e13cb248dac25347c86ca388499592de7df4b5a2cb2444c4d81d0',
-     x86_64: 'bebbda2de8b966e1ea6b9a7dcf4e96958815770c3459cf4684013d5419a3e959'
+    aarch64: 'f3930072e3796e8cec24abd7b3afcb62785f0e5ce5777d630ab05149757c247b',
+     armv7l: 'f3930072e3796e8cec24abd7b3afcb62785f0e5ce5777d630ab05149757c247b',
+     x86_64: 'c72568013a89dbafa1c9a0db1ec671a850059e749f7257125766da42f742ab43'
   })
 
   depends_on 'binutils' => :library

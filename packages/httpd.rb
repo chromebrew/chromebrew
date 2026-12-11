@@ -3,17 +3,17 @@ require 'buildsystems/autotools'
 class Httpd < Autotools
   description 'The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows.'
   homepage 'https://httpd.apache.org/'
-  version '2.4.71'
+  version '2.4.72'
   license 'GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://dlcdn.apache.org/httpd/httpd-#{version}.tar.bz2"
-  source_sha256 '2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62'
+  source_sha256 'da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a6f12e50c6ac55e4bb38d0c126fff398aad435627759e914110c37dd6f365ed5',
-     armv7l: 'a6f12e50c6ac55e4bb38d0c126fff398aad435627759e914110c37dd6f365ed5',
-     x86_64: 'e36eb83704c1b2f8d84f28b772df487ecb03ccc478d4325af7952b52531a76f9'
+    aarch64: '3d6c46953507d3b3a51a0a28babe142ffcc975a793cf2fe4f47c465bffdce749',
+     armv7l: '3d6c46953507d3b3a51a0a28babe142ffcc975a793cf2fe4f47c465bffdce749',
+     x86_64: '10343f3bad76d0d41c243f37865a093ef0f24917dbf1dc7dcabb7fdb98bfb436'
   })
 
   depends_on 'apr' => :executable
