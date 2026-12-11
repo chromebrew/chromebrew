@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Libunbound < Autotools
   description 'Unbound is a validating, recursive, and caching DNS resolver.'
   homepage 'https://nlnetlabs.nl/projects/unbound/about/'
-  version '1.26.2'
+  version '1.26.3'
   license 'BSD and GPL-2'
   compatibility 'all'
   source_url "https://nlnetlabs.nl/downloads/unbound/unbound-#{version}.tar.gz"
-  source_sha256 'd8ee7aa6bbb3ff1be7d9e57637d0d0ec2f18273a8efff1a0afe2c665858b96f7'
+  source_sha256 '9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04'
   binary_compression 'tar.zst'
 
   binary_sha256({
