@@ -11,10 +11,10 @@ class Pupnp < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0de473af4937abbed8481fccc2ade0afb38b5db74afac29d2413542b321e8100',
-     armv7l: '0de473af4937abbed8481fccc2ade0afb38b5db74afac29d2413542b321e8100',
-       i686: '1be3b24d21ee146cbc1ef16c218aea70f8e54e1f878913e2b9c89ac8de7d4c7e',
-     x86_64: 'c08abc7ff01116fad9f2906a3e7db23b178709b15df3974914dcfcd526feb729'
+    aarch64: 'dcd3c6f4d796a8066187d4bdd73d3e2077db753441aff0bb77678ace47920230',
+     armv7l: 'dcd3c6f4d796a8066187d4bdd73d3e2077db753441aff0bb77678ace47920230',
+       i686: 'aac7dd5eb4327d02ec3a3c037437d5ac8c8bbb815cb3a08123c2a14c5e1a0623',
+     x86_64: 'e0c30ef109573f0311f2632b2d71af30553d47d0c17b71a65c4d8c11555a5772'
   })
 
   depends_on 'glibc' => :library
