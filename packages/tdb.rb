@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Tdb < Autotools
   description 'tdb is a simple database API for sharing structures between parts of Samba'
   homepage 'https://tdb.samba.org/'
-  version "1.4.15-#{CREW_PY_VER}"
+  version "1.4.16-#{CREW_PY_VER}"
   license 'GPL-3'
   compatibility 'all'
   source_url "https://www.samba.org/ftp/tdb/tdb-#{version.split('-').first}.tar.gz"
-  source_sha256 'fba09d8df1f1b9072aeae8e78b2bd43c5afef20b2f6deefa633aa14a377a8dd2'
+  source_sha256 '2e0482c4c8578f0b740bff6b849dbe8a0c79e601edbf4f8fe25f2bee58b98ec8'
   binary_compression 'tar.zst'
 
   binary_sha256({
