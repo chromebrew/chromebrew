@@ -1,12 +1,12 @@
-# Total size: 529458
+# Total size: 538495
 /usr/local/bin/idna
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/idna-3.21.dist-info/licenses/LICENSE.md
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/idna-3.22.dist-info/licenses/LICENSE.md
 /usr/local/lib/python3.15/site-packages/idna/__init__.py
 /usr/local/lib/python3.15/site-packages/idna/__main__.py
 /usr/local/lib/python3.15/site-packages/idna/__pycache__/__init__.cpython-315.pyc
