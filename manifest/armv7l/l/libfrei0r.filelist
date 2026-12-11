@@ -1,4 +1,4 @@
-# Total size: 1735837
+# Total size: 1782971
 /usr/local/include/frei0r.h
 /usr/local/include/frei0r.hpp
 /usr/local/include/frei0r/blur.h
@@ -7,6 +7,7 @@
 /usr/local/include/frei0r/cfc.h
 /usr/local/include/frei0r/colorspace.h
 /usr/local/include/frei0r/math.h
+/usr/local/include/frei0r/rgba.h
 /usr/local/lib/frei0r-1/3dflippo.so
 /usr/local/lib/frei0r-1/3dperspective.so
 /usr/local/lib/frei0r-1/B.so
