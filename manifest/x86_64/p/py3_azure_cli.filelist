@@ -1,4 +1,4 @@
-# Total size: 220893390
+# Total size: 220893397
 /usr/local/bin/az
 /usr/local/bin/az.bat
 /usr/local/bin/az.completion.sh
@@ -9416,10 +9416,10 @@
 /usr/local/lib/python3.15/site-packages/azure/cli/command_modules/vm/operations/vmss_extension_image.py
 /usr/local/lib/python3.15/site-packages/azure/cli/command_modules/vm/operations/vmss_lifecycle_hook_event.py
 /usr/local/lib/python3.15/site-packages/azure/cli/command_modules/vm/operations/vmss_vms.py
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/licenses/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/azure_cli-2.94.0.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/licenses/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/azure_cli-2.94.1.dist-info/top_level.txt
