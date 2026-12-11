@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_azure_cli < Pip
   description 'Next generation multi-platform command line experience for Azure.'
   homepage 'https://pypi.org/project/azure-cli/'
-  version "2.94.0-#{CREW_PY_VER}"
+  version "2.94.1-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a84ef64056d1690f7c93627e0d4192754e489257d239661b69e3e172a092a763',
-     armv7l: 'a84ef64056d1690f7c93627e0d4192754e489257d239661b69e3e172a092a763',
-       i686: 'af89cce0407e3bbb175772f606ddbefde553e90cfcce7193492d1de3ba7b6e8a',
-     x86_64: '0b90d59aaf4e5e0606310d3871cd9041100b6221a98286c68c7ee23e18499158'
+    aarch64: '9ad33806a9e630b38d8f12b470b7b0c42101b1adf35295756aab3309ac2d4320',
+     armv7l: '9ad33806a9e630b38d8f12b470b7b0c42101b1adf35295756aab3309ac2d4320',
+       i686: 'f02acbb6f4e49956e531a04cb8b5cb3b0457f9012777c10ecc44184207ae2db4',
+     x86_64: '65d3d58b1be7f6e7843725d5696559d00778cfc76d7627f449a39cd5325f75c9'
   })
 
   depends_on 'py3_bcrypt'
