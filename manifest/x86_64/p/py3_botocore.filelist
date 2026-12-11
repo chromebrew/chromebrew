@@ -1,12 +1,12 @@
-# Total size: 23798209
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.44.22.dist-info/top_level.txt
+# Total size: 23821658
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.44.23.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -1529,6 +1529,7 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-ad/2018-05-10/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-ad/2018-05-10/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-ad/2018-05-10/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-ad/2018-05-10/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-scep/2018-05-10/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-scep/2018-05-10/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/pca-connector-scep/2018-05-10/service-2.json.gz
