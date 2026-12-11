@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Httpd < Autotools
   description 'The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows.'
   homepage 'https://httpd.apache.org/'
-  version '2.4.71'
+  version '2.4.72'
   license 'GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://dlcdn.apache.org/httpd/httpd-#{version}.tar.bz2"
-  source_sha256 '2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62'
+  source_sha256 'da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051'
   binary_compression 'tar.zst'
 
   binary_sha256({
