@@ -3,7 +3,7 @@ require 'package'
 class Dart < Package
   description 'The Dart SDK is a set of tools and libraries for the Dart programming language.  You can find information about Dart online at dartlang.org.'
   homepage 'https://dart.dev'
-  version '3.14.2'
+  version '3.14.3'
   license 'BSD-3'
   compatibility 'aarch64 armv7l x86_64'
 
@@ -13,9 +13,9 @@ class Dart < Package
      x86_64: "https://storage.googleapis.com/dart-archive/channels/stable/release/#{version}/sdk/dartsdk-linux-x64-release.zip"
   })
   source_sha256({
-    aarch64: 'c73143e0248e680fce15af97da8e51ad9aa05e49017b2ab1e7dcfa6106b6cc85',
-     armv7l: 'c73143e0248e680fce15af97da8e51ad9aa05e49017b2ab1e7dcfa6106b6cc85',
-     x86_64: '0cd47a07ebb8dc45d97ad8451448c08db545441005b4592773441e58640acd61'
+    aarch64: '9c210f053e33fc0e73a78b8821dd22cd1634efd30c7b0158856237c95773b29a',
+     armv7l: '9c210f053e33fc0e73a78b8821dd22cd1634efd30c7b0158856237c95773b29a',
+     x86_64: '648ebde962aab334099dcb5f9bbbce7c58e7b89a343ae8b28290c9723bfabe02'
   })
 
   conflicts_with 'flutter'
