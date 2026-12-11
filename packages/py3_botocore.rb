@@ -10,10 +10,10 @@ class Py3_botocore < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '205381ea9709522b53ba2155488e8517ace4f3d71b028c494769d1e34da79255',
-     armv7l: '205381ea9709522b53ba2155488e8517ace4f3d71b028c494769d1e34da79255',
-       i686: 'f9858044067a9f9cf379582e44fb95abc88b83b016455509af2c348eb81e15df',
-     x86_64: '8c66c144479ccc681d55855119b2076b5a6316fd355404ab2d17690e1625ea55'
+    aarch64: 'e08469eff37e6e5ebc1e1c9deee2d5d9963b7b4eda1f750a0d7527507f01f34e',
+     armv7l: 'e08469eff37e6e5ebc1e1c9deee2d5d9963b7b4eda1f750a0d7527507f01f34e',
+       i686: 'b866463c6f5f9ab9544b76aabfaf4d7bc5c3e567b54fead30336af1b3de0dcab',
+     x86_64: '06821bd62fdd2359998f54a708ddfc1b75ec8087ba534d2cfad2e127cbcb78e1'
   })
 
   depends_on 'python3' => :logical
