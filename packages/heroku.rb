@@ -13,8 +13,8 @@ class Heroku < Package
      x86_64: 'https://cli-assets.heroku.com/channels/stable/heroku-linux-x64.tar.xz'
   })
   source_sha256({
-    aarch64: 'f35a3255e7aac6a3ea699bf9c19fd615b5edb7047312a0f2130281ad33711019',
-     armv7l: 'f35a3255e7aac6a3ea699bf9c19fd615b5edb7047312a0f2130281ad33711019',
+    aarch64: 'd9e84b553165d3769d22d09179c9a47cb5cb966de96508ab6bfaa94330fc566c',
+     armv7l: 'd9e84b553165d3769d22d09179c9a47cb5cb966de96508ab6bfaa94330fc566c',
      x86_64: '338233767ca93307dbe23f3fdc08fd0fb918031bae15af845c0eb42d14e8eb3a'
   })
 
