@@ -3,11 +3,11 @@ require 'package'
 class Flutter < Package
   description "Flutter is Google's UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase."
   homepage 'https://flutter.dev/'
-  version '3.50.2'
+  version '3.50.3'
   license 'BSD-3'
   compatibility 'x86_64'
   source_url "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_#{version}-stable.tar.xz"
-  source_sha256 '7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462'
+  source_sha256 '2e33e549e2dc61593bad95296ca55da2bae072c2d84e9c010d80a982037364ce'
 
   depends_on 'libglu'
 
