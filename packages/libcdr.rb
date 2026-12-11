@@ -14,9 +14,9 @@ class Libcdr < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7a620757a50e4b04c61770defbb111299e903767fc1a4fedb7657525bb9942f8',
-     armv7l: '7a620757a50e4b04c61770defbb111299e903767fc1a4fedb7657525bb9942f8',
-     x86_64: '02a0ac69218f22a9be1b80feeb9690acd5517475b8ba3da1b0db1feeb6384174'
+    aarch64: '92dd477893bed29221fd681b62edde53b0b9bea0f6a34c7e90b2cb13c3b014d4',
+     armv7l: '92dd477893bed29221fd681b62edde53b0b9bea0f6a34c7e90b2cb13c3b014d4',
+     x86_64: '83a7ef582f03ec05eec57b0221dd85633b4f064ec8703ceea97eb8b0d804378b'
   })
 
   depends_on 'boost' => :build
