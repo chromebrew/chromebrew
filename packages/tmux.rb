@@ -11,10 +11,10 @@ class Tmux < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1c6915a78ce6ae7f4e57b97cb229e845faab733e6fefcf2900acd1be9c28ab12',
-     armv7l: '1c6915a78ce6ae7f4e57b97cb229e845faab733e6fefcf2900acd1be9c28ab12',
-       i686: '2e8fecfd56e1d887ea53a9b247b8ee12bd085a2cc8337cd7f3ef275e699a9043',
-     x86_64: '383ff27c52798fab669c49ab0578bf9edaf22b2bd171840de4a96aa5d2882d11'
+    aarch64: '5ec2cd1e52616bab02a66d712580e3fd91dec3b6935f805880c25d8915bcf190',
+     armv7l: '5ec2cd1e52616bab02a66d712580e3fd91dec3b6935f805880c25d8915bcf190',
+       i686: 'bf657954159dd49611b574316bd489e2d9e532c43f71793d941f6cdd0538adf9',
+     x86_64: 'ade93be7bbc38bf25d386748dbcec12bbc0921df9cefee801fc4250f12e7341e'
   })
 
   depends_on 'glibc' => :executable
