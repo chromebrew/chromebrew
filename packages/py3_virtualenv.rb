@@ -10,10 +10,10 @@ class Py3_virtualenv < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3772dd1e2ae7596b7f0ff81cdd1411f3df38db622b31c5cb0bac8d6e2cab9702',
-     armv7l: '3772dd1e2ae7596b7f0ff81cdd1411f3df38db622b31c5cb0bac8d6e2cab9702',
-       i686: '10523ab341aba38a1e7c03dd5767f076b5cabd31740766fa0621b3e8fef57d94',
-     x86_64: 'b7a478fa8b0aa74f4f0f332f3bcc6fbcdece7cab80ae13248335348338d613d2'
+    aarch64: 'c753f0621dfff4090dd22fcbad68e2f89b0652d4db2876ec57736a6b60b6bff7',
+     armv7l: 'c753f0621dfff4090dd22fcbad68e2f89b0652d4db2876ec57736a6b60b6bff7',
+       i686: '9f88f8358c87e773e9870cfb601e1c8891672d7f9eedb0b0f0747421227b6a70',
+     x86_64: '1e889f07a32d094f1ce9c9ecc132fef0d7d0f92bfdde682f504d53cf1723e582'
   })
 
   depends_on 'py3_distlib'
