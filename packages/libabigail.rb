@@ -6,7 +6,7 @@ require 'buildsystems/autotools'
 class Libabigail < Autotools
   description 'ABI Generic Analysis and Instrumentation Library'
   homepage 'https://sourceware.org/libabigail/'
-  version "3.0-#{CREW_PY_VER}"
+  version "3.1-#{CREW_PY_VER}"
   license 'Apache'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://sourceware.org/git/libabigail.git'
