@@ -11,9 +11,9 @@ class Httpd < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a6f12e50c6ac55e4bb38d0c126fff398aad435627759e914110c37dd6f365ed5',
-     armv7l: 'a6f12e50c6ac55e4bb38d0c126fff398aad435627759e914110c37dd6f365ed5',
-     x86_64: 'e36eb83704c1b2f8d84f28b772df487ecb03ccc478d4325af7952b52531a76f9'
+    aarch64: '3d6c46953507d3b3a51a0a28babe142ffcc975a793cf2fe4f47c465bffdce749',
+     armv7l: '3d6c46953507d3b3a51a0a28babe142ffcc975a793cf2fe4f47c465bffdce749',
+     x86_64: '10343f3bad76d0d41c243f37865a093ef0f24917dbf1dc7dcabb7fdb98bfb436'
   })
 
   depends_on 'apr' => :executable

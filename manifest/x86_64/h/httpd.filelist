@@ -1,4 +1,4 @@
-# Total size: 29836501
+# Total size: 29969570
 /usr/local/bin/ab
 /usr/local/bin/apachectl
 /usr/local/bin/apxs
@@ -577,6 +577,7 @@
 /usr/local/share/httpd/manual/images/filter_arch.pt-br.png
 /usr/local/share/httpd/manual/images/filter_arch.tr.png
 /usr/local/share/httpd/manual/images/home.gif
+/usr/local/share/httpd/manual/images/httpd_logo.png
 /usr/local/share/httpd/manual/images/index.gif
 /usr/local/share/httpd/manual/images/left.gif
 /usr/local/share/httpd/manual/images/mod_filter_new.gif
