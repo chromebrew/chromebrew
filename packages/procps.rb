@@ -11,10 +11,10 @@ class Procps < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f3bafa254aef067d1ee187ac57ca08351867ad2b29b8f0cb8dcedab4f3e6067c',
-     armv7l: 'f3bafa254aef067d1ee187ac57ca08351867ad2b29b8f0cb8dcedab4f3e6067c',
-       i686: '50057d6fa01e19ff60da7c68de9ed5d1f60dfe9ad7d73f22daf45d68bb172ad1',
-     x86_64: 'bb6bf2cdaea0f3d58aca1319a419cda04c28264733d9b24c33994b73ead5eaec'
+    aarch64: '22fd5323d52941d394eebbbc80dd4ab3a590b7b68c933133e2cb10d6416a092e',
+     armv7l: '22fd5323d52941d394eebbbc80dd4ab3a590b7b68c933133e2cb10d6416a092e',
+       i686: '2db3bf2204428d40cc5914fd2a1d3cf0d797eb47274a3bbdfdfb1b19821f363d',
+     x86_64: '265c33efc865957466a9ad0dd547909f31beec8c450b35f43ba748a7110c8581'
   })
 
   depends_on 'glibc' => :library
