@@ -3,7 +3,7 @@ require 'package'
 class Julia < Package
   description 'Julia is a flexible dynamic language, appropriate for scientific and numerical computing'
   homepage 'https://julialang.org/'
-  version %w[aarch64 armv7l].include?(ARCH) ? '1.7.3' : '1.13.4'
+  version %w[aarch64 armv7l].include?(ARCH) ? '1.7.3' : '1.13.5'
   license 'MIT'
   compatibility 'all'
 
@@ -16,8 +16,8 @@ class Julia < Package
   source_sha256({
     aarch64: 'e9de15c56b9b62727c69d10da4b8e90fa6609d2e94e9cfb9f99128dfb59a8677',
      armv7l: 'e9de15c56b9b62727c69d10da4b8e90fa6609d2e94e9cfb9f99128dfb59a8677',
-       i686: '85ca7420927871c2e0b501481bf09908ef4e2821b5617db3ab569ddaa57e6074',
-     x86_64: 'cf1658f13b91facccd57d41464d7125a0e48a1d24f49062d71532d04d4ec4130'
+       i686: '7abf934536f59b85cab5644dd7ea3631edd1419217b9cb5a5505c5a9d53161e5',
+     x86_64: '3e43b510e4174d2cf711d181eeb6980f87116224eac9d8c9a0ec21d6ec8acad1'
   })
 
   depends_on 'gcc_lib' => :library

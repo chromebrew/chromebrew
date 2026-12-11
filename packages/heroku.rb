@@ -3,7 +3,7 @@ require 'package'
 class Heroku < Package
   description 'The Heroku Command Line Interface (CLI), formerly known as the Heroku Toolbelt, is a tool for creating and managing Heroku apps from the command line / shell of various operating systems.'
   homepage 'https://devcenter.heroku.com/articles/heroku-cli'
-  version '11.14.0'
+  version '11.15.0'
   license 'Heroku-TOS'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.28'
@@ -13,9 +13,9 @@ class Heroku < Package
      x86_64: 'https://cli-assets.heroku.com/channels/stable/heroku-linux-x64.tar.xz'
   })
   source_sha256({
-    aarch64: 'f35a3255e7aac6a3ea699bf9c19fd615b5edb7047312a0f2130281ad33711019',
-     armv7l: 'f35a3255e7aac6a3ea699bf9c19fd615b5edb7047312a0f2130281ad33711019',
-     x86_64: '338233767ca93307dbe23f3fdc08fd0fb918031bae15af845c0eb42d14e8eb3a'
+    aarch64: 'd9e84b553165d3769d22d09179c9a47cb5cb966de96508ab6bfaa94330fc566c',
+     armv7l: 'd9e84b553165d3769d22d09179c9a47cb5cb966de96508ab6bfaa94330fc566c',
+     x86_64: '9e93b49ab26e95ffd693099571f5c921ac23c73bd94f0545586578de2e5a56e7'
   })
 
   no_compile_needed

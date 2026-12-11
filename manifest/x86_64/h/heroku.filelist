@@ -1,4 +1,4 @@
-# Total size: 373798583
+# Total size: 373799984
 /usr/local/bin/heroku
 /usr/local/share/heroku/CHANGELOG.md
 /usr/local/share/heroku/LICENSE
@@ -1001,6 +1001,12 @@
 /usr/local/share/heroku/dist/lib/releases/status-helper.js
 /usr/local/share/heroku/dist/lib/repl.d.ts
 /usr/local/share/heroku/dist/lib/repl.js
+/usr/local/share/heroku/dist/lib/repl/argv.d.ts
+/usr/local/share/heroku/dist/lib/repl/argv.js
+/usr/local/share/heroku/dist/lib/repl/completions.d.ts
+/usr/local/share/heroku/dist/lib/repl/completions.js
+/usr/local/share/heroku/dist/lib/repl/storage.d.ts
+/usr/local/share/heroku/dist/lib/repl/storage.js
 /usr/local/share/heroku/dist/lib/reviewapps/create-review-app.d.ts
 /usr/local/share/heroku/dist/lib/reviewapps/create-review-app.js
 /usr/local/share/heroku/dist/lib/reviewapps/wait-review-app.d.ts
@@ -19701,6 +19707,8 @@
 /usr/local/share/heroku/node_modules/basic-ftp/dist/StringEncoding.js
 /usr/local/share/heroku/node_modules/basic-ftp/dist/StringWriter.d.ts
 /usr/local/share/heroku/node_modules/basic-ftp/dist/StringWriter.js
+/usr/local/share/heroku/node_modules/basic-ftp/dist/TransferWatchdog.d.ts
+/usr/local/share/heroku/node_modules/basic-ftp/dist/TransferWatchdog.js
 /usr/local/share/heroku/node_modules/basic-ftp/dist/index.d.ts
 /usr/local/share/heroku/node_modules/basic-ftp/dist/index.js
 /usr/local/share/heroku/node_modules/basic-ftp/dist/netUtils.d.ts
@@ -19715,6 +19723,8 @@
 /usr/local/share/heroku/node_modules/basic-ftp/dist/parseListMLSD.js
 /usr/local/share/heroku/node_modules/basic-ftp/dist/parseListUnix.d.ts
 /usr/local/share/heroku/node_modules/basic-ftp/dist/parseListUnix.js
+/usr/local/share/heroku/node_modules/basic-ftp/dist/safePathNames.d.ts
+/usr/local/share/heroku/node_modules/basic-ftp/dist/safePathNames.js
 /usr/local/share/heroku/node_modules/basic-ftp/dist/transfer.d.ts
 /usr/local/share/heroku/node_modules/basic-ftp/dist/transfer.js
 /usr/local/share/heroku/node_modules/basic-ftp/package.json

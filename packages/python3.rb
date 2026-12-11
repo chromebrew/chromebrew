@@ -3,18 +3,18 @@ require 'package'
 class Python3 < Package
   description 'Python is a programming language that lets you work quickly and integrate systems more effectively.'
   homepage 'https://www.python.org/'
-  version '3.15.2'
+  version '3.15.3'
   license 'PSF-2.0'
   compatibility 'all'
   source_url "https://www.python.org/ftp/python/#{version}/Python-#{version}.tar.xz"
-  source_sha256 '8b5536d280142ecf6cdfe15d12a21ba1c65e300bbf7b28a8d0cdb849575797de'
+  source_sha256 '56662f9aa410e0477977b21dcda5f81884e5e0083c915e7259d2f4ccde4fb1a8'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '223ba4c6615cb72427b8e05449b44d2872486e59b07226efd53b87901e613bd3',
-     armv7l: '223ba4c6615cb72427b8e05449b44d2872486e59b07226efd53b87901e613bd3',
-       i686: 'f8ae277b1114b0fb1bf096128b4e89d294ab9f48cb301d75b655df6199a7db54',
-     x86_64: '129481be04ed192cf3c2b41595672a7d07283c386f2f863d434583b4d68eec08'
+    aarch64: 'e3dd1772c5dbadc709761d0d530cd5c76e74070274686199b435c580c82a3966',
+     armv7l: 'e3dd1772c5dbadc709761d0d530cd5c76e74070274686199b435c580c82a3966',
+       i686: 'dca10d0538dff9318a36f47159e8d39b4b5d74b1a76b48e683f654d634004341',
+     x86_64: 'f7d3867581b2e7743175f01ca84d057a291f10fc60a6ac32dabc13dffe991c33'
   })
 
   depends_on 'autoconf_archive' => :build
