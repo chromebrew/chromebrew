@@ -3,18 +3,18 @@ require 'buildsystems/autotools'
 class Libunbound < Autotools
   description 'Unbound is a validating, recursive, and caching DNS resolver.'
   homepage 'https://nlnetlabs.nl/projects/unbound/about/'
-  version '1.26.2'
+  version '1.26.3'
   license 'BSD and GPL-2'
   compatibility 'all'
   source_url "https://nlnetlabs.nl/downloads/unbound/unbound-#{version}.tar.gz"
-  source_sha256 'd8ee7aa6bbb3ff1be7d9e57637d0d0ec2f18273a8efff1a0afe2c665858b96f7'
+  source_sha256 '9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f3b453ed9f1a008ee2e7a874f5bfb8ee139a9f3229f96ff32e3f007484776471',
-     armv7l: 'f3b453ed9f1a008ee2e7a874f5bfb8ee139a9f3229f96ff32e3f007484776471',
-       i686: 'ad57ecf2e4c82070fec0349353c70da8c7c62c7d28eed3beb32852f679269231',
-     x86_64: '4309d0a8e991d34b5adeb2ac63d858a939fddacf379c45c053d043483766653c'
+    aarch64: '13309c22f6b65fbf6743429ddf45a909b7dced0bf75f7a012a2779c694f7ac47',
+     armv7l: '13309c22f6b65fbf6743429ddf45a909b7dced0bf75f7a012a2779c694f7ac47',
+       i686: '7684423e8fc0157a7b86320134b0d556b62117f049b893644b91f910f6323e95',
+     x86_64: 'c165bcab6281a6fdc30aaed95f0bfb1f17cecdbd671e77d2fbbc28afc60ed15e'
   })
 
   depends_on 'expat' => :executable
