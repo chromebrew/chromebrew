@@ -1,13 +1,13 @@
-# Total size: 3342042
+# Total size: 3447248
 /usr/local/bin/tox
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/licenses/LICENSE
-/usr/local/lib/python3.15/site-packages/tox-4.67.21.dist-info/sboms/tox.cdx.json
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/sboms/tox.cdx.json
 /usr/local/lib/python3.15/site-packages/tox/__init__.py
 /usr/local/lib/python3.15/site-packages/tox/__main__.py
 /usr/local/lib/python3.15/site-packages/tox/__pycache__/__init__.cpython-315.pyc
@@ -200,6 +200,7 @@
 /usr/local/lib/python3.15/site-packages/tox/tox_env/package.py
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__init__.py
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/_pyproject.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/api.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/dependency_groups.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/extras.cpython-315.pyc
@@ -207,6 +208,7 @@
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/pep723.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/pylock.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/__pycache__/runner.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/tox/tox_env/python/_pyproject.py
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/api.py
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/dependency_groups.py
 /usr/local/lib/python3.15/site-packages/tox/tox_env/python/extras.py
