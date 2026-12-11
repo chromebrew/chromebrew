@@ -11,13 +11,13 @@ class Trzsz < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7fa43763fff3f603d9551ac570bd7fdbb7fa65782af26679027eaec4f8e0b06b',
-     armv7l: '7fa43763fff3f603d9551ac570bd7fdbb7fa65782af26679027eaec4f8e0b06b',
-       i686: '60d6e27aeaffc2e1827f81d8a41c735157ef95ce371181fce0cfe1b4bb61fd08',
-     x86_64: 'f5fd48dde0c04fcdb669be6a44e47dbd86566e57b1afc34797aa3daa0da29897'
+    aarch64: '8c416da3e0e142d9dd55c7ffb44bd3bb79a483ddf13cd22e72c6c40a8e60c502',
+     armv7l: '8c416da3e0e142d9dd55c7ffb44bd3bb79a483ddf13cd22e72c6c40a8e60c502',
+       i686: '1d7343cbed08af818f2836f989af99939cbc7dfa16785d961b068509522f02b2',
+     x86_64: 'c051d66a167e518657297e1316c7f363b91daecc42415cffb860e665636498c3'
   })
 
-  depends_on 'glibc' # R
+  depends_on 'glibc' => :executable
   depends_on 'go' => :build
 
   def self.install
