@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_argcomplete < Pip
   description 'Argcomplete provides bash completion for argparse.'
   homepage 'https://kislyuk.github.io/argcomplete/'
-  version "3.8.0-#{CREW_PY_VER}"
+  version "3.9.1-#{CREW_PY_VER}"
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fc71895b43658dfe8d06de20916ac60c56cc188917152d4daebea672ecf68e8a',
-     armv7l: 'fc71895b43658dfe8d06de20916ac60c56cc188917152d4daebea672ecf68e8a',
-       i686: '54dbd0213df4e9b7cdf27a4627f84889aeb2c689c3232c0d212a44fd4f036838',
-     x86_64: '88e37c6c4814da7eec1d3a3d7dd3ba48eee162df92692785687163c990819a14'
+    aarch64: '1a1d8b10e48d2ce5c2c7742a92f860e552d43243520cd889ab996165dabb7ae6',
+     armv7l: '1a1d8b10e48d2ce5c2c7742a92f860e552d43243520cd889ab996165dabb7ae6',
+       i686: '1c0887727d0f534ce063d2a6b7e8839f859e3bb55482ce088ca3278f541bfec8',
+     x86_64: '8cf16c2498579bd00e5613bb400718e51ebd2ef284f802913520936f07739e05'
   })
 
   depends_on 'python3' => :logical
