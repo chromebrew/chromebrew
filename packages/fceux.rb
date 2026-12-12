@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Fceux < CMake
   description 'NES/FDS emulator with TAS support'
   homepage 'https://fceux.com/'
-  version '2.8.0'
+  version '2.8.1'
   compatibility 'aarch64 armv7l x86_64'
   license 'GPLv2'
   source_url 'https://github.com/TASEmulators/fceux.git'
