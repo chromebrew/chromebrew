@@ -3,7 +3,7 @@ require 'package'
 class Boost < Package
   description 'Boost provides free peer-reviewed portable C++ source libraries.'
   homepage 'https://www.boost.org/'
-  version "1.92.0-#{CREW_ICU_VER}-#{CREW_PY_VER}"
+  version "1.93.0-#{CREW_ICU_VER}-#{CREW_PY_VER}"
   license 'Boost-1.0'
   compatibility 'all'
   source_url 'https://github.com/boostorg/boost.git'
@@ -11,10 +11,10 @@ class Boost < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5ede8ba501aba4b5df4243dc0199b3531467cc185a93fd4feba5cfb3d8d88a99',
-     armv7l: '5ede8ba501aba4b5df4243dc0199b3531467cc185a93fd4feba5cfb3d8d88a99',
-       i686: 'b125bad2d0819d0723a15aa31b554cbf405a5dec3be8d52403c0b9cef8e129b4',
-     x86_64: '35ce5bb362f47e258cd42a1eb40fa65d907363b6ef65e9a20c700ed7616809f5'
+    aarch64: '12b60e50656cf4ca924d908a94414bed6825a9bafd8bdb052506cd972c429319',
+     armv7l: '12b60e50656cf4ca924d908a94414bed6825a9bafd8bdb052506cd972c429319',
+       i686: '075bdd69dbd0efc7328ac40348568899d12f825268024daf49b3f2692b9ee2b6',
+     x86_64: '3a3a1241b3e18441b358d56040ced33d1d5faf11ccbdab35e2b72d67fd97b4fa'
   })
 
   depends_on 'bzip2' => :library
