@@ -10,10 +10,10 @@ class Ruby_strscan < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0f4ea9a77009883f2fb787dc17a2c75d8aed059222c369f28bc16203c8f170d9',
-     armv7l: '0f4ea9a77009883f2fb787dc17a2c75d8aed059222c369f28bc16203c8f170d9',
-       i686: '51a8ab4e5f7c3f024f33c070ab77ca91526a87035ceedcd1ab7dfb12c44d8388',
-     x86_64: '7a2e6792515f9825bd91f1874a0953950af32398dce49053fc0bbeb38d13e6c0'
+    aarch64: 'b700f3f6fe5ba91033fdd5856081dc581a2dd9337681ddfff7618ed5e7ff0ff7',
+     armv7l: 'b700f3f6fe5ba91033fdd5856081dc581a2dd9337681ddfff7618ed5e7ff0ff7',
+       i686: '665fc174cd47f143d7d36f57f9177f0850455d14b943d4865440358cb0a4ceaa',
+     x86_64: '9ecb3b35008b5a64a1015c48b37550606db9ff62ac1e976605e0b5bb089dde47'
   })
 
   depends_on 'glibc' => :library
