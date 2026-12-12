@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Mesa < Meson
   description 'Open-source implementation of the OpenGL specification'
   homepage 'https://www.mesa3d.org'
-  version "26.3.1-#{CREW_LLVM_VER}"
+  version "26.3.2-#{CREW_LLVM_VER}"
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.freedesktop.org/mesa/mesa.git'
@@ -11,9 +11,9 @@ class Mesa < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e97c018edc47db92fa1566c3d7dfafe5ecc81cb2fcfade7b153126a7ffbae9b4',
-     armv7l: 'e97c018edc47db92fa1566c3d7dfafe5ecc81cb2fcfade7b153126a7ffbae9b4',
-     x86_64: '3cca9d869b63e93765eb4bfddcefca5f6f8143bda26ad6a1ae1d34b03e5319e5'
+    aarch64: 'af373236c460fb473b0da03928dfdad9d08ce6dd2c6902c5cc54e1887b4af09a',
+     armv7l: 'af373236c460fb473b0da03928dfdad9d08ce6dd2c6902c5cc54e1887b4af09a',
+     x86_64: '873f3009a856848ef765d6dd8ad0645cfac9e8b6a3e6cc3d1483728177d2a688'
   })
 
   depends_on 'elfutils' => :library
