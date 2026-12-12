@@ -10,10 +10,10 @@ class Ruby_psych < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '2d1f5ec5b33d9fb99c84190a175aae1a79325eab21d787f9603718a91e26e322',
-     armv7l: '2d1f5ec5b33d9fb99c84190a175aae1a79325eab21d787f9603718a91e26e322',
-       i686: '5bf62f7ebf99fc45b85862b609d0b1bf2aa64de67ce0c866510f1c3c4a5b39f4',
-     x86_64: '1b9cb583e7318ea9efb3d343228f988b4fe58e84fa4ef171ce3c101b3a71959b'
+    aarch64: '90340364ef920f76d30f99089720b1d6d4874e6f80292cfdd022a98cde064ff1',
+     armv7l: '90340364ef920f76d30f99089720b1d6d4874e6f80292cfdd022a98cde064ff1',
+       i686: '9929992dfa11cfe89e6da00741d64e298b4ff731fa4b64ad19a7e37b3a1dcfbb',
+     x86_64: '41139c27ae65437b0c5aa62264f24dcfe90b03e1d7dfd3a0bd3abcedb65673e7'
   })
 
   depends_on 'glibc' => :library
