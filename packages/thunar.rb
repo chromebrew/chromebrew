@@ -4,11 +4,11 @@ require 'convenience_functions'
 class Thunar < Autotools
   description 'Thunar File Manager'
   homepage 'https://docs.xfce.org/xfce/thunar/Start'
-  version '4.20.10'
+  version '4.20.11'
   license 'GPL-2+ and LGPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://archive.xfce.org/src/xfce/thunar/#{version.rpartition('.')[0]}/thunar-#{version}.tar.bz2"
-  source_sha256 'a5a32b51028dc821155e44cdec025fe70398bae193c619ae6ba8b1babf6f49f1'
+  source_sha256 'fcd1f843f2d7eb3b0cd78dbf08fde6ce7f3b637472ed48a091a865e44b799c89'
   binary_compression 'tar.zst'
 
   binary_sha256({
