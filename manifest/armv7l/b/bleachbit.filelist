@@ -1,9 +1,9 @@
-# Total size: 4859788
+# Total size: 5845318
 /usr/local/bin/bleachbit
-/usr/local/lib/python3.15/site-packages/bleachbit-6.0.6-py3.15.egg-info/PKG-INFO
-/usr/local/lib/python3.15/site-packages/bleachbit-6.0.6-py3.15.egg-info/SOURCES.txt
-/usr/local/lib/python3.15/site-packages/bleachbit-6.0.6-py3.15.egg-info/dependency_links.txt
-/usr/local/lib/python3.15/site-packages/bleachbit-6.0.6-py3.15.egg-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/bleachbit-6.0.7-py3.15.egg-info/PKG-INFO
+/usr/local/lib/python3.15/site-packages/bleachbit-6.0.7-py3.15.egg-info/SOURCES.txt
+/usr/local/lib/python3.15/site-packages/bleachbit-6.0.7-py3.15.egg-info/dependency_links.txt
+/usr/local/lib/python3.15/site-packages/bleachbit-6.0.7-py3.15.egg-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/bleachbit/Action.py
 /usr/local/lib/python3.15/site-packages/bleachbit/Bootstrap.py
 /usr/local/lib/python3.15/site-packages/bleachbit/CLI.py
@@ -306,7 +306,6 @@
 /usr/local/share/bleachbit/cleaners/realplayer.xml
 /usr/local/share/bleachbit/cleaners/recoll.xml
 /usr/local/share/bleachbit/cleaners/rhythmbox.xml
-/usr/local/share/bleachbit/cleaners/safari.xml
 /usr/local/share/bleachbit/cleaners/screenlets.xml
 /usr/local/share/bleachbit/cleaners/seamonkey.xml
 /usr/local/share/bleachbit/cleaners/secondlife_viewer.xml
@@ -314,7 +313,6 @@
 /usr/local/share/bleachbit/cleaners/slack.xml
 /usr/local/share/bleachbit/cleaners/snap.xml
 /usr/local/share/bleachbit/cleaners/sqlite3.xml
-/usr/local/share/bleachbit/cleaners/teamviewer.xml
 /usr/local/share/bleachbit/cleaners/thumbnails.xml
 /usr/local/share/bleachbit/cleaners/thunderbird.xml
 /usr/local/share/bleachbit/cleaners/transmission.xml
