@@ -1,0 +1,10 @@
+#!/bin/bash
+moar --version
+nqp --version
+nqp-m --version
+perl6 --version
+perl6-m --version
+raku --version
+raku-debug --version
+rakudo --version
+rakudo-m --version
