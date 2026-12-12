@@ -17,7 +17,7 @@ class Jobscheduler < Package
      x86_64: 'b103672e6f0fbfe82ce2f81de472df9d607cf69bb2110d4c4b8265e1f9aa189b'
   })
 
-  depends_on 'jdk8'
+  depends_on 'openjdk8'
 
   def self.install
     FileUtils.mkdir_p CREW_DEST_PREFIX

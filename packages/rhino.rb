@@ -17,7 +17,7 @@ class Rhino < Package
      x86_64: '714f7456528793ce3e97b97e6ea5883397252a748baa6a23f71b5a1f4fac9ade'
   })
 
-  depends_on 'jdk8'
+  depends_on 'openjdk8'
   depends_on 'gradle' => :build
 
   def self.build

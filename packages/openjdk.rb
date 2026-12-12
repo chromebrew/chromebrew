@@ -31,7 +31,6 @@ class Openjdk < Package
 
   def self.preflight
     if ARGV.include?('install')
-      puts "\n  Select version:"
       @openjdk_versions.each do |openjdk_ver|
         option = "  #{openjdk_ver[0]} = Openjdk #{openjdk_ver[2]}"
         if File.file? "#{CREW_META_PATH}/#{openjdk_ver[1]}.filelist"
@@ -41,6 +40,7 @@ class Openjdk < Package
         end
       end
       puts '  0 = Cancel'
+      print '  Select package [0]: '
 
       while (version = $stdin.gets.chomp.downcase.to_i)
         version = 0 if version.negative? || version > @openjdk_versions.length

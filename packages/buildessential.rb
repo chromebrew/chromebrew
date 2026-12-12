@@ -91,7 +91,6 @@ class Buildessential < Package
   # depends_on 'ghc'
 
   # Java
-  # depends_on 'jdk'
   # depends_on 'openjdk8'
   # depends_on 'openjdk11'
   # depends_on 'openjdk17'
