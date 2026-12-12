@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Extra_cmake_modules < CMake
   description 'Extra modules and scripts for CMake.'
   homepage 'https://invent.kde.org/frameworks/extra-cmake-modules'
-  version '6.32.0'
+  version '6.33.0'
   license 'GPL-3'
   compatibility 'all'
   source_url 'https://invent.kde.org/frameworks/extra-cmake-modules.git'
@@ -11,10 +11,10 @@ class Extra_cmake_modules < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'daefd6556731bbbeec92e26af593f71d894f9bff33d6ecc505c22e2aaa34d9e9',
-     armv7l: 'daefd6556731bbbeec92e26af593f71d894f9bff33d6ecc505c22e2aaa34d9e9',
-       i686: '92b3d01689171538a2f5d4fb1e0a04e4af06a51f0aedae7e1ff432b0a0ab820e',
-     x86_64: 'ae87d2cbde18913ba5749f69ddd1b144eeea3ac0c6120be8bbd48dc18ac93109'
+    aarch64: 'fdcb50fe5a95f21802e173e5f1d61c2e59191fac1920dab1d0cb5aacfec8271a',
+     armv7l: 'fdcb50fe5a95f21802e173e5f1d61c2e59191fac1920dab1d0cb5aacfec8271a',
+       i686: '00de9c05a41f4b7bc4654d5cac9c2762df2462018bd4bd036dbd40fabaa333f0',
+     x86_64: '7da389d10e6cf46315e48a86a64e48e04c35dfc34c281058c7585b88a37dc9f5'
   })
 
   depends_on 'sphinx' => :build
