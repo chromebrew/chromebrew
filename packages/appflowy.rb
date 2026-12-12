@@ -3,12 +3,12 @@ require 'package'
 class Appflowy < Package
   description 'AI collaborative workspace where you achieve more without losing control of your data. The best open source alternative to Notion.'
   homepage 'https://www.appflowy.io/'
-  version '0.15.1'
+  version '0.15.3'
   license 'AGPL-3.0'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/AppFlowy-IO/AppFlowy/releases/download/#{version}/AppFlowy-#{version}-linux-x86_64.tar.gz"
-  source_sha256 '6290aa823cb8a6b5493dd11213ecf84ece53b7e5a33cce1bcff16608152b2f5a'
+  source_sha256 'fc51df58675794ff0f5dce0488d105e1ac4c6f8ebfa78675e7e3b52d5bc524e0'
 
   depends_on 'gtk3' # R
   depends_on 'gobject_introspection' # R
