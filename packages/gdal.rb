@@ -3,11 +3,11 @@ require 'buildsystems/cmake'
 class Gdal < CMake
   description 'The Geospatial Data Abstraction Library is a translator for raster and vector geospatial data formats.'
   homepage 'https://gdal.org/'
-  version '3.13.3'
+  version '3.13.4'
   license 'BSD, Info-ZIP and MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://download.osgeo.org/gdal/#{version}/gdal-#{version}.tar.xz"
-  source_sha256 'a3348c2102dd91962290007d7c293b467bb1b0cd89f086f24bb97b9b653a9804'
+  source_sha256 '25a42ef83b89f24686aea4f6ef83c245c507100a3733543512dad468209d819b'
   binary_compression 'tar.zst'
 
   binary_sha256({
