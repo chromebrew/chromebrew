@@ -10,10 +10,10 @@ class Ruby_date < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'bc3fb5e74bf5a11695384d5805b0faffdba2e40d2897c4b8d94e913045f61e65',
-     armv7l: 'bc3fb5e74bf5a11695384d5805b0faffdba2e40d2897c4b8d94e913045f61e65',
-       i686: '414d03cc6f6cb04d82b6deaef50d8501644870acf9942304dd1b0a00bcf32ccf',
-     x86_64: '0c3dc71a2ce0e9dc851f773794861192ddb5b539ed3c899f48b42a55345f6c61'
+    aarch64: 'af3b1f9294f18c3c11e2d1c450c800ad9bb1293376962cbf779e9569c3561c23',
+     armv7l: 'af3b1f9294f18c3c11e2d1c450c800ad9bb1293376962cbf779e9569c3561c23',
+       i686: 'bd7d28b3943e8c71ea4696c8160d00f1731d51ea54e43716f735e977eeb94d64',
+     x86_64: '572e8ddf418d33b83e374acf3dafcecebb720bbd997a70bb0497f7220345668a'
   })
 
   depends_on 'glibc' => :library
