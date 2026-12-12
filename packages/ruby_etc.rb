@@ -3,17 +3,17 @@ require 'buildsystems/ruby'
 class Ruby_etc < RUBY
   description 'Provides access to information typically stored in unix /etc directory.'
   homepage 'https://github.com/ruby/etc'
-  version "1.5.0-#{CREW_RUBY_VER}"
+  version "1.5.1-#{CREW_RUBY_VER}"
   license 'Ruby'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '2cc90954a840fc79d41b664ed82302e7fc9072aceb16c6bc47b32576348476d6',
-     armv7l: '2cc90954a840fc79d41b664ed82302e7fc9072aceb16c6bc47b32576348476d6',
-       i686: '880a42a35e6e4b95ac71aa8e67080b8a7c29f404fb03f9d402b1a3a76e35470b',
-     x86_64: 'c57b36f50ee730a85984150875225b0b08bc6e1d53ea17c40599c88cb79c5a25'
+    aarch64: 'd4ee05c037cb8c81dfd356d2595761df7e6c09f22467ed442255d7626dc44368',
+     armv7l: 'd4ee05c037cb8c81dfd356d2595761df7e6c09f22467ed442255d7626dc44368',
+       i686: 'f65e2aef9172bb7ac6bcfd020cd105709f0d65a911295d9e491a6321120888d5',
+     x86_64: '8fc841f8328339000e9a1e86b6110af39086976f47bcdb330b9d908fe45982b4'
   })
 
   depends_on 'glibc' => :library
