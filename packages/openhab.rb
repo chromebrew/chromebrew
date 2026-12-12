@@ -11,7 +11,7 @@ class Openhab < Package
 
   no_compile_needed
 
-  depends_on 'jdk11'
+  depends_on 'openjdk11'
 
   def self.build
     openhab = <<~EOF

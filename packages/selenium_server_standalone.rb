@@ -17,7 +17,7 @@ class Selenium_server_standalone < Package
      x86_64: '03c5ef09c37265bd9793bda2a1b4bf62e6b2b98c67921b81276313d78ab5396d'
   })
 
-  depends_on 'jdk8'
+  depends_on 'openjdk8'
 
   def self.build
     system "echo '#!/bin/bash' > startselenium"

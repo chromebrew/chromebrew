@@ -17,7 +17,7 @@ class Sbt < Package
      x86_64: 'f5b3e18adb0253ab7905bc05fb4e9999e9db69df5a584537c7ad04713f4f8cb6'
   })
 
-  depends_on 'jdk8'
+  depends_on 'openjdk8'
 
   def self.install
     system 'mkdir', '-p', "#{CREW_DEST_PREFIX}/share/sbt/bin"

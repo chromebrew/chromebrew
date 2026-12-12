@@ -3745,36 +3745,6 @@ url: https://www.cl.cam.ac.uk/~mgk25/jbigkit/download/
 activity: none
 ---
 kind: url
-name: jdk11
-url: https://www.oracle.com/java/technologies/javase-jdk11-downloads.html
-activity: low
----
-kind: url
-name: jdk15
-url: https://www.oracle.com/java/technologies/javase-jdk15-downloads.html
-activity: low
----
-kind: url
-name: jdk16
-url: https://www.oracle.com/java/technologies/javase-jdk16-downloads.html
-activity: low
----
-kind: url
-name: jdk17
-url: https://www.oracle.com/java/technologies/downloads/
-activity: low
----
-kind: url
-name: jdk18
-url: https://www.oracle.com/java/technologies/downloads/
-activity: low
----
-kind: url
-name: jdk8
-url: https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
-activity: low
----
-kind: url
 name: jellyfin_media_player
 url: https://github.com/jellyfin/jellyfin-media-player/releases
 activity: medium
