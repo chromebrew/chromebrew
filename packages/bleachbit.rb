@@ -11,9 +11,9 @@ class Bleachbit < Python
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a1a9e786665b3a43b443eb86a934e7f3690e5c91f5c62f87ce8f9d55dd2650e5',
-     armv7l: 'a1a9e786665b3a43b443eb86a934e7f3690e5c91f5c62f87ce8f9d55dd2650e5',
-     x86_64: '877401c89ac6b1c6ee3bb8421850a2b097fadca5743ece1d4b89355e6dc58cd6'
+    aarch64: '7b46bf22fdb83cc0ba6e4115367a114f19a7366dee062bdba54ff4ca68a5cdcc',
+     armv7l: '7b46bf22fdb83cc0ba6e4115367a114f19a7366dee062bdba54ff4ca68a5cdcc',
+     x86_64: 'b21fbb2534ef098886c6414773eef3d866b248e407004099b58e589c0ffee00e'
   })
 
   depends_on 'gtk3' => :build
