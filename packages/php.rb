@@ -34,11 +34,11 @@ class Php < Package
       puts "Php#{major}#{minor} already installed.".lightgreen
       abort "Enter `crew remove php#{major}#{minor} && crew install php` to install a different version."
     end
-    puts "\nSelect version:"
     @php_versions.each do |php_ver|
       puts "#{php_ver[0]} = PHP #{php_ver[2]}"
     end
     puts '0 = Cancel'
+    print 'Select version [0]: '
 
     while (version = $stdin.gets.chomp.downcase.to_i)
       version = 0 if version.negative? || version > @php_versions.length
