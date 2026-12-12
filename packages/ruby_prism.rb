@@ -10,10 +10,10 @@ class Ruby_prism < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '5d595c9fbbf4845f1c12e31ded9fc5a85ce2bff75bdbe3f3daadd1d67f5f2765',
-     armv7l: '5d595c9fbbf4845f1c12e31ded9fc5a85ce2bff75bdbe3f3daadd1d67f5f2765',
-       i686: '9fe6f2b7823743218b492266c5fca323c7049f8647e8ef0e3bca1fb6c24dde39',
-     x86_64: 'c0826a751b001dce9e5e28e4a0f4a9d8b01d54fa92a29de6fec3f8aaf29c7f21'
+    aarch64: '0d78a9dc3955181b466cb90a13776e53f8749d577a568a1b56c267a25e685f44',
+     armv7l: '0d78a9dc3955181b466cb90a13776e53f8749d577a568a1b56c267a25e685f44',
+       i686: '243fa108b80805714d369b9112e4f570352af2e7fa937322c437faac6080da7b',
+     x86_64: 'ae903345181d2bb10675e9b8cb534e33f1608621b8d3988a5e1dc71b8ed4ad7c'
   })
 
   depends_on 'glibc' => :library
