@@ -11,9 +11,9 @@ class Fceux < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'bff1deffd824161858340d3eb172cf1967e08961677f5e82d7c3aff2b9e552b8',
-     armv7l: 'bff1deffd824161858340d3eb172cf1967e08961677f5e82d7c3aff2b9e552b8',
-     x86_64: 'e45951aea4b41f8e825698f05422906710115d64aa130ac9ece17fd104ebfa88'
+    aarch64: '80a69e91cee08d04d78c33d999396693dc8ecd5c05a89497d127c68f6ff2f0c2',
+     armv7l: '80a69e91cee08d04d78c33d999396693dc8ecd5c05a89497d127c68f6ff2f0c2',
+     x86_64: '92e9970c0d08d2d0ab408d12494549af075a86a411b933eaf76ab647421f4f9d'
   })
 
   depends_on 'ffmpeg' => :executable
