@@ -489,8 +489,19 @@ jobs:
             set -e
             if [[ -n "${CHANGED_PACKAGE_FILES}" ]]; then
               # Convert "packages/foo.rb packages/bar.rb" (from steps.changed-files.outputs.packages_all_changed_files) into "foo bar"
-              echo "CHANGED_PACKAGES=$(echo "${CHANGED_PACKAGE_FILES}" | xargs basename -s .rb | xargs)" >> "$GITHUB_ENV"
-              echo "CHANGED_PACKAGES=$(echo "${CHANGED_PACKAGE_FILES}" | xargs basename -s .rb | xargs)" >> "$GITHUB_OUTPUT"
+              CHANGED_PACKAGES_VALUE="$(echo "${CHANGED_PACKAGE_FILES}" | xargs basename -s .rb | xargs)"
+              ENV_DELIM="$(uuidgen)"
+              {
+                printf 'CHANGED_PACKAGES<<%s\n' "${ENV_DELIM}"
+                printf '%s\n' "${CHANGED_PACKAGES_VALUE}"
+                printf '%s\n' "${ENV_DELIM}"
+              } >> "$GITHUB_ENV"
+              OUTPUT_DELIM="$(uuidgen)"
+              {
+                printf 'CHANGED_PACKAGES<<%s\n' "${OUTPUT_DELIM}"
+                printf '%s\n' "${CHANGED_PACKAGES_VALUE}"
+                printf '%s\n' "${OUTPUT_DELIM}"
+              } >> "$GITHUB_OUTPUT"
             else
               echo "No Changed Packages."
             fi
@@ -642,7 +653,12 @@ jobs:
             gh pr merge --auto || true
           fi
           echo "PR_NUMBER is ${PR_NUMBER}"
-          echo "PR_NUMBER=${PR_NUMBER}" >> "$GITHUB_ENV"
+          PR_NUMBER_ENV_DELIM="$(uuidgen)"
+          {
+            printf 'PR_NUMBER<<%s\n' "${PR_NUMBER_ENV_DELIM}"
+            printf '%s\n' "${PR_NUMBER}"
+            printf '%s\n' "${PR_NUMBER_ENV_DELIM}"
+          } >> "$GITHUB_ENV"
           # Remove the regenerate_pr label if set.
           gh pr edit --remove-label regenerate_pr || true
           # Remove the update-package-files label if set.
