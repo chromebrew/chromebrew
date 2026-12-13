@@ -11,10 +11,10 @@ class Perl_yaml_tiny < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ee77976113980a6ef3357a8e0ad38939d558b31dafb458b73c495a361d449413',
-     armv7l: 'ee77976113980a6ef3357a8e0ad38939d558b31dafb458b73c495a361d449413',
-       i686: 'd2dc5ed0323678477b642943e78e6b3251bda7db350bd3ccb1430348f2e38bec',
-     x86_64: '0abe27b98f106ed61901a4a92d7cfb93fa3c48aff6ce4b09b5ea512a5ff5a449'
+    aarch64: '2bc820ddb26f2cdec810ccfb476da334ee79ad0a29a94ffdc0d7cd6b2023757b',
+     armv7l: '2bc820ddb26f2cdec810ccfb476da334ee79ad0a29a94ffdc0d7cd6b2023757b',
+       i686: '468a795e2ad2acf88954daf8f798557fc01fdb4585bbe106f9f16ea5d98f01c0',
+     x86_64: 'eaf2c4e35f54468248aa8c19b6498eef320712d6d90a595a16e74a065ec6a365'
   })
 
   def self.prebuild
