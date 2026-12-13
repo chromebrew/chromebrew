@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Sdl2_compat < CMake
   description 'An SDL2 compatibility layer that uses SDL3 behind the scenes'
   homepage 'https://github.com/libsdl-org/sdl2-compat'
-  version '2.32.74'
+  version '2.32.76'
   license 'zlib'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/libsdl-org/sdl2-compat.git'
@@ -14,9 +14,9 @@ class Sdl2_compat < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '498a74cd37bf9cfcfa96f2ca9ebff1127871cceb2baa962adce2163f9dae74f1',
-     armv7l: '498a74cd37bf9cfcfa96f2ca9ebff1127871cceb2baa962adce2163f9dae74f1',
-     x86_64: '58c1a0d72f63de1c59cb7a6f40326002ce2635de9bf980cf41394ac6a4a28365'
+    aarch64: '1b735e92eb6f93640dc358a095c10dd7261d31d42b7e6c6b01a7a21d5c33c04c',
+     armv7l: '1b735e92eb6f93640dc358a095c10dd7261d31d42b7e6c6b01a7a21d5c33c04c',
+     x86_64: '274e8d1c0efeac013c5c4f6638eb15140f60321713888f83634bd1fbc976f75e'
   })
 
   depends_on 'glibc' => :library
