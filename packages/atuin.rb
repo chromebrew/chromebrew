@@ -11,9 +11,9 @@ class Atuin < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1d572a0a58dbe1dad4270c8649ec30d05f8ed733f7b4dae4ddcd8aed4069d814',
-     armv7l: '1d572a0a58dbe1dad4270c8649ec30d05f8ed733f7b4dae4ddcd8aed4069d814',
-     x86_64: '715623113f512f95196bb00bb9522567e94cdb45e29fc2d7a9589333ec96d435'
+    aarch64: 'f9cd06a973458abea667cfcd6272cf5101a659b0fed7b38994c3d6b113238e66',
+     armv7l: 'f9cd06a973458abea667cfcd6272cf5101a659b0fed7b38994c3d6b113238e66',
+     x86_64: 'e6044251be77f3a76c4026c962e5b0ac163b25674ef9e9a8203ce40f00250441'
   })
 
   depends_on 'gcc_lib' => :executable
