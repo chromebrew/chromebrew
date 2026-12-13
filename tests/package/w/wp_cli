@@ -1,0 +1,3 @@
+#!/bin/bash
+wp -h | head
+wp --version
