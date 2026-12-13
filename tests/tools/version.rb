@@ -3,7 +3,7 @@ require_relative '../../tools/version'
 
 def update_package_test_wrapper(input_file, version, expected_pkg_file, version_updated: true, bc_updated: nil)
   # Create a temporary file in the packages directory with the filename of the class name of the input package.
-  package_file_path = "#{CREW_LOCAL_REPO_ROOT}/packages/#{input_file.match('class ([A-z][a-z]*) < Package')[1]}.rb"
+  package_file_path = "#{CREW_LOCAL_REPO_ROOT}/packages/#{input_file.match('class ([A-Z][a-z]*) < Package')[1]}.rb"
   File.write(package_file_path, input_file)
 
   # Update the temporary package file, checking that we get the right return values
