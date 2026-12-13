@@ -3,7 +3,7 @@ require 'package'
 class Lazygit < Package
   description 'A simple terminal UI for git commands'
   homepage 'https://github.com/jesseduffield/lazygit'
-  version '0.67.0'
+  version '0.68.0'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Lazygit < Package
      x86_64: "https://github.com/jesseduffield/lazygit/releases/download/v#{version}/lazygit_#{version}_linux_x86_64.tar.gz"
   })
   source_sha256({
-    aarch64: 'e11e3d0c21dfa7e91afbf68eaa989d5cb3f3fbd5cbce52930206f562ffd5642d',
-     armv7l: 'e11e3d0c21dfa7e91afbf68eaa989d5cb3f3fbd5cbce52930206f562ffd5642d',
-       i686: '798dffe65724819a3b2afa3828939d0cf01e18ab9e05d48439d3832651f6a057',
-     x86_64: '0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87'
+    aarch64: '5b88f1c61acbb17e633f24d03fb3d215f6150601bcaa5be386e54f46c683743e',
+     armv7l: '5b88f1c61acbb17e633f24d03fb3d215f6150601bcaa5be386e54f46c683743e',
+       i686: 'f76dfd1f4c20064e6ef8dea041985ddebfc07f0f455b0e7ee549d4da82dc1891',
+     x86_64: 'a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4'
   })
 
   no_compile_needed
