@@ -11,10 +11,10 @@ class Which < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '127544938512691f63f358e53c136e2eca807a28d2b0b2cf2b59c4e277b0ed1b',
-     armv7l: '127544938512691f63f358e53c136e2eca807a28d2b0b2cf2b59c4e277b0ed1b',
-       i686: '0d4306150b53d7be7596d8508d1bac46b01fe992e334e3af8d321b1127b3e70d',
-     x86_64: 'e6cdafbd3662f7d8ada1f80abe7af329c9fb0645afb6e3007ed5047c654b7d5c'
+    aarch64: '2cab1727bd932ced9043a460ed00bcfaf8f742f18707df3d9401ce8349e4537f',
+     armv7l: '2cab1727bd932ced9043a460ed00bcfaf8f742f18707df3d9401ce8349e4537f',
+       i686: '2803017103ad70779a9dcbf6a934f84dce824f11550885159d983bb49fa69b73',
+     x86_64: 'a3fb4cde9cc7adce2ab2ec32228c7fc8bba1bf74bb2585ad7662fdd99e8ec30a'
   })
 
   depends_on 'glibc' => :executable
