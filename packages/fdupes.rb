@@ -18,6 +18,7 @@ class Fdupes < Autotools
   })
 
   depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
   depends_on 'ncurses' => :executable
   depends_on 'pcre2' => :executable
   depends_on 'sqlite' => :executable
