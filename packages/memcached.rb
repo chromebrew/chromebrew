@@ -11,10 +11,10 @@ class Memcached < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0c72a6f8ad2e9719d9b9e772e8b5bf5a407774e8310dee249e77a397e3488e00',
-     armv7l: '0c72a6f8ad2e9719d9b9e772e8b5bf5a407774e8310dee249e77a397e3488e00',
-       i686: '5969663a223a20076f6db191341b3e7038a4b0cd4eea364ea05d84d0e7d18b40',
-     x86_64: 'd1c355d95382cf81e8beafe9124ac91be3abea3e53781225966795f43b33ad94'
+    aarch64: '885e3f64593004a3e947b34e86badd9dfb5113172bea615fb91f0c073272b857',
+     armv7l: '885e3f64593004a3e947b34e86badd9dfb5113172bea615fb91f0c073272b857',
+       i686: 'c42b1e7460ffa5aa6fcd0ba2c1a1d12a06e228c7604e2d4db32a636046f0e25a',
+     x86_64: 'b578d85dc5bdd8a4b63e12d7db7652a6230aaff85ce46abae4a592dfff148aef'
   })
 
   depends_on 'glibc' => :executable
