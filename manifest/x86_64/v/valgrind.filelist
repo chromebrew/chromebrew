@@ -1,4 +1,4 @@
-# Total size: 49391301
+# Total size: 49409514
 /usr/local/bin/callgrind_annotate
 /usr/local/bin/callgrind_control
 /usr/local/bin/cg_annotate
@@ -282,6 +282,7 @@
 /usr/local/libexec/valgrind/s390x-vx-linux.xml
 /usr/local/libexec/valgrind/valgrind-monitor-def.py
 /usr/local/libexec/valgrind/valgrind-monitor.py
+/usr/local/libexec/valgrind/valgrind-vgdb.py
 /usr/local/libexec/valgrind/vgpreload_core-amd64-linux.so
 /usr/local/libexec/valgrind/vgpreload_dhat-amd64-linux.so
 /usr/local/libexec/valgrind/vgpreload_drd-amd64-linux.so
