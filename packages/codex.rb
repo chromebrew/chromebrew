@@ -3,12 +3,12 @@ require 'package'
 class Codex < Package
   description 'Lightweight coding agent that runs in your terminal'
   homepage 'https://github.com/openai/codex'
-  version '0.177.3'
+  version '0.177.4'
   license 'Apache-2.0'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/openai/codex/releases/download/rust-v#{version}/codex-x86_64-unknown-linux-musl.zst"
-  source_sha256 '9d8b17587d984770c3f4f48e59b2238fede63b1475c59d9985c4c157e1f7b847'
+  source_sha256 '1f70e9620f311f9c40ff2463ae3f5b44227459464104af5af047ed1bc68af121'
 
   depends_on 'zstd'
 
