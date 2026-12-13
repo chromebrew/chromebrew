@@ -1,8 +1,8 @@
-# Total size: 631152
+# Total size: 633128
 /usr/local/lib64/cmake/VulkanLoader/VulkanLoaderConfig-release.cmake
 /usr/local/lib64/cmake/VulkanLoader/VulkanLoaderConfig.cmake
 /usr/local/lib64/cmake/VulkanLoader/VulkanLoaderConfigVersion.cmake
 /usr/local/lib64/libvulkan.so
 /usr/local/lib64/libvulkan.so.1
-/usr/local/lib64/libvulkan.so.1.4.370
+/usr/local/lib64/libvulkan.so.1.4.371
 /usr/local/lib64/pkgconfig/vulkan.pc
