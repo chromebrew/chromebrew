@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Flex < Autotools
   description 'Flex (The Fast Lexical Analyzer) is a fast lexical analyser generator tool for generating programs that perform pattern-matching on text.'
   homepage 'https://www.gnu.org/software/flex/'
-  version '2.7.19'
+  version '2.7.20'
   license 'BSD'
   compatibility 'all'
   source_url 'https://github.com/westes/flex.git'
@@ -11,10 +11,10 @@ class Flex < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '6eeb0a57365fbdd3fb5aba5ab3d593697c028deb68190aaecf6644850813be58',
-     armv7l: '6eeb0a57365fbdd3fb5aba5ab3d593697c028deb68190aaecf6644850813be58',
-       i686: '83076126e4e21f3833e23daedca635ccc0902c6b03d5abad739f394400c7039f',
-     x86_64: '32a01c796e068a632df781c030e995b7d36f29af47f6f4e6e69d679ce1ca7c24'
+    aarch64: '1de954e79abeed3501d079d3ed8420f157f7bb05d9342ad7b5ef1ef3046f98ad',
+     armv7l: '1de954e79abeed3501d079d3ed8420f157f7bb05d9342ad7b5ef1ef3046f98ad',
+       i686: '682f33a0a4d7c4bdf198cd1613809e7d80f447f0d6899b537446a69b73a16c60',
+     x86_64: 'e317a0c4cb81b9741660ece90f3c68f7e3fcee4b441122b292cfb1c2ac09f83f'
   })
 
   depends_on 'bison' => :build
