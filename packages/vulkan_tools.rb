@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Vulkan_tools < CMake
   description 'Vulkan Utilities and Tools'
   homepage 'https://github.com/KhronosGroup/Vulkan-Tools'
-  version '1.4.370'
+  version '1.4.371'
   license 'custom'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/KhronosGroup/Vulkan-Tools.git'
@@ -14,9 +14,9 @@ class Vulkan_tools < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8892d6890e8162fd8d0db644458be9c5111615bde1f4bab66337f1abe324ad2f',
-     armv7l: '8892d6890e8162fd8d0db644458be9c5111615bde1f4bab66337f1abe324ad2f',
-     x86_64: '582138184118d4ea3b3836dc4f763301e1adb26eff75ae063991001bc4e0af48'
+    aarch64: '16200cdcc37f2e2ff8599d8a16dc237d61df806c04bde4027da6d06ea16759cc',
+     armv7l: '16200cdcc37f2e2ff8599d8a16dc237d61df806c04bde4027da6d06ea16759cc',
+     x86_64: '1fb1063c8d09300659c7d311007ec058959c256168a6dbe3cf666aafe433f77d'
   })
 
   depends_on 'gcc_dev' => :build
