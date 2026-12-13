@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Memcached < Autotools
   description 'Memcached is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls, API calls, or page rendering.'
   homepage 'https://memcached.org/'
-  version '1.6.46'
+  version '1.6.47'
   license 'BSD'
   compatibility 'all'
   source_url "https://memcached.org/files/memcached-#{version}.tar.gz"
-  source_sha256 'a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e'
+  source_sha256 '1a8ecf423b528147f8fb7a1ef36228e09e705ca58f8f8aa2efc09e7d43b5b13e'
   binary_compression 'tar.zst'
 
   binary_sha256({
