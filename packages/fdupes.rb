@@ -17,10 +17,11 @@ class Fdupes < Autotools
      x86_64: 'dafadea4932a9652e933a15505fad9ba82ab1bcbc48a04ae02503e938d33391d'
   })
 
-  depends_on 'glibc' # R
-  depends_on 'ncurses' # R
-  depends_on 'pcre2' # R
-  depends_on 'sqlite' # R
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
+  depends_on 'ncurses' => :executable
+  depends_on 'pcre2' => :executable
+  depends_on 'sqlite' => :executable
 
   run_tests
 end

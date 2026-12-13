@@ -17,6 +17,7 @@ class Ruby_fiddle < RUBY
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'libffi' => :library
   depends_on 'ruby' => :library
 
