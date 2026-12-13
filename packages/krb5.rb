@@ -21,6 +21,7 @@ class Krb5 < Autotools
   depends_on 'e2fsprogs' => :library
   depends_on 'gcc_lib' # R
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'openssl' => :library
 
   autotools_skip_autoreconf
