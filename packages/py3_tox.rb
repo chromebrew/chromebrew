@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_tox < Pip
   description 'Command line driven CI frontend and development task automation tool.'
   homepage 'https://tox.readthedocs.io/'
-  version "4.68.3-#{CREW_PY_VER}"
+  version "4.68.4-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cad568efb467b81594efeace08263b2889342cd42c808833efce44b460225f70',
-     armv7l: 'cad568efb467b81594efeace08263b2889342cd42c808833efce44b460225f70',
-       i686: '4fcc5d05f3c1a6bf809b182a531328f85171249fbcd7eebfc91e42c9fd47bd2f',
-     x86_64: '4f13326acd35231b91bc4aa74b9c1fdd77693140d13af1766bb5908d9adabe75'
+    aarch64: '56b768db358287f97552a716be3367f262ac9d10998f8ea6d48859741f06d2f5',
+     armv7l: '56b768db358287f97552a716be3367f262ac9d10998f8ea6d48859741f06d2f5',
+       i686: '935e8f27460c3a6d18551cb521ac1ccb9a3bf5da06eb52cfb93bb16ce1018e76',
+     x86_64: '745849d074ff17beb2112d539f6b9f631f0c07e5545669f48c41697b58be4964'
   })
 
   depends_on 'py3_filelock'
