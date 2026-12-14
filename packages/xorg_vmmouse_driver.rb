@@ -16,7 +16,7 @@ class Xorg_vmmouse_driver < Autotools
   depends_on 'xorg_server' => :build
 
   binary_sha256({
-    x86_64: 'a8297174e6fc561619ce859a6aa2e3fc66db5cf19789661f8b94a26bd36f9a1d'
+     x86_64: '4281db34e9010a3ab9c61fd2231de823cd839984740112e3512fa9ee31e3344d'
   })
 
   # The vmmouse protocol is only supported on x86 architectures.
