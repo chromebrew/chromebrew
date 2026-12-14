@@ -1,8 +1,7 @@
-# Total size: 2902061
+# Total size: 2897376
 /usr/local/include/frei0r.h
 /usr/local/include/frei0r.hpp
 /usr/local/include/frei0r/blur.h
-/usr/local/include/frei0r/bundle.h
 /usr/local/include/frei0r/cairo.h
 /usr/local/include/frei0r/cfc.h
 /usr/local/include/frei0r/colorspace.h
