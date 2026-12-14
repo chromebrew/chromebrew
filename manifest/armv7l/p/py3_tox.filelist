@@ -1,13 +1,13 @@
-# Total size: 3447248
+# Total size: 3625826
 /usr/local/bin/tox
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/licenses/LICENSE
-/usr/local/lib/python3.15/site-packages/tox-4.68.3.dist-info/sboms/tox.cdx.json
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/tox-4.68.4.dist-info/sboms/tox.cdx.json
 /usr/local/lib/python3.15/site-packages/tox/__init__.py
 /usr/local/lib/python3.15/site-packages/tox/__main__.py
 /usr/local/lib/python3.15/site-packages/tox/__pycache__/__init__.cpython-315.pyc
@@ -27,10 +27,12 @@
 /usr/local/lib/python3.15/site-packages/tox/config/__pycache__/types.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__init__.py
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/completion.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/env_var.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/ini.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/parse.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/tox/config/cli/__pycache__/parser.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/tox/config/cli/completion.py
 /usr/local/lib/python3.15/site-packages/tox/config/cli/env_var.py
 /usr/local/lib/python3.15/site-packages/tox/config/cli/ini.py
 /usr/local/lib/python3.15/site-packages/tox/config/cli/parse.py
