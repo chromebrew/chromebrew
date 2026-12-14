@@ -11,9 +11,9 @@ class Sommelier < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '68a6ad63c53ded30058d0a33a14823b9ec2183f1d175fd14b847c3648e22a956',
-     armv7l: '68a6ad63c53ded30058d0a33a14823b9ec2183f1d175fd14b847c3648e22a956',
-     x86_64: 'ef955053a5da44e4b17328dfdcd61c98a1c812d86f32e47f22e5613c9dbed700'
+    aarch64: '0cd64db47244b6354b4f7034e10aeb5332c7accb048c055c125b90a24c46e24c',
+     armv7l: '0cd64db47244b6354b4f7034e10aeb5332c7accb048c055c125b90a24c46e24c',
+     x86_64: 'a7983f54114604bb63658c5d6929895f3cec245025c80ce8d114d7b184f1afe4'
   })
 
   depends_on 'gcc_lib' => :executable
@@ -448,6 +448,10 @@ class Sommelier < Package
         FileUtils.install 'sommelierenv', "#{CREW_DEST_PREFIX}/etc/env.d/sommelier", mode: 0o644
         FileUtils.install 'bash.d_sommelier', "#{CREW_DEST_PREFIX}/etc/bash.d/sommelier", mode: 0o644
       end
+    end
+    # Fix /usr/local/bin/sommelier: line 18: /usr/local/bin/../lib64/ld-linux-x86-64.so.2: No such file or directory.
+    Dir["#{ARCH_LIB}/ld-linux-*"].each do |lib|
+      FileUtils.ln_s lib, "#{CREW_DEST_PREFIX}/#{lib}"
     end
   end
 
