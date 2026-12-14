@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Xorg_synaptics_driver < Autotools
   description 'The Xorg Synaptics Driver package contains the X.Org Input Driver, support programs and SDK for Synaptics touchpads.'
   homepage 'https://www.x.org/wiki/'
-  version '1.10.0'
+  version '1.10.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.freedesktop.org/xorg/driver/xf86-input-synaptics.git'
