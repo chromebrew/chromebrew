@@ -3,11 +3,11 @@ require 'package'
 class Xz_java < Package
   description 'A complete implementation of XZ data de/compression in pure Java.'
   homepage 'https://tukaani.org/xz/java.html'
-  version '1.12'
+  version '1.13'
   license 'public-domain'
   compatibility 'all'
   source_url "https://tukaani.org/xz/xz-java-#{version}.zip"
-  source_sha256 'd563ba12babaf977f02207c7e474ad41f8ca701efd35ff82abe26c54d66ab68d'
+  source_sha256 '05e22101086ecb01acfa5a48ca039d2f5d7010c3d3750b7fc19d12166fda5f17'
   binary_compression 'tar.zst'
 
   binary_sha256({
