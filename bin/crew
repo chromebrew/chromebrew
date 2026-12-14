@@ -1342,6 +1342,11 @@ def update_package_filelist(package)
   meta = Command.download(@pkg)
   target_dir = unpack meta
 
+  if @pkg.no_compile_needed?
+    build_and_preconfigure(target_dir)
+    target_dir = CREW_DEST_DIR
+  end
+
   # This duplicates a bit of logic from prepare_package and install_package, but since this is just a temporary setup its fine
   Dir.chdir target_dir do
     puts "Regenerating filelist for #{@pkg.name}...".orange
