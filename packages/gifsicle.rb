@@ -11,10 +11,10 @@ class Gifsicle < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'df1f46189800075c96828cd489e123b41633ac93aa3db41053dd0c1f7e555367',
-     armv7l: 'df1f46189800075c96828cd489e123b41633ac93aa3db41053dd0c1f7e555367',
-       i686: '082df673c3073e400976ca1a1bfd44ba6a7cb0a127e521d0decaf49c41b7952f',
-     x86_64: 'ddeac5afef8d4f0d5b97cefb745efe837f5fd684b752d61b71ad8f992bf4d3f8'
+    aarch64: '31a8911d3ae4dd00640ff3320bd779f5c1c7b901792de24a1432eb0b896443c7',
+     armv7l: '31a8911d3ae4dd00640ff3320bd779f5c1c7b901792de24a1432eb0b896443c7',
+       i686: '47939dcd0d8a94c064f96fbaef88a7e2a37b77602147ceac16e5a6cedff2b166',
+     x86_64: '2686cd0096ddc3070e9406fd77b6f34dd7df58f353c6a8fa2217ca56bb34129f'
   })
 
   depends_on 'glibc' => :executable
