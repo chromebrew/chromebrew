@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Weechat < CMake
   description 'WeeChat is a fast, light and extensible chat client.'
   homepage 'https://weechat.org/'
-  version '4.10.5'
+  version '4.10.6'
   license 'GPL-3'
   compatibility 'all'
   source_url 'https://github.com/weechat/weechat.git'
@@ -11,10 +11,10 @@ class Weechat < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '98a826627a2c0c0b938e34c79f56a4070f53d0c2b4eb995bb3d0b6240b3bcb11',
-     armv7l: '98a826627a2c0c0b938e34c79f56a4070f53d0c2b4eb995bb3d0b6240b3bcb11',
-       i686: '0012933610f2b80b08502c0a4d7efba5e5e83a184fd138b80e50192b283bf3d6',
-     x86_64: '51a7ad5a4a3bc846138a0d518dd1dfea41736e445aaf76028b74cedb6f6db628'
+    aarch64: '7a92da1b4612080fa96394422f3a2b2dd4fa87203a356c04b13c33f78cd38975',
+     armv7l: '7a92da1b4612080fa96394422f3a2b2dd4fa87203a356c04b13c33f78cd38975',
+       i686: '1f994b10aade6c76308d37dc7bec1e91999b690ab91abe1224e69d01f236aed6',
+     x86_64: '3748da189c7633d3e6a968460d61c86347e9d0664667631053f235c82913c761'
   })
 
   depends_on 'aspell' => :library

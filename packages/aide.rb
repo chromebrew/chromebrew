@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Aide < Autotools
   description 'Advanced Intrusion Detection Environment'
   homepage 'https://aide.github.io'
-  version '0.19.5'
+  version '0.19.6'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/aide/aide.git'
@@ -11,10 +11,10 @@ class Aide < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e62f4ba66ce6bbd571013e58acf77736fe68bf656c263b700cf870252b0190d4',
-     armv7l: 'e62f4ba66ce6bbd571013e58acf77736fe68bf656c263b700cf870252b0190d4',
-       i686: '09e1f7e7ffed9aa059dc44f6fd00edec3ccddaa473dba47aea067f1701b0ecdd',
-     x86_64: '83256e07cbe70eba3881198d2566cff38eefed979c786f4a8f64fed59aa088cb'
+    aarch64: '32ce4df543fc721df507d257d5b8375138b19cfc9185f886b3e3c26c262b8d4a',
+     armv7l: '32ce4df543fc721df507d257d5b8375138b19cfc9185f886b3e3c26c262b8d4a',
+       i686: '276e6f6c11e8e85547db861423401a4b02dc43411891d61136fdcf3b53a5b81f',
+     x86_64: '2e3006f78bdb7f6179e668a628913eeba691262267d2182d41ff018d3ec7c899'
   })
 
   depends_on 'autoconf_archive' => :build
