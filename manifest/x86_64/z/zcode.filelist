@@ -1,4 +1,4 @@
-# Total size: 859997284
+# Total size: 864117506
 /usr/local/bin/zcode
 /usr/local/share/applications/zcode.desktop
 /usr/local/share/icons/hicolor/1024x1024/apps/zcode.png
@@ -31,6 +31,20 @@
 /usr/local/share/zcode/resources/app.asar.unpacked/node_modules/@napi-rs/keyring-linux-x64-gnu/keyring.linux-x64-gnu.node
 /usr/local/share/zcode/resources/app.asar.unpacked/node_modules/node-pty/prebuilds/linux-x64/pty.node
 /usr/local/share/zcode/resources/app.asar.unpacked/node_modules/ssh2/lib/protocol/crypto/build/Release/sshcrypto.node
+/usr/local/share/zcode/resources/chrome-extension/_locales/en/messages.json
+/usr/local/share/zcode/resources/chrome-extension/_locales/zh_CN/messages.json
+/usr/local/share/zcode/resources/chrome-extension/icons/action16.png
+/usr/local/share/zcode/resources/chrome-extension/icons/action24.png
+/usr/local/share/zcode/resources/chrome-extension/icons/action32.png
+/usr/local/share/zcode/resources/chrome-extension/icons/icon128.png
+/usr/local/share/zcode/resources/chrome-extension/icons/icon16.png
+/usr/local/share/zcode/resources/chrome-extension/icons/icon32.png
+/usr/local/share/zcode/resources/chrome-extension/icons/icon48.png
+/usr/local/share/zcode/resources/chrome-extension/manifest.json
+/usr/local/share/zcode/resources/chrome-extension/popup.css
+/usr/local/share/zcode/resources/chrome-extension/popup.html
+/usr/local/share/zcode/resources/chrome-extension/popup.js
+/usr/local/share/zcode/resources/chrome-extension/service-worker.js
 /usr/local/share/zcode/resources/config/default.json
 /usr/local/share/zcode/resources/config/provider/zcode-builtin.json
 /usr/local/share/zcode/resources/glm/.node-bundle-meta.json
@@ -1758,6 +1772,7 @@
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/all-tabs-cleanup.md
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/api.json
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/browser-troubleshooting.md
+/usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/chrome-extension.md
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/documents.json
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/overview.md
 /usr/local/share/zcode/resources/glm/packages/browser-use-plugin/docs/playwright.md
