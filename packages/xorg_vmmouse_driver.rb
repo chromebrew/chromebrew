@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Xorg_vmmouse_driver < Autotools
   description 'The Xorg VMMouse Driver package contains the VMMouse input driver for the Xorg X server. The VMMouse driver enables support for the special VMMouse protocol that is provided by VMware virtual machines to give absolute pointer positioning.'
   homepage 'https://www.x.org/wiki/'
-  version '13.2.0'
+  version '13.2.1'
   license 'MIT-with-advertising and ISC'
   compatibility 'x86_64'
   source_url 'https://gitlab.freedesktop.org/xorg/driver/xf86-input-vmmouse.git'
