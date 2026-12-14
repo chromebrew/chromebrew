@@ -1,0 +1,3 @@
+#!/bin/bash
+kimi -h | head
+kimi -V
