@@ -3,17 +3,17 @@ require 'buildsystems/ruby'
 class Ruby_strscan < RUBY
   description 'Provides lexical scanning operations on a String.'
   homepage 'https://github.com/ruby/strscan'
-  version "3.1.9-#{CREW_RUBY_VER}"
+  version "3.2.0-#{CREW_RUBY_VER}"
   license 'BSD-2-Clause'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'b700f3f6fe5ba91033fdd5856081dc581a2dd9337681ddfff7618ed5e7ff0ff7',
-     armv7l: 'b700f3f6fe5ba91033fdd5856081dc581a2dd9337681ddfff7618ed5e7ff0ff7',
-       i686: '665fc174cd47f143d7d36f57f9177f0850455d14b943d4865440358cb0a4ceaa',
-     x86_64: '9ecb3b35008b5a64a1015c48b37550606db9ff62ac1e976605e0b5bb089dde47'
+    aarch64: 'fb5ac1c25a37152c676d945b62aa4e80fb8424d0b9b830b7b563cd258444066b',
+     armv7l: 'fb5ac1c25a37152c676d945b62aa4e80fb8424d0b9b830b7b563cd258444066b',
+       i686: 'ec2f4a357f777926f602f9ec408e0bf654b39139b49bd13d493619e22d96cc4a',
+     x86_64: '9d494ba3f8f7e1d5657c262c6c3106714220d8a3e288b201f1d001e8aad0732e'
   })
 
   depends_on 'glibc' => :library
