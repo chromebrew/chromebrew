@@ -1,5 +1,5 @@
 ---
-# Version 3.5
+# Version 3.6
 name: Generate PR
 run-name: Generate PR for ${{ inputs.branch || github.event.workflow_run.head_branch || github.head_ref || github.ref_name }} by @${{ github.actor }}
 on:
@@ -407,7 +407,7 @@ jobs:
             git log --oneline -10
           fi
   build-check:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     needs:
       - setup
       - get-compatibility
