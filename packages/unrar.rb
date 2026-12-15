@@ -3,18 +3,18 @@ require 'package'
 class Unrar < Package
   description 'UnRAR is a powerful archive extractor.'
   homepage 'https://www.rarlab.com/'
-  version '7.3.2'
+  version '7.3.3'
   license 'unRAR'
   compatibility 'all'
   source_url "https://www.rarlab.com/rar/unrarsrc-#{version}.tar.gz"
-  source_sha256 'f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99'
+  source_sha256 'd4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9af18ae71995dfb5ada72626e15f4ec889f668dceef9c351de101bb0f6972ab8',
-     armv7l: '9af18ae71995dfb5ada72626e15f4ec889f668dceef9c351de101bb0f6972ab8',
-       i686: 'd374b8a57f0bc32e016676c7441f3cdf86748a1a6299c79c82487b368148816f',
-     x86_64: '8a780ae8fdcbfad5efb44aa798f87cff6d707ab262ced7d9776772e4b6101e3b'
+    aarch64: '6058c8f0fc5c55601da13d444feafd85ed6cfebba660191e196b035fb4fcb9d7',
+     armv7l: '6058c8f0fc5c55601da13d444feafd85ed6cfebba660191e196b035fb4fcb9d7',
+       i686: 'af64c73773ab19d087c57d5ab5ea7f6db222bf7d17f32a4500c06ace88aa2785',
+     x86_64: 'be47f4655b8a3e7fc457c8207f33ebb6423360a8f33aa0af01525776242fde15'
   })
 
   depends_on 'gcc_lib' => :executable
