@@ -3,7 +3,7 @@ require 'package'
 class Dapr < Package
   description 'Command-line tools for Dapr.'
   homepage 'https://dapr.io/'
-  version '1.19.0'
+  version '1.19.1'
   license 'Apache-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url({
@@ -12,9 +12,9 @@ class Dapr < Package
      x86_64: "https://github.com/dapr/cli/releases/download/v#{version}/dapr_linux_amd64.tar.gz"
   })
   source_sha256({
-    aarch64: '3a97749da2011f47b16d1f4f4fbdbee2b66437746bd32a97743855b622923967',
-     armv7l: '3a97749da2011f47b16d1f4f4fbdbee2b66437746bd32a97743855b622923967',
-     x86_64: '7fee19c8aa58c7b43af840c5c272097009855ab2c8d69ae055d3d9c0fab56b7b'
+    aarch64: '63843702cc95c2de6b1271a6b3f2093765d88dbbc4c728196c932f9870c88980',
+     armv7l: '63843702cc95c2de6b1271a6b3f2093765d88dbbc4c728196c932f9870c88980',
+     x86_64: '6e9a339d261e430e5914909cc4443572573c197c174c3e14504c34116831de3b'
   })
 
   def self.install
