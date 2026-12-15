@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Krb5 < Autotools
   description 'Kerberos is a network authentication protocol.'
   homepage 'https://web.mit.edu/kerberos/'
-  version '1.22.3-final'
+  version '1.22.4-final'
   license 'openafs-krb5-a, BSD, MIT, OPENLDAP, BSD-2, HPND, BSD-4, ISC, RSA, CC-BY-SA-3.0 and BSD-2 or GPL-2+ )'
   compatibility 'all'
   source_url "https://web.mit.edu/kerberos/dist/krb5/#{version.gsub('-final', '').sub(/\.\d+$/, '')}/krb5-#{version.gsub('-final', '')}.tar.gz"
-  source_sha256 'fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b'
+  source_sha256 'f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d'
   binary_compression 'tar.zst'
 
   binary_sha256({
