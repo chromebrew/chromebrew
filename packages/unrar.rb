@@ -3,11 +3,11 @@ require 'package'
 class Unrar < Package
   description 'UnRAR is a powerful archive extractor.'
   homepage 'https://www.rarlab.com/'
-  version '7.3.2'
+  version '7.3.3'
   license 'unRAR'
   compatibility 'all'
   source_url "https://www.rarlab.com/rar/unrarsrc-#{version}.tar.gz"
-  source_sha256 'f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99'
+  source_sha256 'd4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970'
   binary_compression 'tar.zst'
 
   binary_sha256({
