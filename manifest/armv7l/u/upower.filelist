@@ -1,4 +1,4 @@
-# Total size: 1070334
+# Total size: 1134487
 /usr/local/bin/upower
 /usr/local/etc/UPower/UPower.conf
 /usr/local/etc/UPower/UPower.conf.d/README.md
@@ -18,12 +18,13 @@
 /usr/local/lib/girepository-1.0/UPowerGlib-1.0.typelib
 /usr/local/lib/libupower-glib.so
 /usr/local/lib/libupower-glib.so.3
-/usr/local/lib/libupower-glib.so.3.1.2
+/usr/local/lib/libupower-glib.so.3.1.3
 /usr/local/lib/pkgconfig/upower-glib.pc
 /usr/local/libexec/upower/integration-test.py
 /usr/local/libexec/upower/output_checker.py
 /usr/local/libexec/upower/tests/logitech-g903.device
 /usr/local/libexec/upower/tests/steelseries-headset.device
+/usr/local/libexec/upower/tests/up-kbd-backlight-led-test.c
 /usr/local/libexec/upower/tests/usb-headset.device
 /usr/local/libexec/upower/tests/wacom-bluetooth-active.device
 /usr/local/libexec/upower/tests/wacom-dongle-active.device
