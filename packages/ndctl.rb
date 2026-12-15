@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Ndctl < Meson
   description 'Helper tools and libraries for managing the libnvdimm (non-volatile memory device) sub-system in the Linux kernel'
   homepage 'https://github.com/pmem/ndctl'
-  version '85'
+  version '86'
   license 'GPL-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/pmem/ndctl.git'
@@ -11,9 +11,9 @@ class Ndctl < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e2caf564f7b99b83b1fe9590a0da622a41d23795bd444dafdf927f11827d5760',
-     armv7l: 'e2caf564f7b99b83b1fe9590a0da622a41d23795bd444dafdf927f11827d5760',
-     x86_64: '844e9bb578e27a76d2a5081afa3eb4f2ce411a2b3653d95245a2ef15f9167c8f'
+    aarch64: 'ad78fba6991899aa4421eb85ee87a1274c47bd85301b288bb3e8e240f720d3c1',
+     armv7l: 'ad78fba6991899aa4421eb85ee87a1274c47bd85301b288bb3e8e240f720d3c1',
+     x86_64: 'f3fcac38b66cf5adb6545a367f49a56907b52b5dff099f32ff6a3948049718d1'
   })
 
   depends_on 'bash_completion' => :build
