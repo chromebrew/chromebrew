@@ -3,18 +3,18 @@ require 'package'
 class Nim < Package
   description 'Nim is a statically typed compiled systems programming language.'
   homepage 'https://nim-lang.org/'
-  version '2.4.2'
+  version '2.4.4'
   license 'MIT'
   compatibility 'all'
   source_url "https://nim-lang.org/download/nim-#{version}.tar.xz"
-  source_sha256 'b28bf4da1fce46dba9d16685c981b3d5e98de8db1b60d66f279b0bd2af2d8211'
+  source_sha256 'cbca6a1e440c2b76bd79ba0de4930c7095431609f916c99835a96eb9d67418f0'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e06229e8c68e78d8b4c5a0d58cdb1ffbecc84b26e0b6071add1e56c393dc08bf',
-     armv7l: 'e06229e8c68e78d8b4c5a0d58cdb1ffbecc84b26e0b6071add1e56c393dc08bf',
-       i686: '4dd564e3ab9a0e462526bee283549c90cf1d678ab81af26ce2e4c554ecffceb7',
-     x86_64: '6d1b7c3ea9ed519e925ef790d39bd782dd5ded8b57368aa591cf7ae5f2b350f8'
+    aarch64: '98b0d40e72490c18187871dc5210e952066c5845bfa60d9b79b6074194b0de86',
+     armv7l: '98b0d40e72490c18187871dc5210e952066c5845bfa60d9b79b6074194b0de86',
+       i686: 'fad7700beca9392eadc519859371066f792b3220b5ed02eaae63053ba2911be2',
+     x86_64: '096859e3ac87b8617cc9c902fdcc39ecc1e46caae992730a1eddf3f45635f2e8'
   })
 
   depends_on 'glibc' => :executable
