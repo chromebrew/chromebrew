@@ -3,11 +3,11 @@ require 'package'
 class Nim < Package
   description 'Nim is a statically typed compiled systems programming language.'
   homepage 'https://nim-lang.org/'
-  version '2.4.2'
+  version '2.4.4'
   license 'MIT'
   compatibility 'all'
   source_url "https://nim-lang.org/download/nim-#{version}.tar.xz"
-  source_sha256 'b28bf4da1fce46dba9d16685c981b3d5e98de8db1b60d66f279b0bd2af2d8211'
+  source_sha256 'cbca6a1e440c2b76bd79ba0de4930c7095431609f916c99835a96eb9d67418f0'
   binary_compression 'tar.zst'
 
   binary_sha256({
