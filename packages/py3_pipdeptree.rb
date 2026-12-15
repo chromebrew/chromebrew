@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_pipdeptree < Pip
   description 'Displays a dependency tree of the installed Python packages.'
   homepage 'https://github.com/naiquevin/pipdeptree/'
-  version "4.2.21-#{CREW_PY_VER}"
+  version "4.2.22-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eb12f2bc2a4029746cdde5992598b653138fdc76bb248838ff02138ac8cd8a47',
-     armv7l: 'eb12f2bc2a4029746cdde5992598b653138fdc76bb248838ff02138ac8cd8a47',
-       i686: 'ff1eb3607aa7ca4a7b06e70a2d407bb517e0f9ac9389663171b4e90f487d26f9',
-     x86_64: '09743bf4ba1d4ec5aa21fe64e0ffff2ab048b3981430551e183fcf18e8702723'
+    aarch64: '3b68879540a9669436965551049218a82b96bbfd509affc4bbbfd78be85d3cf1',
+     armv7l: '3b68879540a9669436965551049218a82b96bbfd509affc4bbbfd78be85d3cf1',
+       i686: 'af1f4ec874a369d1efd55c68ae3008982b503b6ad71f76658f3a8f66f3115531',
+     x86_64: '881bb4862ed609a5fb6532670f2e05346ee03c54b6c1ff871d2e5e5f5b085912'
   })
 
   depends_on 'gcc_lib' => :library

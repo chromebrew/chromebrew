@@ -1,11 +1,14 @@
-# Total size: 1679049
+# Total size: 1782521
 /usr/local/bin/byobu
+/usr/local/bin/byobu-agent-state
 /usr/local/bin/byobu-config
 /usr/local/bin/byobu-ctrl-a
 /usr/local/bin/byobu-disable
+/usr/local/bin/byobu-disable-agent-hooks
 /usr/local/bin/byobu-disable-prompt
 /usr/local/bin/byobu-disable-shell-integration
 /usr/local/bin/byobu-enable
+/usr/local/bin/byobu-enable-agent-hooks
 /usr/local/bin/byobu-enable-prompt
 /usr/local/bin/byobu-enable-shell-integration
 /usr/local/bin/byobu-export
@@ -59,6 +62,7 @@
 /usr/local/lib64/byobu/entropy
 /usr/local/lib64/byobu/fan_speed
 /usr/local/lib64/byobu/hostname
+/usr/local/lib64/byobu/include/agent-state.py
 /usr/local/lib64/byobu/include/colors
 /usr/local/lib64/byobu/include/common
 /usr/local/lib64/byobu/include/config.py
@@ -169,11 +173,14 @@
 /usr/local/share/locale/tr/LC_MESSAGES/byobu.mo
 /usr/local/share/locale/uk/LC_MESSAGES/byobu.mo
 /usr/local/share/locale/vi/LC_MESSAGES/byobu.mo
+/usr/local/share/man/man1/byobu-agent-state.1.zst
 /usr/local/share/man/man1/byobu-config.1.zst
 /usr/local/share/man/man1/byobu-ctrl-a.1.zst
+/usr/local/share/man/man1/byobu-disable-agent-hooks.1.zst
 /usr/local/share/man/man1/byobu-disable-prompt.1.zst
 /usr/local/share/man/man1/byobu-disable-shell-integration.1.zst
 /usr/local/share/man/man1/byobu-disable.1.zst
+/usr/local/share/man/man1/byobu-enable-agent-hooks.1.zst
 /usr/local/share/man/man1/byobu-enable-prompt.1.zst
 /usr/local/share/man/man1/byobu-enable-shell-integration.1.zst
 /usr/local/share/man/man1/byobu-enable.1.zst
@@ -208,6 +215,7 @@
 /usr/local/share/man/man1/trustmux.1.zst
 /usr/local/share/man/man1/trustmuxd.1.zst
 /usr/local/share/man/man1/vigpg.1.zst
+/usr/local/share/man/man1/whats-my-public-ip.1.zst
 /usr/local/share/man/man1/wifi-status.1.zst
 /usr/local/share/sounds/byobu/byobu.ogg
 /usr/local/share/trustmux/static/app.js

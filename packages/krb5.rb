@@ -3,18 +3,18 @@ require 'buildsystems/autotools'
 class Krb5 < Autotools
   description 'Kerberos is a network authentication protocol.'
   homepage 'https://web.mit.edu/kerberos/'
-  version '1.22.3-final'
+  version '1.22.4-final'
   license 'openafs-krb5-a, BSD, MIT, OPENLDAP, BSD-2, HPND, BSD-4, ISC, RSA, CC-BY-SA-3.0 and BSD-2 or GPL-2+ )'
   compatibility 'all'
   source_url "https://web.mit.edu/kerberos/dist/krb5/#{version.gsub('-final', '').sub(/\.\d+$/, '')}/krb5-#{version.gsub('-final', '')}.tar.gz"
-  source_sha256 'fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b'
+  source_sha256 'f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3c20963216b6c534e26d5e62449a1e0f41849131b0c900d0ce1e56d5530ede44',
-     armv7l: '3c20963216b6c534e26d5e62449a1e0f41849131b0c900d0ce1e56d5530ede44',
-       i686: '5d065169a8947ebca2a264f2bcb88eafb058b4f137beed970d420366a1521140',
-     x86_64: 'aa9d0c1916ae20904c3039b2a71aeaf2f437c5e3d23b6dbca08e124edc672107'
+    aarch64: '84d6d298a891679f16373433e24e8642b37543af697ce5104161f1e938abc80e',
+     armv7l: '84d6d298a891679f16373433e24e8642b37543af697ce5104161f1e938abc80e',
+       i686: '0314e234a915c8bdbeb6e5b186bf0bc037e5b507fe700706b33401f18df3a1a3',
+     x86_64: '54523892d94979ee1550e58306c136cfefe8c2cb16c119001ab9afad70f22a9a'
   })
 
   depends_on 'ccache' => :build

@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Byobu < Autotools
   description 'Byobu is a GPLv3 open source text-based window manager and terminal multiplexer.'
   homepage 'https://www.byobu.org'
-  version '7.24'
+  version '7.25'
   license 'GPL-3'
   compatibility 'all'
   source_url 'https://github.com/dustinkirkland/byobu.git'
@@ -11,10 +11,10 @@ class Byobu < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '730a930ccb2e5a59169f383b6cd492b432ad0fd93a587ddd947ac7e2da14fb4d',
-     armv7l: '730a930ccb2e5a59169f383b6cd492b432ad0fd93a587ddd947ac7e2da14fb4d',
-       i686: 'c2f0a4ab9a6720845d73f93ec751db03b0790194f16714f6ff037684ae5c3750',
-     x86_64: '877f5c1102357f083046258ad5a6a32f749b8e712d380964d2f5c46d3b2b4eaf'
+    aarch64: 'a6ee94edc5aab345e5305cfcba9d159b113e36e38615190cdb9b0efdc3f377d6',
+     armv7l: 'a6ee94edc5aab345e5305cfcba9d159b113e36e38615190cdb9b0efdc3f377d6',
+       i686: '4352c21fa8f8bb627d35942dec250534585d8b8d1e1b287dfac3621d1c21de47',
+     x86_64: 'e67c17cb9b666e016e9685a9d031a95d5296cc09e10ac009eabbe29167ab273d'
   })
 
   depends_on 'tmux' unless File.exist? "#{CREW_PREFIX}/bin/screen"

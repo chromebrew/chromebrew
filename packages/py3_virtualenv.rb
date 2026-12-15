@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_virtualenv < Pip
   description 'Virtualenv is a Virtual Environment builder for Python.'
   homepage 'https://virtualenv.pypa.io/'
-  version "21.17.5-#{CREW_PY_VER}"
+  version "21.18.1-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0599892c73f7cd4f889dbf53462b724220cf567e7ed0bc8b9bc026f5d1c4c8e2',
-     armv7l: '0599892c73f7cd4f889dbf53462b724220cf567e7ed0bc8b9bc026f5d1c4c8e2',
-       i686: '283553344c79a2538ecc9e063c889cbba743f23bbe95d7f3dac7d72277cb2057',
-     x86_64: '035ad7aa120490b60a987211c052ff29205d96021e529ae9d8d565c34a33e135'
+    aarch64: '889562f298f08d9c06fee071811ab54af1a0c7bd4ce6ee34b79b13d8b8ed1201',
+     armv7l: '889562f298f08d9c06fee071811ab54af1a0c7bd4ce6ee34b79b13d8b8ed1201',
+       i686: '9b72b852264429c2220b81fa7545026add59bd6e631f5f5020290e50c44a7507',
+     x86_64: '6ec41065dbdc000def1a82b9c17e501eae329e44e19dddc5f15917491285c2ab'
   })
 
   depends_on 'py3_distlib'
