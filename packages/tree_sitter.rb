@@ -6,7 +6,7 @@ require 'package'
 class Tree_sitter < Package
   description 'An incremental parsing system for programming tools'
   homepage 'https://github.com/tree-sitter/tree-sitter'
-  version '0.27.2'
+  version '0.27.3'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/tree-sitter/tree-sitter.git'
@@ -14,10 +14,10 @@ class Tree_sitter < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'bb48d0e354945e6e4f89f6e7562642f9e254db6641a7fe677de87c456f3053a4',
-     armv7l: 'bb48d0e354945e6e4f89f6e7562642f9e254db6641a7fe677de87c456f3053a4',
-       i686: '05a0ae5c06508033af232a34ac6511a387b6f09c658a0402abb7731eebb6d1c6',
-     x86_64: 'c4d4e76ce5068e743e165002739505cf95f41da75c842da4601de5894813be65'
+    aarch64: 'fb762eef1da0f8f65ff99e872fb8ca9fca3e8603f0641950fb4dc32018d46d13',
+     armv7l: 'fb762eef1da0f8f65ff99e872fb8ca9fca3e8603f0641950fb4dc32018d46d13',
+       i686: '48e4c66cfe47f005051277d6a13af6e1dbc95c40d18602d2451309af64d5a747',
+     x86_64: 'df0eeb5fdb80f5c0c87caa72cb979faf4c1fd79b42719f138b26ce24b4ad037d'
   })
 
   depends_on 'gcc_lib' => :executable
