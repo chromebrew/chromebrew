@@ -6,7 +6,7 @@ require 'buildsystems/autotools'
 class Gdb < Autotools
   description 'The GNU Debugger'
   homepage 'https://www.gnu.org/software/gdb/'
-  version "18.1-#{CREW_GCC_VER}-#{CREW_PY_VER}"
+  version "18.1-1-#{CREW_GCC_VER}-#{CREW_PY_VER}"
   license 'GPL3'
   compatibility 'all'
   source_url "https://ftp.gnu.org/gnu/gdb/gdb-#{version.split('-').first}.tar.xz"
@@ -39,6 +39,7 @@ class Gdb < Autotools
   depends_on 'zlib' => :library
   depends_on 'zstd' => :library
 
+  autotools_no_c11threads
   autotools_skip_autoreconf
   conflicts_ok # binutils conflicts
 
@@ -68,18 +69,6 @@ class Gdb < Autotools
       ['https://inbox.sourceware.org/gdb-patches/20260928172119.425553-1-simon.marchi@efficios.com/raw', '98ef611ff73ca43544a5331a7ca86c8ddf78e28efca9a95b832fe4f9e2b58949']
     ]
     ConvenienceFunctions.patch(patches) if ARCH == 'i686' && version.split('-').first == '18.1'
-  end
-
-  def self.prebuild
-    # The c11threads threads.h breaks builds on software that uses gnulib.
-    # See: https://github.com/jtsiomb/c11threads/issues/19
-    # Note that c11threads is a workaround for C11 Threads only being
-    # introduced in Glibc 2.28 as per:
-    # https://sourceware.org/bugzilla/show_bug.cgi?id=14092#c10
-    if LIBC_VERSION.to_f < 2.28 && ENV['NESTED_CI']
-      puts 'Removing the c11threads include/threads.h from the c11threads package to prevent build failures.'.orange
-      FileUtils.rm_f "#{CREW_PREFIX}/include/threads.h"
-    end
   end
 
   def self.install
