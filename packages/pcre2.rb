@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Pcre2 < CMake
   description 'The PCRE2 package contains a new generation of the Perl Compatible Regular Expression libraries.'
   homepage 'http://pcre.org/'
-  version '10.49'
+  version '10.50'
   license 'BSD-3'
   compatibility 'all'
   source_url 'https://github.com/PCRE2Project/pcre2.git'
@@ -11,10 +11,10 @@ class Pcre2 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '00adb66d1e03f3a601a64619d9f9fc0b9a23173d697adaf251e8393f74e36a89',
-     armv7l: '00adb66d1e03f3a601a64619d9f9fc0b9a23173d697adaf251e8393f74e36a89',
-       i686: 'ce37b97c7e2998c0ae04b5a60706e8513a4df745ec1aacd9f774838bf5bf9972',
-     x86_64: 'f94867166ded90b519646cb2eae01480fe4576432def4b0d4b067d4547e6e1dc'
+    aarch64: '1269b4a9303a12c546f92e020c497d87888fbb1755b746d90aa55416c1b0d255',
+     armv7l: '1269b4a9303a12c546f92e020c497d87888fbb1755b746d90aa55416c1b0d255',
+       i686: 'bab9e551cca0f35c908d0cc9456a83c6ce06b660bf5e031524201656ffad7ad7',
+     x86_64: '2e7344f4d4d8adc92eb5839f050ee5d55e4474be9edd61e0ac7fb8dcf8ed1dce'
   })
 
   depends_on 'bzip2' => :executable
