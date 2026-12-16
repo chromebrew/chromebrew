@@ -1,4 +1,4 @@
-# Total size: 106207408
+# Total size: 106380690
 /usr/local/bin/create_backup_from_onprem
 /usr/local/bin/oci
 /usr/local/lib/python3.15/site-packages/alloy/__init__.py
@@ -37,15 +37,15 @@
 /usr/local/lib/python3.15/site-packages/interactive/prompt_session.py
 /usr/local/lib/python3.15/site-packages/interactive/supported_resource_types.py
 /usr/local/lib/python3.15/site-packages/interactive/utils.py
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/licenses/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/licenses/THIRD_PARTY_LICENSES.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.98.0.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/licenses/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/licenses/THIRD_PARTY_LICENSES.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/oci_cli/__init__.py
 /usr/local/lib/python3.15/site-packages/oci_cli/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci_cli/__pycache__/cli.cpython-315.pyc
@@ -850,14 +850,6 @@
 /usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_demand_signal/generated/__pycache__/demandsignal_cli.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_demand_signal/generated/client_mappings.py
 /usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_demand_signal/generated/demandsignal_cli.py
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/__init__.py
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/__pycache__/__init__.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/__init__.py
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/__pycache__/__init__.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/__pycache__/client_mappings.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/__pycache__/internaldemandsignal_cli.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/client_mappings.py
-/usr/local/lib/python3.15/site-packages/services/capacity_management/src/oci_cli_internal_demand_signal/generated/internaldemandsignal_cli.py
 /usr/local/lib/python3.15/site-packages/services/capacity_management/tests/__init__.py
 /usr/local/lib/python3.15/site-packages/services/capacity_management/tests/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/services/ccd_offers/__init__.py
