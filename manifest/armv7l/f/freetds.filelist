@@ -1,4 +1,4 @@
-# Total size: 22016021
+# Total size: 22033477
 /usr/local/bin/bsqldb
 /usr/local/bin/bsqlodbc
 /usr/local/bin/datacopy
@@ -1685,10 +1685,12 @@
 /usr/local/share/doc/freetds/reference/a01520.js
 /usr/local/share/doc/freetds/reference/a01520_a230fa5b56ae4e3509a69bd266495732b_cgraph.md5
 /usr/local/share/doc/freetds/reference/a01520_a230fa5b56ae4e3509a69bd266495732b_icgraph.md5
-/usr/local/share/doc/freetds/reference/a01520_aaa532b0c27a074f9450d4dde937a3077_cgraph.md5
-/usr/local/share/doc/freetds/reference/a01520_aaa532b0c27a074f9450d4dde937a3077_icgraph.md5
+/usr/local/share/doc/freetds/reference/a01520_a6407990e53b23b999c658b4447558e5e_cgraph.md5
+/usr/local/share/doc/freetds/reference/a01520_a6407990e53b23b999c658b4447558e5e_icgraph.md5
 /usr/local/share/doc/freetds/reference/a01520_aaf805d94e3cf56687e8f5d7fb08666bc_cgraph.md5
 /usr/local/share/doc/freetds/reference/a01520_aaf805d94e3cf56687e8f5d7fb08666bc_icgraph.md5
+/usr/local/share/doc/freetds/reference/a01520_af1a102c901d271b45178b82389c1b266_cgraph.md5
+/usr/local/share/doc/freetds/reference/a01520_af1a102c901d271b45178b82389c1b266_icgraph.md5
 /usr/local/share/doc/freetds/reference/a01521.md5
 /usr/local/share/doc/freetds/reference/a01535.html
 /usr/local/share/doc/freetds/reference/a01535.js
