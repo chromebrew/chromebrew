@@ -11,9 +11,9 @@ class Xorg_server < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd9d642304af2f85856340492fbb85fceceb44b176d0b47118c8d852c07b66c2c',
-     armv7l: 'd9d642304af2f85856340492fbb85fceceb44b176d0b47118c8d852c07b66c2c',
-     x86_64: '0ab827a23f4fe31aa982a17308d394b60c41b8d7c37e02b279a7d3b9c7d70315'
+    aarch64: 'b09fd4b9be972a187cf06886d94c8511eb012acaa13e21b19262a14ba923482e',
+     armv7l: 'b09fd4b9be972a187cf06886d94c8511eb012acaa13e21b19262a14ba923482e',
+     x86_64: 'abe1adcbd7f728bf7fbcb7ae072ce48a0d92812f4992f2897691cccb207a677b'
   })
 
   depends_on 'dbus' => :executable
