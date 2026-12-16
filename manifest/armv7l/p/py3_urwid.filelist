@@ -1,13 +1,14 @@
-# Total size: 8123823
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/licenses/COPYING
-/usr/local/lib/python3.15/site-packages/urwid-5.3.0.dist-info/top_level.txt
+# Total size: 8175237
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/licenses/COPYING
+/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/urwid/__init__.py
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/__pycache__/_callback_lock.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/_deprecation.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/_selectors.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/_socketpair.cpython-315.pyc
@@ -23,6 +24,7 @@
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/text_layout.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/util.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/version.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/_callback_lock.py
 /usr/local/lib/python3.15/site-packages/urwid/_deprecation.py
 /usr/local/lib/python3.15/site-packages/urwid/_selectors.py
 /usr/local/lib/python3.15/site-packages/urwid/_socketpair.py
