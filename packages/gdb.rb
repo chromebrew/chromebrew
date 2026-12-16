@@ -14,13 +14,14 @@ class Gdb < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '39a1a65d4dea4dbb5cc1d2a4028d3f28d9ad02a18eebdd7a583109725f36e773',
-     armv7l: '39a1a65d4dea4dbb5cc1d2a4028d3f28d9ad02a18eebdd7a583109725f36e773',
-       i686: 'a82b1767cff23005f62fe8acdf91a5b1e8d5d4d393bbea366f330d0a09cdee03',
-     x86_64: 'b743ff881efc7c354f5af034e7d7c2301124ca5fb273692327a7777cd58f0349'
+    aarch64: '836973058aac85d44cf90cfd78d7d11ec246ef31113e5de4a61c5145579e7ae8',
+     armv7l: '836973058aac85d44cf90cfd78d7d11ec246ef31113e5de4a61c5145579e7ae8',
+       i686: 'deaedf4ff311ee22859957d5969618fe61de6bac13b8f78dc5071599cc0f4e49',
+     x86_64: 'aeface34f4239ec41588192373e0f19915dfaaf47a4747f705f3bbfc649eadc2'
   })
 
   depends_on 'binutils' => :executable
+  depends_on 'binutils' => :library
   depends_on 'boost' => :executable
   depends_on 'elfutils' => :library
   depends_on 'expat' => :executable
