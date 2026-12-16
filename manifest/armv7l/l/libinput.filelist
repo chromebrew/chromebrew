@@ -1,4 +1,4 @@
-# Total size: 1051999
+# Total size: 1099948
 /usr/local/bin/libinput
 /usr/local/include/libinput.h
 /usr/local/lib/libinput.so
@@ -43,6 +43,7 @@
 /usr/local/share/libinput/30-vendor-glorious.quirks
 /usr/local/share/libinput/30-vendor-goodix.quirks
 /usr/local/share/libinput/30-vendor-hantick.quirks
+/usr/local/share/libinput/30-vendor-holtek.quirks
 /usr/local/share/libinput/30-vendor-huion.quirks
 /usr/local/share/libinput/30-vendor-ite.quirks
 /usr/local/share/libinput/30-vendor-kensington.quirks
@@ -65,6 +66,7 @@
 /usr/local/share/libinput/50-system-dell.quirks
 /usr/local/share/libinput/50-system-eaecis.quirks
 /usr/local/share/libinput/50-system-framework.quirks
+/usr/local/share/libinput/50-system-getac.quirks
 /usr/local/share/libinput/50-system-gigabyte.quirks
 /usr/local/share/libinput/50-system-google.quirks
 /usr/local/share/libinput/50-system-gpd.quirks
@@ -79,6 +81,7 @@
 /usr/local/share/libinput/50-system-panasonic.quirks
 /usr/local/share/libinput/50-system-pine64.quirks
 /usr/local/share/libinput/50-system-positivo.quirks
+/usr/local/share/libinput/50-system-samsung.quirks
 /usr/local/share/libinput/50-system-sony.quirks
 /usr/local/share/libinput/50-system-starlabs.quirks
 /usr/local/share/libinput/50-system-system76.quirks
