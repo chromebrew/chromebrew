@@ -1,6 +1,7 @@
-# Total size: 7466645
+# Total size: 12095870
 /usr/local/include/avisynth/avisynth.h
 /usr/local/include/avisynth/avisynth_c.h
+/usr/local/include/avisynth/avisynth_c_loader.h
 /usr/local/include/avisynth/avs/alignment.h
 /usr/local/include/avisynth/avs/arch.h
 /usr/local/include/avisynth/avs/capi.h
@@ -15,7 +16,8 @@
 /usr/local/lib64/avisynth/libconvertstacked.so
 /usr/local/lib64/avisynth/libimageseq.so
 /usr/local/lib64/avisynth/libshibatch.so
+/usr/local/lib64/avisynth/libtimestretch.so
 /usr/local/lib64/libavisynth.so
-/usr/local/lib64/libavisynth.so.11
-/usr/local/lib64/libavisynth.so.3.7.5
+/usr/local/lib64/libavisynth.so.14
+/usr/local/lib64/libavisynth.so.3.7.6
 /usr/local/lib64/pkgconfig/avisynth.pc
