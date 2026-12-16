@@ -1,6 +1,6 @@
-# Total size: 1883305
+# Total size: 1909793
 /usr/local/bin/Xwayland
-/usr/local/lib/pkgconfig/xwayland.pc
 /usr/local/lib/xorg/protocol.txt
 /usr/local/share/applications/org.freedesktop.Xwayland.desktop
 /usr/local/share/man/man1/Xwayland.1.zst
+/usr/local/share/pkgconfig/xwayland.pc
