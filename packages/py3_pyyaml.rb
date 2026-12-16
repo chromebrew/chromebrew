@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_pyyaml < Pip
   description 'PyYAML is a YAML parser and emitter for Python.'
   homepage 'https://pyyaml.org/'
-  version "6.0.4-#{CREW_PY_VER}"
+  version "6.0.5-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c403278ad27da8780f4e2096fdda7597433fef003d55554eaa49d0a5e313a727',
-     armv7l: 'c403278ad27da8780f4e2096fdda7597433fef003d55554eaa49d0a5e313a727',
-       i686: 'b605c8368ff8048115e1ecb9db62a2d8a1b9c1bb8ea86c4ebac029912cc176f5',
-     x86_64: '7c5f6a627d59e9f83c8eb95bf9569de6eb315741e27e2968edfef68cca0dcec3'
+    aarch64: '4542a632bce7ab11d95cb82cbecc9c6251d8097003948a3619026847e8757b9e',
+     armv7l: '4542a632bce7ab11d95cb82cbecc9c6251d8097003948a3619026847e8757b9e',
+       i686: '5892a4417b3562fe4a6d09bb6788f6e250687dd69aee7f6059082326e92fa5ef',
+     x86_64: '558b41cb532cea894ea472a379c05c0663ad1683521563eb970243ee0629fc18'
   })
 
   depends_on 'glibc' => :library
