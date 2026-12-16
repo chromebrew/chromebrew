@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Libinput < Meson
   description 'libinput is a library to handle input devices in Wayland compositors and to provide a generic X.Org input driver.'
   homepage 'https://www.freedesktop.org/wiki/Software/libinput/'
-  version '1.32.0'
+  version '1.33.0'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.freedesktop.org/libinput/libinput.git'
@@ -11,9 +11,9 @@ class Libinput < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9f88da7c89004f014f95217cc7f27fae382c4eb39281434597647a1a52032e04',
-     armv7l: '9f88da7c89004f014f95217cc7f27fae382c4eb39281434597647a1a52032e04',
-     x86_64: '1d09d6d5ac362f02980a5dcc50fbf9d1ea330c42b3aa1c150deb506fa0f4486e'
+    aarch64: 'a0a3711227424777a1b76474e48669852afb8fef3606903091c37cefb20fbaff',
+     armv7l: 'a0a3711227424777a1b76474e48669852afb8fef3606903091c37cefb20fbaff',
+     x86_64: '7c8f6501dc950ef79bd64270bacf9bc2a0d0eaf537219d2a391b3acf50eacd42'
   })
 
   depends_on 'check' => :build
