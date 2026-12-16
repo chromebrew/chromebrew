@@ -17,10 +17,10 @@ class Openmp < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9cef4454e5c595dfe5651ededf149764bc9f714b23796f4b857280613eb3a479',
-     armv7l: '9cef4454e5c595dfe5651ededf149764bc9f714b23796f4b857280613eb3a479',
-       i686: '2b8357c4f768dce0be5b1c165fd74f77b63baae3b31465c503fcc2aa7a29a4e4',
-     x86_64: 'b15120481f00cf508f8c7581ba8fa9b0dd9bfa21f8f3edb7b120ba1122fb2297'
+    aarch64: 'd84617fd90f74ab88c61cb3fa8c29b1a6fa07786c1b1e1118f9514d1ce34966e',
+     armv7l: 'd84617fd90f74ab88c61cb3fa8c29b1a6fa07786c1b1e1118f9514d1ce34966e',
+       i686: '7232efa0eefbbec11648788ac6e233058802ea6cb43789ad7b97c281f2294d78',
+     x86_64: 'b224ddf90f021694f1451d0bc09e2190728079b91ee36a420691712a4e60870d'
   })
 
   depends_on 'gcc_lib' => :library

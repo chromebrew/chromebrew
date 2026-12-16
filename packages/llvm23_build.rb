@@ -6,19 +6,19 @@ class Llvm23_build < Package
   @llvm_projects_to_build = ARCH == 'x86_64' ? 'bolt;clang;clang-tools-extra;lld;lldb;compiler-rt;polly' : 'clang;clang-tools-extra;lld;lldb;compiler-rt;polly'
   description "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. The packages included are: #{@llvm_projects_to_build.gsub(';', ' ')}"
   homepage 'https://llvm.org/'
-  version '23.1.7'
+  version '23.1.8'
   # When upgrading llvm*_build, be sure to upgrade llvm_lib*, llvm_dev*, libclc, and openmp in tandem.
   license 'Apache-2.0-with-LLVM-exceptions, UoI-NCSA, BSD, public-domain, rc, Apache-2.0 and MIT'
   compatibility 'all'
   source_url "https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-#{version}.tar.gz"
-  source_sha256 'c1ae583704cd0dbe66cc4face8b5ce4c1a0e2424cc019812cea5c2fb739ccea2'
+  source_sha256 '3818e67e549ac0e6787088b1e7b412611425442dbb935a0b416c1d26fe693b21'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '279bce14975a2aca231bcfbccc0929361d378cb9e13c65202e46d9efd07bfc7c',
-     armv7l: '279bce14975a2aca231bcfbccc0929361d378cb9e13c65202e46d9efd07bfc7c',
-       i686: '0c702adbe729ecc47d34884936667a09b0efe7f925841149d697508fc05ad529',
-     x86_64: 'a98c937ff54792fc2f006bdd5b6c29bf8fdde3628ea75e979a2d39a8c5070438'
+    aarch64: '59052a4f0281740717c7fe84f9cf65829165ce274618598255cefc7d2b3daecc',
+     armv7l: '59052a4f0281740717c7fe84f9cf65829165ce274618598255cefc7d2b3daecc',
+       i686: '8b2784203c288df37df034809ffbb5b3b329347dbb1dd940be036ae5757eeba0',
+     x86_64: '3d2115f3d74532212d0ce130a30e7598a5b3a14d8c87f8866bc26b6143b25fb6'
   })
 
   depends_on 'gcc_lib' => :library
