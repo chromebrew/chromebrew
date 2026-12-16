@@ -10,10 +10,10 @@ class Py3_platformdirs < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '682b3b18143e5c22fdc4078b712f7bddb95051b559d6190aa91afe9c0f963cfa',
-     armv7l: '682b3b18143e5c22fdc4078b712f7bddb95051b559d6190aa91afe9c0f963cfa',
-       i686: '46b1f1c65fc4712246e4dc2d1d80d88c161e19fa47f07f60c04016612e4d65fb',
-     x86_64: '655c07a39a92b4275a4de0bc423a5279fbefb6c6849a082d5fe63f81d78d4ca1'
+    aarch64: '9dec0a93c7c3f6b716ca99c838830239c1a9a19499f0441dd7eaba8155e27da1',
+     armv7l: '9dec0a93c7c3f6b716ca99c838830239c1a9a19499f0441dd7eaba8155e27da1',
+       i686: '8327e0f73e3e02d27c2344fdcfd13f70e326f00f444440451ea13ea4e6aa7d1f',
+     x86_64: '34d91399bc0761f2b9351c3c7f3fab67a04165d4bc262e64c539f0022275b8b7'
   })
 
   depends_on 'python3' => :logical
