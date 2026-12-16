@@ -6,7 +6,7 @@ require 'buildsystems/autotools'
 class Gdb < Autotools
   description 'The GNU Debugger'
   homepage 'https://www.gnu.org/software/gdb/'
-  version "18.1-#{CREW_GCC_VER}-#{CREW_PY_VER}"
+  version "18.1-1-#{CREW_GCC_VER}-#{CREW_PY_VER}"
   license 'GPL3'
   compatibility 'all'
   source_url "https://ftp.gnu.org/gnu/gdb/gdb-#{version.split('-').first}.tar.xz"
@@ -14,13 +14,14 @@ class Gdb < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '39a1a65d4dea4dbb5cc1d2a4028d3f28d9ad02a18eebdd7a583109725f36e773',
-     armv7l: '39a1a65d4dea4dbb5cc1d2a4028d3f28d9ad02a18eebdd7a583109725f36e773',
-       i686: 'a82b1767cff23005f62fe8acdf91a5b1e8d5d4d393bbea366f330d0a09cdee03',
-     x86_64: 'b743ff881efc7c354f5af034e7d7c2301124ca5fb273692327a7777cd58f0349'
+    aarch64: '836973058aac85d44cf90cfd78d7d11ec246ef31113e5de4a61c5145579e7ae8',
+     armv7l: '836973058aac85d44cf90cfd78d7d11ec246ef31113e5de4a61c5145579e7ae8',
+       i686: 'deaedf4ff311ee22859957d5969618fe61de6bac13b8f78dc5071599cc0f4e49',
+     x86_64: 'aeface34f4239ec41588192373e0f19915dfaaf47a4747f705f3bbfc649eadc2'
   })
 
   depends_on 'binutils' => :executable
+  depends_on 'binutils' => :library
   depends_on 'boost' => :executable
   depends_on 'elfutils' => :library
   depends_on 'expat' => :executable
@@ -39,6 +40,7 @@ class Gdb < Autotools
   depends_on 'zlib' => :library
   depends_on 'zstd' => :library
 
+  autotools_no_c11threads
   autotools_skip_autoreconf
   conflicts_ok # binutils conflicts
 
@@ -68,18 +70,6 @@ class Gdb < Autotools
       ['https://inbox.sourceware.org/gdb-patches/20260928172119.425553-1-simon.marchi@efficios.com/raw', '98ef611ff73ca43544a5331a7ca86c8ddf78e28efca9a95b832fe4f9e2b58949']
     ]
     ConvenienceFunctions.patch(patches) if ARCH == 'i686' && version.split('-').first == '18.1'
-  end
-
-  def self.prebuild
-    # The c11threads threads.h breaks builds on software that uses gnulib.
-    # See: https://github.com/jtsiomb/c11threads/issues/19
-    # Note that c11threads is a workaround for C11 Threads only being
-    # introduced in Glibc 2.28 as per:
-    # https://sourceware.org/bugzilla/show_bug.cgi?id=14092#c10
-    if LIBC_VERSION.to_f < 2.28 && ENV['NESTED_CI']
-      puts 'Removing the c11threads include/threads.h from the c11threads package to prevent build failures.'.orange
-      FileUtils.rm_f "#{CREW_PREFIX}/include/threads.h"
-    end
   end
 
   def self.install

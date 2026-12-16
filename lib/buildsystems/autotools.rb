@@ -4,7 +4,7 @@ require_relative '../require_gem'
 require_relative '../report_buildsystem_methods'
 
 class Autotools < Package
-  boolean_property :autotools_make_j1, :autotools_skip_autogen, :autotools_skip_bootstrap, :autotools_skip_configure, :autotools_skip_autoreconf
+  boolean_property :autotools_make_j1, :autotools_no_c11threads, :autotools_skip_autogen, :autotools_skip_bootstrap, :autotools_skip_configure, :autotools_skip_autoreconf
   property :autotools_build_relative_dir, :autotools_configure_options, :autotools_configure_modifications, :autotools_install_options, :autotools_pre_configure_options, :autotools_build_extras, :autotools_install_extras, :autotools_pre_make_options, :autotools_make_options
 
   def self.prebuild_config_and_report
@@ -19,6 +19,22 @@ class Autotools < Package
   end
 
   def self.build
+    # The c11threads threads.h breaks builds on software that uses gnulib.
+    # See: https://github.com/jtsiomb/c11threads/issues/19
+    # Note that c11threads is a workaround for C11 Threads only being
+    # introduced in Glibc 2.28 as per:
+    # https://sourceware.org/bugzilla/show_bug.cgi?id=14092#c10
+    if @autotools_no_c11threads && LIBC_VERSION.to_f < 2.28
+      # Only remove the c11threads include/threads.h file if inside a
+      # transient build container environment flagged by the NESTED_CI
+      # environment variable.
+      if ENV['NESTED_CI']
+        puts 'Removing the c11threads include/threads.h from the c11threads package to prevent build failures.'.orange
+        FileUtils.rm_f "#{CREW_PREFIX}/include/threads.h"
+      else
+        puts "NOT removing the c11threads derived #{CREW_PREFIX}/include/threads.h from the c11threads package. This build may fail.".lightred
+      end
+    end
     Dir.chdir(@autotools_build_relative_dir) do
       # Some packages, such as ocaml, have a dummy makefile, so check that this is actually a generated makefile.
       unless @autotools_skip_configure || (File.file?('Makefile') && File.read('Makefile', 500).include?('generated') && CREW_CACHE_BUILD)
