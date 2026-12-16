@@ -14,9 +14,9 @@ class Libclc < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9d3bc40a2bc7241b122d750f9b44a46ea2552c204b7e9fd46127a15e8386ec82',
-     armv7l: '9d3bc40a2bc7241b122d750f9b44a46ea2552c204b7e9fd46127a15e8386ec82',
-     x86_64: 'abdeade54bafad280eea0cf6c2eb2b68781a72ff106c2792cf44a89451354bbb'
+    aarch64: '2c6d5aa6e1910d28b0ee895a2788786716b252ffb6701297af81bde54be36fce',
+     armv7l: '2c6d5aa6e1910d28b0ee895a2788786716b252ffb6701297af81bde54be36fce',
+     x86_64: '955cd2f537123c4dd9831ce4fa232adf1dad31d869bdd9846bc20bd16414ad4e'
   })
 
   depends_on 'llvm_dev' => :build
