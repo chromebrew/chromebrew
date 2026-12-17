@@ -1,4 +1,4 @@
-# Total size: 67320947
+# Total size: 68742287
 /usr/local/bin/pnpm
 /usr/local/libexec/pnpm/dist/node-gyp-bin/node-gyp
 /usr/local/libexec/pnpm/dist/node_modules/abbrev/LICENSE
@@ -70,6 +70,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/shadowingPnpm.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/undoHint.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/verifySignature.js
+/usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/windowsEnv.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/yaml.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/package.json
 /usr/local/libexec/pnpm/dist/node_modules/graceful-fs/clone.js
