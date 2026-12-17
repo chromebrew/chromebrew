@@ -1,4 +1,4 @@
-# Total size: 478740699
+# Total size: 477855855
 /usr/local/bin/google-chrome
 /usr/local/share/appdata/google-chrome.appdata.xml
 /usr/local/share/applications/com.google.Chrome.desktop
@@ -258,5 +258,5 @@
 /usr/local/share/chrome/vk_swiftshader_icd.json
 /usr/local/share/doc/google-chrome-stable/changelog.gz
 /usr/local/share/gnome-control-center/default-apps/google-chrome.xml
-/usr/local/share/man/man1/google-chrome-stable.1.zst
-/usr/local/share/man/man1/google-chrome.1.zst
+/usr/local/share/man/man1/google-chrome-stable.1.gz
+/usr/local/share/man/man1/google-chrome.1.gz
