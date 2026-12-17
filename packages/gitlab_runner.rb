@@ -3,7 +3,7 @@ require 'package'
 class Gitlab_runner < Package
   description 'Run your CI/CD jobs and send the results back to GitLab'
   homepage 'https://gitlab.com/gitlab-org/gitlab-runner'
-  version '19.6.2'
+  version '19.7.0'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Gitlab_runner < Package
      x86_64: "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/v#{version}/binaries/gitlab-runner-linux-amd64"
   })
   source_sha256({
-    aarch64: '0814f1769e8de79b8d724cb2494f0740a304ee49594944fdcb9248198f7f0a45',
-     armv7l: '0814f1769e8de79b8d724cb2494f0740a304ee49594944fdcb9248198f7f0a45',
-       i686: '19782906da4106b5a7c74eab92ef6c0dcac010b8bd2b658a71d486b03ad40d2c',
-     x86_64: '2288d49607e3593ca2494c2e790d13d5bdfe52da9f7be2526269e801d5691e4c'
+    aarch64: '5baef62ebd91901f8459508a342c9035c95fa00d72dafdce260929e73e7c0c8f',
+     armv7l: '5baef62ebd91901f8459508a342c9035c95fa00d72dafdce260929e73e7c0c8f',
+       i686: 'ea6393ac51380bc8cd17986393694dd3bdf93c764e861372e9ba4f3d68c4ae91',
+     x86_64: 'b6136a264e6576c6ac9df727d1922d39988e85e6163f39009d8bc529d64e8aa1'
   })
 
   no_compile_needed
