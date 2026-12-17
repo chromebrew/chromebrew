@@ -1,4 +1,4 @@
-# Total size: 2451575
+# Total size: 2460663
 /usr/local/bin/gyp
 /usr/local/lib/python3.15/site-packages/gyp/MSVSNew.py
 /usr/local/lib/python3.15/site-packages/gyp/MSVSProject.py
@@ -29,6 +29,8 @@
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/msvs_emulation.cpython-315.opt-2.pyc
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/ninja_syntax.cpython-315.opt-2.pyc
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/simple_copy.cpython-315.opt-2.pyc
+/usr/local/lib/python3.15/site-packages/gyp/__pycache__/simple_version.cpython-315.opt-2.pyc
+/usr/local/lib/python3.15/site-packages/gyp/__pycache__/simple_version_test.cpython-315.opt-2.pyc
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/win_tool.cpython-315.opt-2.pyc
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/xcode_emulation.cpython-315.opt-2.pyc
 /usr/local/lib/python3.15/site-packages/gyp/__pycache__/xcode_emulation_test.cpython-315.opt-2.pyc
@@ -80,15 +82,17 @@
 /usr/local/lib/python3.15/site-packages/gyp/msvs_emulation.py
 /usr/local/lib/python3.15/site-packages/gyp/ninja_syntax.py
 /usr/local/lib/python3.15/site-packages/gyp/simple_copy.py
+/usr/local/lib/python3.15/site-packages/gyp/simple_version.py
+/usr/local/lib/python3.15/site-packages/gyp/simple_version_test.py
 /usr/local/lib/python3.15/site-packages/gyp/win_tool.py
 /usr/local/lib/python3.15/site-packages/gyp/xcode_emulation.py
 /usr/local/lib/python3.15/site-packages/gyp/xcode_emulation_test.py
 /usr/local/lib/python3.15/site-packages/gyp/xcode_ninja.py
 /usr/local/lib/python3.15/site-packages/gyp/xcodeproj_file.py
 /usr/local/lib/python3.15/site-packages/gyp/xml_fix.py
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/licenses/LICENSE
-/usr/local/lib/python3.15/site-packages/gyp_next-0.22.4.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/gyp_next-0.23.0.dist-info/top_level.txt
