@@ -2710,6 +2710,11 @@ url: https://www.gitkraken.com/download
 activity: high
 ---
 kind: url
+name: gitlab_ci_local
+url: https://github.com/firecow/gitlab-ci-local/releases
+activity: medium
+---
+kind: url
 name: gitlab_runner
 url: https://gitlab.com/gitlab-org/gitlab-runner/-/tags
 activity: high
