@@ -3,17 +3,17 @@ require 'package'
 class Php86 < Package
   description 'PHP is a popular general-purpose scripting language that is especially suited to web development.'
   homepage 'https://www.php.net/'
-  version '8.6.0'
+  version '8.6.1'
   license 'PHP-3.01'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.php.net/distributions/php-#{version}.tar.xz"
-  source_sha256 '5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087'
+  source_sha256 '0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '564f2cfe5f88a63f14e120ef905e808f936eed015cf7641790a9db53f9ddbcb3',
-     armv7l: '564f2cfe5f88a63f14e120ef905e808f936eed015cf7641790a9db53f9ddbcb3',
-     x86_64: 'ccf03795f7ea2db03225c3429d65290e81a522127b03f7de203c77ef5b87e8f1'
+    aarch64: 'a2787e95c24c46b420a01f6ae96515d83fc3351cc044ac82eeea727c29c98692',
+     armv7l: 'a2787e95c24c46b420a01f6ae96515d83fc3351cc044ac82eeea727c29c98692',
+     x86_64: '85a1e3970e58d1770691719e7ac52d6789c0d9d77db007844d941a63f2ccf158'
   })
 
   depends_on 'aspell_en' => :build
