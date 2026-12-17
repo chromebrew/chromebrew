@@ -10655,6 +10655,11 @@ url: https://github.com/charmbracelet/wishlist/releases
 activity: high
 ---
 kind: url
+name: wispr
+url: https://wisprflow.ai/downloads
+activity: medium
+---
+kind: url
 name: wkhtmltox
 url: https://github.com/wkhtmltopdf/wkhtmltopdf/releases
 activity: none
