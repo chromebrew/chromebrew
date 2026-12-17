@@ -11,9 +11,9 @@ class Proj < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fc4ff075542bda65fbfb5bb17944841df8016ab152f580fe029176523562555e',
-     armv7l: 'fc4ff075542bda65fbfb5bb17944841df8016ab152f580fe029176523562555e',
-     x86_64: 'be786f49c3549f94672196b8b044ffd6c0273fe61f29f6898ca54826a3233486'
+    aarch64: '8c44b67a10c159aa07ccde9129d0f2191372faa513b33a564a4123e8dda30803',
+     armv7l: '8c44b67a10c159aa07ccde9129d0f2191372faa513b33a564a4123e8dda30803',
+     x86_64: 'ddb114294aba8a714c8922667b24f4fc87c8fe35bcd1546d1de723c92bdb6cfd'
   })
 
   depends_on 'curl' => :library
