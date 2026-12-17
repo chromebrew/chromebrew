@@ -1,15 +1,13 @@
-# Total size: 8516629
+# Total size: 8567410
 /usr/local/bin/X
 /usr/local/bin/Xephyr
 /usr/local/bin/Xnest
 /usr/local/bin/Xorg
 /usr/local/bin/Xvfb
 /usr/local/bin/gtf
-/usr/local/include/xorg/XIstubs.h
 /usr/local/include/xorg/Xprintf.h
 /usr/local/include/xorg/callback.h
 /usr/local/include/xorg/client.h
-/usr/local/include/xorg/closestr.h
 /usr/local/include/xorg/closure.h
 /usr/local/include/xorg/colormap.h
 /usr/local/include/xorg/colormapst.h
@@ -19,7 +17,6 @@
 /usr/local/include/xorg/cursorstr.h
 /usr/local/include/xorg/damage.h
 /usr/local/include/xorg/damagestr.h
-/usr/local/include/xorg/dbestruct.h
 /usr/local/include/xorg/dgaproc.h
 /usr/local/include/xorg/displaymode.h
 /usr/local/include/xorg/dix.h
@@ -52,7 +49,6 @@
 /usr/local/include/xorg/geint.h
 /usr/local/include/xorg/glamor.h
 /usr/local/include/xorg/globals.h
-/usr/local/include/xorg/glx_extinit.h
 /usr/local/include/xorg/glxvndabi.h
 /usr/local/include/xorg/glyphstr.h
 /usr/local/include/xorg/hotplug.h
@@ -96,7 +92,6 @@
 /usr/local/include/xorg/randrstr.h
 /usr/local/include/xorg/region.h
 /usr/local/include/xorg/regionstr.h
-/usr/local/include/xorg/registry.h
 /usr/local/include/xorg/resource.h
 /usr/local/include/xorg/rgb.h
 /usr/local/include/xorg/rrtransform.h
@@ -118,14 +113,11 @@
 /usr/local/include/xorg/window.h
 /usr/local/include/xorg/windowstr.h
 /usr/local/include/xorg/xaarop.h
-/usr/local/include/xorg/xace.h
-/usr/local/include/xorg/xacestr.h
 /usr/local/include/xorg/xf86-input-inputtest-protocol.h
 /usr/local/include/xorg/xf86.h
 /usr/local/include/xorg/xf86Crtc.h
 /usr/local/include/xorg/xf86Cursor.h
 /usr/local/include/xorg/xf86DDC.h
-/usr/local/include/xorg/xf86MatchDrivers.h
 /usr/local/include/xorg/xf86Modes.h
 /usr/local/include/xorg/xf86Module.h
 /usr/local/include/xorg/xf86Opt.h
@@ -159,7 +151,6 @@
 /usr/local/include/xorg/xorg-server.h
 /usr/local/include/xorg/xorgVersion.h
 /usr/local/include/xorg/xserver-properties.h
-/usr/local/include/xorg/xserver_poll.h
 /usr/local/include/xorg/xvdix.h
 /usr/local/include/xorg/xvmcext.h
 /usr/local/lib/pkgconfig/xorg-server.pc
@@ -177,6 +168,7 @@
 /usr/local/share/X11/xorg.conf.d/10-quirks.conf
 /usr/local/share/aclocal/xorg-server.m4
 /usr/local/share/man/man1/Xephyr.1.zst
+/usr/local/share/man/man1/Xkdrive.1.zst
 /usr/local/share/man/man1/Xnest.1.zst
 /usr/local/share/man/man1/Xorg.1.zst
 /usr/local/share/man/man1/Xserver.1.zst
