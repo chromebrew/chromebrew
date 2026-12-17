@@ -3,12 +3,12 @@ require 'package'
 class Vulkansdk < Package
   description 'Vulkan SDK'
   homepage 'https://vulkan.lunarg.com/'
-  version '1.4.363.1'
+  version '1.4.370.0'
   license 'https://vulkan.lunarg.com/license/#/license'
   compatibility 'x86_64'
   min_glibc '2.32'
   source_url "https://sdk.lunarg.com/sdk/download/#{version}/linux/vulkansdk-linux-x86_64-#{version}.tar.xz"
-  source_sha256 'b7867d8ca658563813af666f34b93db87f1b1c7d9d69d97e924c210c7ba33eb8'
+  source_sha256 'bb620dd5874ca198e07aebaff9a5824af6dc15074927dc93c43dc525bf42fdc4'
 
   depends_on 'libglvnd'
   depends_on 'libxcomposite'
