@@ -1,5 +1,5 @@
 ---
-# Version 1.9
+# Version 1.10
 name: Generate Updates PRs on Demand
 run-name: Generating Updates PRs on Demand using ${{ inputs.version_cmd_input }}
 on:
@@ -86,9 +86,17 @@ jobs:
           # Run Update Checks...
           # LD_LIBRARY_PATH=/usr/local/lib ruby tools/version.rb -u -v "${{ inputs.version_cmd_input }}"
           UPDATABLE_PACKAGES="$(ruby tools/version.rb -j "${{ inputs.version_cmd_input }}" | jq -r '.[]|select(.updatable | contains("Yes"))|select(.update_status | contains("Outdated"))|.package' | xargs)"
+          # A failure in one package must not abort the whole batch (#21130).
+          # GitHub Actions runs this step with `bash -e -o pipefail`, so every
+          # fallible command below is guarded to skip just that package.
+          FAILED_PACKAGES=""
+          log_package_failure () {
+            echo "::warning::Updater failed for ${1} while ${2}; skipping this package and continuing with the remaining packages."
+            FAILED_PACKAGES="${FAILED_PACKAGES} ${1}"
+          }
           for i in $UPDATABLE_PACKAGES
           do
-            git checkout -f master
+            git checkout -f master || { log_package_failure "$i" "resetting to master"; continue; }
           # for i in $(git status --porcelain | awk '{print $2}' | grep ^packages/)
           # do
           #  git stash pop || true
@@ -96,7 +104,7 @@ jobs:
             pkg=${i%.rb}
             pkg=${pkg#packages/}
             # The updated package version will be the one in the package file.
-            pkg_version="$(LD_LIBRARY_PATH=/usr/local/lib ruby bin/crew version ${pkg})"
+            pkg_version="$(LD_LIBRARY_PATH=/usr/local/lib ruby bin/crew version ${pkg})" || { log_package_failure "$i" "reading installed version"; continue; }
             if [[ -z "$pkg_version" ]]; then
               branch_tag="$(date -u +%F-%H-%M)"
             else
@@ -108,7 +116,7 @@ jobs:
               export updater_branch="${{ github.ref_name }}"
             fi
             echo "Updater branch: ${updater_branch}"
-            PR_NUMBER=$(gh pr list -L 1 -s open -H ${updater_branch} | cut -f1)
+            PR_NUMBER=$(gh pr list -L 1 -s open -H ${updater_branch} | cut -f1) || { log_package_failure "$i" "listing open PRs"; continue; }
             if [[ -n ${PR_NUMBER} ]]; then
               if gh pr list -l "block-updater-workflow" --json number | jq --arg PR_NUMBER "$PR_NUMBER"  -e -r '.[]|select(.number=='$PR_NUMBER')' &>/dev/null; then
                 # Abort if we don't want the updater workflow to run on this branch with a PR already.
@@ -119,7 +127,7 @@ jobs:
             if [[ "$(git branch -a --list ${updater_branch} | wc -l)" != '0' ]]; then
               echo "Attempting rebase and build of existing ${updater_branch} branch."
               if gh pr update-branch --rebase; then
-                gh workflow -R chromebrew/chromebrew run Build.yml -f branch="${updater_branch}" -f pr_label=updater
+                gh workflow -R chromebrew/chromebrew run Build.yml -f branch="${updater_branch}" -f pr_label=updater || { log_package_failure "$i" "queuing build after rebase"; continue; }
                 continue
               else
                 continue
@@ -134,17 +142,20 @@ jobs:
               # git stash pop || true
             else
               old_branches=$(git branch -r --list "*updater-${pkg}-*" | sed -E 's|origin/||g')
-              [ -z "$old_branches" ] || git push -d origin $old_branches
+              [ -z "$old_branches" ] || git push -d origin $old_branches || { log_package_failure "$i" "deleting stale updater branches"; git checkout -f master || true; continue; }
               echo "Deleted the following old branches:" ${old_branches}
-              git checkout -b "${updater_branch}"
+              git checkout -b "${updater_branch}" || { log_package_failure "$i" "creating updater branch"; git checkout -f master || true; continue; }
               echo "${updater_branch} branch created."
-              git add packages/${i}.rb
+              git add packages/${i}.rb || { log_package_failure "$i" "staging package changes"; git checkout -f master || true; continue; }
             fi
             # If there are no changes, the next step will fail, but that
             # is ok.
             git commit -m "${pkg} -> ${pkg_version} in ${updater_branch}" || true
             git push origin "HEAD:${updater_branch}" -f || true
-            gh workflow -R chromebrew/chromebrew run Build.yml -f branch="${updater_branch}" -f pr_label=updater
+            gh workflow -R chromebrew/chromebrew run Build.yml -f branch="${updater_branch}" -f pr_label=updater || { log_package_failure "$i" "queuing build"; git checkout -f master || true; continue; }
             # git stash || true
-            git checkout -f master
+            git checkout -f master || { log_package_failure "$i" "restoring master"; continue; }
           done
+          if [[ -n "${FAILED_PACKAGES// /}" ]]; then
+            echo "::warning::Updater skipped these failed packages:${FAILED_PACKAGES}"
+          fi
