@@ -11,9 +11,9 @@ class Php85 < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9d4f75c6303aba552f37ca8bdd30d5768b1f2c53981f5e4dec64c051f5dec9e8',
-     armv7l: '9d4f75c6303aba552f37ca8bdd30d5768b1f2c53981f5e4dec64c051f5dec9e8',
-     x86_64: '6d1d657111c5cd7c05e21250c215efc8285f3b144b328814b378befc7e5a554d'
+    aarch64: '3d3bc627e11c80659851a9b1ab8e73b5a3b4c534286fe911693a9116bc9babf1',
+     armv7l: '3d3bc627e11c80659851a9b1ab8e73b5a3b4c534286fe911693a9116bc9babf1',
+     x86_64: '465640b747bf4c90b93ef21ef05eb78d45fa2dd838d2a912001b904e437fd34f'
   })
 
   depends_on 'aspell_en' => :build
