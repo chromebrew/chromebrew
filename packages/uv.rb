@@ -3,7 +3,7 @@ require 'package'
 class Uv < Package
   description 'An extremely fast Python package and project manager, written in Rust.'
   homepage 'https://docs.astral.sh/uv/'
-  version '0.13.15'
+  version '0.13.17'
   license 'Apache-2.0, MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Uv < Package
      x86_64: "https://releases.astral.sh/github/uv/releases/download/#{version}/uv-x86_64-unknown-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: 'd857675631e4472e50722c235e5e8504a5329086827067c6a7101b4c12c63790',
-     armv7l: 'd857675631e4472e50722c235e5e8504a5329086827067c6a7101b4c12c63790',
-       i686: '34861da20b770e2f97b5310e62e54dd4257c3af22396afc40938f82e4ba6f89f',
-     x86_64: '0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab'
+    aarch64: 'f124f7bbae6e43e778349b83c9820756b4cb7b1edfe0e799f1ae856d7d218069',
+     armv7l: 'f124f7bbae6e43e778349b83c9820756b4cb7b1edfe0e799f1ae856d7d218069',
+       i686: '81fb912943df72cb8a67f4d506193117e5a9d47f67e8a2c5d7dd851b31009715',
+     x86_64: 'aed32e5d7f83da8d91dc5cd266791282eb2c4d0393ae825d26786d1cf72ac55c'
   })
 
   no_compile_needed
