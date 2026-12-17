@@ -3,17 +3,17 @@ require 'buildsystems/cmake'
 class Proj < CMake
   description 'PROJ is a generic coordinate transformation software that transforms geospatial coordinates from one coordinate reference system (CRS) to another.'
   homepage 'https://proj.org'
-  version '9.9.0'
+  version '9.9.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://download.osgeo.org/proj/proj-#{version}.tar.gz"
-  source_sha256 '791a0610547eeabb17006cfd49cdbd2034f3240f47ed5e88a1031811f4e2bcf3'
+  source_sha256 '26b62002f5ab5c8b0ea77172b7dcff32e01a69b080e473f3a3b8bf2de5e23fc6'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fc4ff075542bda65fbfb5bb17944841df8016ab152f580fe029176523562555e',
-     armv7l: 'fc4ff075542bda65fbfb5bb17944841df8016ab152f580fe029176523562555e',
-     x86_64: 'be786f49c3549f94672196b8b044ffd6c0273fe61f29f6898ca54826a3233486'
+    aarch64: '8c44b67a10c159aa07ccde9129d0f2191372faa513b33a564a4123e8dda30803',
+     armv7l: '8c44b67a10c159aa07ccde9129d0f2191372faa513b33a564a4123e8dda30803',
+     x86_64: 'ddb114294aba8a714c8922667b24f4fc87c8fe35bcd1546d1de723c92bdb6cfd'
   })
 
   depends_on 'curl' => :library
