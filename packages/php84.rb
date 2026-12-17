@@ -3,17 +3,17 @@ require 'package'
 class Php84 < Package
   description 'PHP is a popular general-purpose scripting language that is especially suited to web development.'
   homepage 'https://www.php.net/'
-  version "8.4.28-#{CREW_ICU_VER}"
+  version "8.4.29-#{CREW_ICU_VER}"
   license 'PHP-3.01'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.php.net/distributions/php-#{version.gsub("-#{CREW_ICU_VER}", '')}.tar.xz"
-  source_sha256 '0c8ec360e5dd8154f270b2fd50cd44ecc824e6ee39c85f911312b80d4daecd72'
+  source_sha256 'f9b561a9990affaf48d0bec376a6b8c15c3324db0eac178b2a90a31bd285db47'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a54c9f98da8a1e98ac35cd5791d5c9a1e79418d063cb033a3b17eef1dfb8361d',
-     armv7l: 'a54c9f98da8a1e98ac35cd5791d5c9a1e79418d063cb033a3b17eef1dfb8361d',
-     x86_64: '2cad936bc33d0e16aa5c0668a4ce19999bf9c217de72dba28043db1b10ff4960'
+    aarch64: '374e5ad1d561e25e8a795684dcabe2f1291a76c03549a1392e2c6ff4db70392f',
+     armv7l: '374e5ad1d561e25e8a795684dcabe2f1291a76c03549a1392e2c6ff4db70392f',
+     x86_64: '80283879f1da57bd534b083beaf3472e0cc9529badb0cea1446410066871bc86'
   })
 
   depends_on 'aspell_en' => :build
