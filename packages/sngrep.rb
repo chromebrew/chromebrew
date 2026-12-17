@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Sngrep < CMake
   description 'An Ncurses SIP Messages flow viewer'
   homepage 'https://github.com/irontec/sngrep'
-  version '1.10.0'
+  version '1.10.1'
   license 'GPL-3'
   compatibility 'all'
   source_url 'https://github.com/irontec/sngrep.git'
@@ -11,10 +11,10 @@ class Sngrep < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f075905e5c2acb6a6c8c135401505bc3a382fdcae9f9be5c8fe272e71ebf7535',
-     armv7l: 'f075905e5c2acb6a6c8c135401505bc3a382fdcae9f9be5c8fe272e71ebf7535',
-       i686: 'e4236e04b5efdf796afafbe5cbba28427003e919a12180442897d8fe55b78fbb',
-     x86_64: '758129d00aaeba0f6d9cc5a0bb346639b3ad1af2d43442d9a4f2422c4c663b6a'
+    aarch64: '26c6c14e0760dab3958e45d279a28b13e4185476ce2fbaa72ba1dd81ce86a446',
+     armv7l: '26c6c14e0760dab3958e45d279a28b13e4185476ce2fbaa72ba1dd81ce86a446',
+       i686: '5f78bdafd921b7a2b6baab0cecfadf5066923bc7e91bdc8d8794501e6e97efe1',
+     x86_64: '0ca7be7ed0e6302db9d6046e87382083a25ff464ca0b3d6968513e6e118b7c37'
   })
 
   depends_on 'glibc' => :executable
