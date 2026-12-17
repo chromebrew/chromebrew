@@ -3,11 +3,11 @@ require 'package'
 class Php85 < Package
   description 'PHP is a popular general-purpose scripting language that is especially suited to web development.'
   homepage 'https://www.php.net/'
-  version '8.5.13'
+  version '8.5.14'
   license 'PHP-3.01'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.php.net/distributions/php-#{version}.tar.xz"
-  source_sha256 '607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f'
+  source_sha256 '1aa2b57cb65747377cb76c54c21780b6fb5b1906af431f8e2812e5ab3435e17e'
   binary_compression 'tar.zst'
 
   binary_sha256({
