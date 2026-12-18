@@ -3,11 +3,11 @@ require 'package'
 class Libmediainfo < Package
   description 'MediaInfo is a convenient unified display of the most relevant technical and tag data for video and audio files.'
   homepage 'https://mediaarea.net/en/MediaInfo'
-  version '26.10'
+  version '26.12'
   license 'BSD-2'
   compatibility 'all'
   source_url "https://mediaarea.net/download/binary/libmediainfo0/#{version}/MediaInfo_DLL_#{version}_GNU_FromSource.tar.xz"
-  source_sha256 '8bd0c3819412d0dd7a3cafaf8bcf87f393028b60c27d6c2ef0f56f0eb2a11229'
+  source_sha256 '5c687c2d420b3cfd3d422abb1d4931205d1e5f993812035f3b81ee422b79e697'
   binary_compression 'tar.zst'
 
   binary_sha256({
