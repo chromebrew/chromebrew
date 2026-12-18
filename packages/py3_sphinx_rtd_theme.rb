@@ -13,13 +13,14 @@ class Py3_sphinx_rtd_theme < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '18c8deeb1d90043d4bf866dbdbff416863c0f727ff5d733e3362f9b729c47a8d',
-     armv7l: '18c8deeb1d90043d4bf866dbdbff416863c0f727ff5d733e3362f9b729c47a8d',
-       i686: 'c83bf0de3b6b41ef52a6cc3c79526db29a63d52b1c7169f5d04da3f4b5418fce',
-     x86_64: '7503f8caa0122317f97cc2eeb471797f4a30620021eadf4f3f627923d147a69f'
+    aarch64: 'c8200db3a97efad7096bb62e620dad9b6e0292d76b080632b874138326417199',
+     armv7l: 'c8200db3a97efad7096bb62e620dad9b6e0292d76b080632b874138326417199',
+       i686: 'ccc139f8f8d2638385d9b1027d4747b336ef826e0b072b98a5418510b3c38957',
+     x86_64: 'fa2aaa25818a6d0570988dd881aa86f71843518bd52bb0731aeb5d326d121c9c'
   })
 
   depends_on 'python3'
+  depends_on 'python3' => :logical
   depends_on 'sphinx' # R
   no_source_build
 end
