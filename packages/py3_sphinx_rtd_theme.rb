@@ -13,8 +13,8 @@ class Py3_sphinx_rtd_theme < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '18c8deeb1d90043d4bf866dbdbff416863c0f727ff5d733e3362f9b729c47a8d',
-     armv7l: '18c8deeb1d90043d4bf866dbdbff416863c0f727ff5d733e3362f9b729c47a8d',
+    aarch64: 'd36ccb267bf1227057b0c1cc295de6b0c5727d6046ee4ab54deaee6269967078',
+     armv7l: 'd36ccb267bf1227057b0c1cc295de6b0c5727d6046ee4ab54deaee6269967078',
        i686: 'c83bf0de3b6b41ef52a6cc3c79526db29a63d52b1c7169f5d04da3f4b5418fce',
      x86_64: '6b48235648daa2af16debcf2f537e3f0596832de994768dac43f233c9bf6bddc'
   })
