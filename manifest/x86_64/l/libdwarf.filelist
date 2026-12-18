@@ -1,0 +1,14 @@
+# Total size: 2374767
+/usr/local/bin/dwarfdump
+/usr/local/include/libdwarf.h
+/usr/local/lib64/cmake/libdwarf/Findzstd.cmake
+/usr/local/lib64/cmake/libdwarf/libdwarf-targets-release.cmake
+/usr/local/lib64/cmake/libdwarf/libdwarf-targets.cmake
+/usr/local/lib64/cmake/libdwarf/libdwarfConfig.cmake
+/usr/local/lib64/cmake/libdwarf/libdwarfConfigVersion.cmake
+/usr/local/lib64/libdwarf.so
+/usr/local/lib64/libdwarf.so.2
+/usr/local/lib64/libdwarf.so.2.3.4
+/usr/local/lib64/pkgconfig/libdwarf.pc
+/usr/local/share/dwarfdump/dwarfdump.conf
+/usr/local/share/man/man1/dwarfdump.1.zst
