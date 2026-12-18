@@ -4475,6 +4475,11 @@ url: https://get.videolan.org/libdvdread/
 activity: medium
 ---
 kind: url
+name: libdwarf
+url: https://github.com/davea42/libdwarf-code/releases
+activity: low
+---
+kind: url
 name: libebml
 url: https://github.com/Matroska-Org/libebml/tags
 activity: low
