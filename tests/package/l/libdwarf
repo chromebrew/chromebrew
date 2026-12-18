@@ -1,0 +1,3 @@
+#!/bin/bash
+dwarfdump -h | head
+dwarfdump -V
