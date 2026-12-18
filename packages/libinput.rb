@@ -11,9 +11,9 @@ class Libinput < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a0a3711227424777a1b76474e48669852afb8fef3606903091c37cefb20fbaff',
-     armv7l: 'a0a3711227424777a1b76474e48669852afb8fef3606903091c37cefb20fbaff',
-     x86_64: '7c8f6501dc950ef79bd64270bacf9bc2a0d0eaf537219d2a391b3acf50eacd42'
+    aarch64: '89857cda152d959703642fad89d3ceeec20279b6908dc801b7b5f52f82eafd85',
+     armv7l: '89857cda152d959703642fad89d3ceeec20279b6908dc801b7b5f52f82eafd85',
+     x86_64: '478ea151659c90afccf7ee1e131bfe9ee9634fb7851a1f3f4840660d92844b31'
   })
 
   depends_on 'check' => :build
