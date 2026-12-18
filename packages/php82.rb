@@ -3,17 +3,17 @@ require 'package'
 class Php82 < Package
   description 'PHP is a popular general-purpose scripting language that is especially suited to web development.'
   homepage 'https://www.php.net/'
-  version '8.2.36'
+  version '8.2.37'
   license 'PHP-3.01'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.php.net/distributions/php-#{version}.tar.xz"
-  source_sha256 'df50a00d2b453096608bf2bd98a9fab9a3df8678a77b93011b65c3cfe9a018fa'
+  source_sha256 'aa378de49f461ec66f17e9f6ed6df755452744680fad67275df60e70b40c4263'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7069aecf89f117d283a4c6c3ffb8d03b8b780840e58b6449e0a04a09ff2ddcfe',
-     armv7l: '7069aecf89f117d283a4c6c3ffb8d03b8b780840e58b6449e0a04a09ff2ddcfe',
-     x86_64: 'f8ba10078256f3ef031ca04439ee7036e683fbe4e4274f4c1959c9eeaecc712d'
+    aarch64: 'b6798f998a4a70b3e423b071652298338d755fcac4b443f924e8ba691aa231b1',
+     armv7l: 'b6798f998a4a70b3e423b071652298338d755fcac4b443f924e8ba691aa231b1',
+     x86_64: '982045af601ca06894cabbef7d3ed03d35e89330f5aa8096d50f2b60b54186c8'
   })
 
   depends_on 'aspell' => :executable
