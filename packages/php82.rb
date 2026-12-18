@@ -11,9 +11,9 @@ class Php82 < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7069aecf89f117d283a4c6c3ffb8d03b8b780840e58b6449e0a04a09ff2ddcfe',
-     armv7l: '7069aecf89f117d283a4c6c3ffb8d03b8b780840e58b6449e0a04a09ff2ddcfe',
-     x86_64: 'f8ba10078256f3ef031ca04439ee7036e683fbe4e4274f4c1959c9eeaecc712d'
+    aarch64: 'b6798f998a4a70b3e423b071652298338d755fcac4b443f924e8ba691aa231b1',
+     armv7l: 'b6798f998a4a70b3e423b071652298338d755fcac4b443f924e8ba691aa231b1',
+     x86_64: '982045af601ca06894cabbef7d3ed03d35e89330f5aa8096d50f2b60b54186c8'
   })
 
   depends_on 'aspell' => :executable
