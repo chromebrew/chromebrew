@@ -3,11 +3,11 @@ require 'buildsystems/perl'
 class Perl_libintl_perl < PERL
   description 'Internationalization library for Perl that aims to be compatible with the Uniforum message translations system as implemented for example in GNU gettext'
   homepage 'https://metacpan.org/dist/libintl-perl'
-  version "1.37-#{CREW_PERL_VER}"
+  version "1.38-#{CREW_PERL_VER}"
   license 'GPL-1+ or Artistic'
   compatibility 'all'
   source_url "https://cpan.metacpan.org/authors/id/G/GU/GUIDO/libintl-perl-#{version.split('-').first}.tar.gz"
-  source_sha256 'a49b08d56813789e5f03289a3f949459eafe9e40a1a9fc066c42c90009a322cf'
+  source_sha256 '13bb091d6377bef16e587ec96a3b6c6c7e4f4b531367effb6bf5daa8bf0dd554'
   binary_compression 'tar.zst'
 
   binary_sha256({
