@@ -11,9 +11,9 @@ class Lttng_tools < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '24e9a7554b75ad3758f12b6a8000fd1966ea7ca809f82a792085f78a1324186e',
-     armv7l: '24e9a7554b75ad3758f12b6a8000fd1966ea7ca809f82a792085f78a1324186e',
-     x86_64: '13f43b677acb9d0655fdffe94153d4ceeb9b8a7e188cdb0e463786fa0a6e8dc3'
+    aarch64: '48b2e39c3644f24cd6848275cef107809ce6fbb971c45cf060c621375d80b877',
+     armv7l: '48b2e39c3644f24cd6848275cef107809ce6fbb971c45cf060c621375d80b877',
+     x86_64: 'a09299cec72aa0c5fafde6a796ee29a9d5ffff70ec62a46d85606bb5f5abf609'
   })
 
   depends_on 'babeltrace' => :build
