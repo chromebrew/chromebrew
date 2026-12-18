@@ -10,10 +10,10 @@ class Py3_docutils < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7023dd6185c80f1f9dd31d8e2806a42d45864b5880178fa3a19af3e0545110e9',
-     armv7l: '7023dd6185c80f1f9dd31d8e2806a42d45864b5880178fa3a19af3e0545110e9',
-       i686: 'fc5c8f0718880b2929e2297a32e74cb1e509a8c2c8fc623d04dcaf3c0749f407',
-     x86_64: 'e2e5e5917dad1f024ed88ff7c4c6f0ab8c9fd7bcd17e5db09a56577a0c4576d5'
+    aarch64: '6908e1a6ba0020d5c9a6f0c96a51da931f641e30397fbbd562cb3faa737428a5',
+     armv7l: '6908e1a6ba0020d5c9a6f0c96a51da931f641e30397fbbd562cb3faa737428a5',
+       i686: '33f7c63451655a014509917626cfe0650de5ded748c54affdc9ccaf36f074aa0',
+     x86_64: 'c6543bafbf54c591cec82b21c9546ad99ccdd7f15e8ae7736c8534fbfa5a0c94'
   })
 
   depends_on 'python3' => :logical
