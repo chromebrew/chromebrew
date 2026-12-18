@@ -1,11 +1,11 @@
-# Total size: 8175237
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/licenses/COPYING
-/usr/local/lib/python3.15/site-packages/urwid-5.3.1.dist-info/top_level.txt
+# Total size: 8525548
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/licenses/COPYING
+/usr/local/lib/python3.15/site-packages/urwid-5.4.0.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/urwid/__init__.py
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/__pycache__/_callback_lock.cpython-315.pyc
@@ -78,6 +78,8 @@
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_posix_raw_display.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_posix_suspend.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_sgr.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_svg.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_svg_shapes.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_win32.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/_win32_raw_display.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/__pycache__/curses.cpython-315.pyc
@@ -110,6 +112,8 @@
 /usr/local/lib/python3.15/site-packages/urwid/display/_raw_display_base/_modes.py
 /usr/local/lib/python3.15/site-packages/urwid/display/_raw_display_base/_screen.py
 /usr/local/lib/python3.15/site-packages/urwid/display/_sgr.py
+/usr/local/lib/python3.15/site-packages/urwid/display/_svg.py
+/usr/local/lib/python3.15/site-packages/urwid/display/_svg_shapes.py
 /usr/local/lib/python3.15/site-packages/urwid/display/_win32.py
 /usr/local/lib/python3.15/site-packages/urwid/display/_win32_raw_display.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/__init__.py
@@ -120,12 +124,14 @@
 /usr/local/lib/python3.15/site-packages/urwid/display/common/__pycache__/_depth.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/common/__pycache__/_mouse_event.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/common/__pycache__/_screen.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/common/__pycache__/_terminal_properties.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_attr_spec.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_colors.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_css.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_depth.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_mouse_event.py
 /usr/local/lib/python3.15/site-packages/urwid/display/common/_screen.py
+/usr/local/lib/python3.15/site-packages/urwid/display/common/_terminal_properties.py
 /usr/local/lib/python3.15/site-packages/urwid/display/curses.py
 /usr/local/lib/python3.15/site-packages/urwid/display/escape/__init__.py
 /usr/local/lib/python3.15/site-packages/urwid/display/escape/__pycache__/__init__.cpython-315.pyc
@@ -141,6 +147,16 @@
 /usr/local/lib/python3.15/site-packages/urwid/display/escape/_trie.py
 /usr/local/lib/python3.15/site-packages/urwid/display/html_fragment.py
 /usr/local/lib/python3.15/site-packages/urwid/display/lcd.py
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__init__.py
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__pycache__/_attached.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__pycache__/_input.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__pycache__/_screen.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/__pycache__/_view.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/_attached.py
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/_input.py
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/_screen.py
+/usr/local/lib/python3.15/site-packages/urwid/display/multi/_view.py
 /usr/local/lib/python3.15/site-packages/urwid/display/raw.py
 /usr/local/lib/python3.15/site-packages/urwid/display/themes/__pycache__/_basic.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/display/themes/__pycache__/_catppuccin.cpython-315.pyc
@@ -173,6 +189,7 @@
 /usr/local/lib/python3.15/site-packages/urwid/display/websocket/websocket.js
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__init__.py
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/_asyncio_tasks.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/abstract_loop.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/asyncio_loop.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/glib_loop.cpython-315.pyc
@@ -182,6 +199,7 @@
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/trio_loop.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/twisted_loop.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/__pycache__/zmq_loop.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/urwid/event_loop/_asyncio_tasks.py
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/abstract_loop.py
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/asyncio_loop.py
 /usr/local/lib/python3.15/site-packages/urwid/event_loop/glib_loop.py
