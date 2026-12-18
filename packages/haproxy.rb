@@ -11,9 +11,9 @@ class Haproxy < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ee6f5168eed0c292f703990a8712f9e9b27a1304c3636151c2aaa28a38433e62',
-     armv7l: 'ee6f5168eed0c292f703990a8712f9e9b27a1304c3636151c2aaa28a38433e62',
-     x86_64: 'acf14edbe4881351845a59c01f5ffa51247f071a630a9a7cce6a4477ac3db868'
+    aarch64: 'e154d8e314a7095ea5c62108743d04e6a4607553870c15adfcc54769b1a5aeea',
+     armv7l: 'e154d8e314a7095ea5c62108743d04e6a4607553870c15adfcc54769b1a5aeea',
+     x86_64: 'dc339617f522507e909826f567af8b5f99a1e6164aceb03d3021fa88510ff96e'
   })
 
   depends_on 'glibc' => :executable
