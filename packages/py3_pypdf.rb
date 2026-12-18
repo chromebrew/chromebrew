@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_pypdf < Pip
   description 'A pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files.'
   homepage 'https://github.com/py-pdf/pypdf'
-  version "7.4.0-#{CREW_PY_VER}"
+  version "7.4.1-#{CREW_PY_VER}"
   license 'BSD-3-Clause'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '2cf385452e19291c2249197215f31089ec3149b4255b604de17c14641924ad9b',
-     armv7l: '2cf385452e19291c2249197215f31089ec3149b4255b604de17c14641924ad9b',
-       i686: 'ec493e5ec40f3604b1134a7f9a3fce950f92db0ea15319b9908bbdf90d32646a',
-     x86_64: 'aaabf94bf57573503bd90f20e31ad06731a5d9e7839f1db1a604c6bfe461f306'
+    aarch64: '42dabacb806530f367c6f8dd04176b1cb41ccb5f31804c2dc32fc2d2fbc0e9a2',
+     armv7l: '42dabacb806530f367c6f8dd04176b1cb41ccb5f31804c2dc32fc2d2fbc0e9a2',
+       i686: 'a62070fa5e774b16cab7692af6548a3d23543924f94ef9e1594bced54bab7533',
+     x86_64: 'e50a8c1c93a61e8beeaf1699c3d10d298baa205c6853f3a7d590fc8d95994f52'
   })
 
   depends_on 'python3'
