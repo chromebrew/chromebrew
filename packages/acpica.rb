@@ -3,7 +3,7 @@ require 'package'
 class Acpica < Package
   description 'ACPI tools, including Intel ACPI Source Language compiler'
   homepage 'https://www.intel.com/content/www/us/en/developer/topic-technology/open/acpica/overview.html'
-  version '20260930'
+  version '20261217'
   license 'GPL-2'
   compatibility 'x86_64'
   source_url 'https://github.com/acpica/acpica.git'
@@ -11,7 +11,7 @@ class Acpica < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '209ad8b16d0c0a5b7cb0de17ac1405cb863de941ce2451f6d9c84d8693037362'
+     x86_64: '28613074f7a592bdabbd03159a8f58ab770e417c27b3b480f59fc20a1d541e9e'
   })
 
   depends_on 'glibc' => :executable
