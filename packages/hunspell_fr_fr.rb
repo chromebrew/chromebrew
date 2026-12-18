@@ -3,7 +3,7 @@ require 'package'
 class Hunspell_fr_fr < Package
   description 'Dictionnaire Français Hunspell'
   homepage 'http://hunspell.github.io/'
-  version '26.8.3.1'
+  version '26.8.4.1'
   license 'MPL-1.1, GPL-2 and LGPL-2.1'
   compatibility 'all'
   source_url 'https://github.com/LibreOffice/dictionaries.git'
@@ -11,10 +11,10 @@ class Hunspell_fr_fr < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1f51a19f42e5b5209bdde5e33948ab203a47e0363047304cc35dc6779cfa604b',
-     armv7l: '1f51a19f42e5b5209bdde5e33948ab203a47e0363047304cc35dc6779cfa604b',
-       i686: '927917b5eb597e256e7560cc6d4bd1b14e1dbc3bbea3841671f05cdce3470f44',
-     x86_64: 'c34cc21f746d68924d44bfb1e757daabfa842b7bc898ec17a94353eda96631a5'
+    aarch64: '99c71df8fe00423039658e428709257e445f10a73fca9be1e5a8f389a58cce17',
+     armv7l: '99c71df8fe00423039658e428709257e445f10a73fca9be1e5a8f389a58cce17',
+       i686: 'ab3f35f2c692a8e836f9576301693000fcec7ae921b8b0f4b73b47aff76955eb',
+     x86_64: '4aa4a8cf84452b32d9de7cedab000aefb858e25634134118ead088a93cfeced3'
   })
 
   depends_on 'hunspell_base'
