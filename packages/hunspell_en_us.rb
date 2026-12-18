@@ -11,10 +11,10 @@ class Hunspell_en_us < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '0faf266db3b02433e75aff6e53030792e853990fd97fc84b832e3d3c9438f247',
-     armv7l: '0faf266db3b02433e75aff6e53030792e853990fd97fc84b832e3d3c9438f247',
-       i686: 'e47e29a7425a0e6bebb91de02f87d39babc00aae9241a524aeeebafe6ea1b2ad',
-     x86_64: 'cc633d7841bb582d9c985f63a9d4e31448d57164db87a2bb7b2e008d6ddb9683'
+    aarch64: '573d5f2760ad4408fa64d88e43e0980a7c3b65346c4c9f0bb00ad0d9a803b102',
+     armv7l: '573d5f2760ad4408fa64d88e43e0980a7c3b65346c4c9f0bb00ad0d9a803b102',
+       i686: '178b50d93a3b4822e7e582ab9b088da2d914f0430efb67faf1f77b23471461d8',
+     x86_64: '28470f417962f4401bd94bd66c9f5243a97fe495bf23dfe6a24d0916df7b77c0'
   })
 
   depends_on 'hunspell_base'
