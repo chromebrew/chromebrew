@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Librsvg < Meson
   description 'SVG library for GNOME'
   homepage 'https://wiki.gnome.org/Projects/LibRsvg'
-  version "2.63.4-#{CREW_ICU_VER}"
+  version "2.63.5-#{CREW_ICU_VER}"
   license 'LGPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.gnome.org/GNOME/librsvg.git'
@@ -11,9 +11,9 @@ class Librsvg < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'b53e2653e420a2e579d802633e6d81dfabede9346379573305a7572c9b7b96b5',
-     armv7l: 'b53e2653e420a2e579d802633e6d81dfabede9346379573305a7572c9b7b96b5',
-     x86_64: 'ada9bf6fbc0fff15e6e473500029ff6ea5a76de10737299b8718373eda1479b5'
+    aarch64: 'f19340783ee8db16ae3e184b213cdc1ece7f5d016f49efbed679ef3a88befa12',
+     armv7l: 'f19340783ee8db16ae3e184b213cdc1ece7f5d016f49efbed679ef3a88befa12',
+     x86_64: '9791c04d46ea45f32c5c316565e2a9018d9be8dbe6db4ed7db2c85d67fa393d5'
   })
 
   depends_on 'cairo' => :library
