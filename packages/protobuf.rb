@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Protobuf < CMake
   description 'Protocol Buffers - Googles data interchange format'
   homepage 'https://protobuf.dev'
-  version '37.0'
+  version '37.1'
   license 'BSD'
   compatibility 'all'
   source_url 'https://github.com/protocolbuffers/protobuf.git'
@@ -14,10 +14,10 @@ class Protobuf < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c168e86e03ee19cdb46951a1c8e1e6e25dd75dc5aef04a3274e72ac68a933501',
-     armv7l: 'c168e86e03ee19cdb46951a1c8e1e6e25dd75dc5aef04a3274e72ac68a933501',
-       i686: '03c3241e433bc194cbe2e9725f3c50614a3829e98babb9329a8c5d8863c7b41d',
-     x86_64: '61b2748e576051060dddc28097c7f627db8f1d10b8d23190caca4ffa13dce647'
+    aarch64: 'b1463a675b4ab786ebe6ccbb043cfec30ad3e75fccaa359b6cee063dacbdeaec',
+     armv7l: 'b1463a675b4ab786ebe6ccbb043cfec30ad3e75fccaa359b6cee063dacbdeaec',
+       i686: 'd78ff64b6794357c65364905e7ee74dde0aaab6147ec57216a3cf0e4adbe3b18',
+     x86_64: '97ba76752ae881fafdfcd1ba87df5f73b463ab8838d300abdddac1d6c3e191ff'
   })
 
   depends_on 'abseil_cpp' => :library
