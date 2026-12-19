@@ -3,18 +3,18 @@ require 'buildsystems/cmake'
 class Cfitsio < CMake
   description 'A library of C and Fortran subroutines for reading and writing data files in FITS Flexible Image Transport System data format'
   homepage 'https://heasarc.gsfc.nasa.gov/fitsio/'
-  version '4.7.0'
+  version '4.8.0'
   license 'ISC'
   compatibility 'all'
   source_url "https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-#{version}.tar.gz"
-  source_sha256 'ce573bbea8e75b429f8c3d3e86498741ba3dc9628a1530d2f65268397ad059e8'
+  source_sha256 'eaf067d2df06a8d46da0041d2e57328b259c6de67d97dc4764081b013760cd73'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e051753c055e2001d5aeae352112733baefaec34f061fb23824de7d48a99ac15',
-     armv7l: 'e051753c055e2001d5aeae352112733baefaec34f061fb23824de7d48a99ac15',
-       i686: '59bc10402139767648483cfbd56f03d665c1975cb2ef9025eb93e5a8c5b4e250',
-     x86_64: 'ebc0566727ae013cecb4d1ef2aa24982b4c815a23d4b8c3d4b8309276d428100'
+    aarch64: 'a2384664e1b1768ec303ab9ad8efcf65cb09a0557a7573200f3e771883e91db8',
+     armv7l: 'a2384664e1b1768ec303ab9ad8efcf65cb09a0557a7573200f3e771883e91db8',
+       i686: 'beba00c28cb90bbaa17cd0d88d099c434f10a557a3cf7e433de784e569248063',
+     x86_64: '6854d539ad17de665606c53b3f525282288cc5648762d1f2e5dfe0f984b51b6c'
   })
 
   depends_on 'curl' => :library
