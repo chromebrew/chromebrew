@@ -11,10 +11,10 @@ class Perl_net_ssleay < PERL
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4ec8ba7d6c6a73b053ab5da26432e49c0d87f5aa99b034a2b7fe39b0bef5bc19',
-     armv7l: '4ec8ba7d6c6a73b053ab5da26432e49c0d87f5aa99b034a2b7fe39b0bef5bc19',
-       i686: '9b12bfdb7d46f8b06bcb1a10ac61c6de2fc7ce48743b152a4e4a346ab287b0d2',
-     x86_64: 'a9a9debb3415533da9efde1878b17b5c311eeafd58b4812e8a0bc65fa5fc4167'
+    aarch64: '60d9e2a0f288059095feb5a645b09f106a2ca600f6ce45b24a617ac018d96ff6',
+     armv7l: '60d9e2a0f288059095feb5a645b09f106a2ca600f6ce45b24a617ac018d96ff6',
+       i686: 'ac7b9947d4a1527550198419fe64d18ea010f048c97a7aa57279ff1c70e63b5b',
+     x86_64: 'f3aaae91c639543cec3cd40c32cc3ecce234a5215eba22e72ef460adf9c5b9fb'
   })
 
   depends_on 'glibc' => :library
