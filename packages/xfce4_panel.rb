@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Xfce4_panel < Autotools
   description 'Next generation panel for the XFCE desktop environment'
   homepage 'https://xfce.org/'
-  version '4.20.8'
+  version '4.20.9'
   license 'GPL-2+ and LGPL-2.1+'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://archive.xfce.org/src/xfce/xfce4-panel/#{version.sub(/\.\d+$/, '')}/xfce4-panel-#{version}.tar.bz2"
-  source_sha256 'd69cb1f377953aeb1fb9bdbcef12c246bea66586e3f2868f3b758e0e8ce3d3fe'
+  source_sha256 'eb73df143602e8694c40b75bf7161427803d417b15e7503d894b6370c71b0421'
   binary_compression 'tar.zst'
 
   binary_sha256({
