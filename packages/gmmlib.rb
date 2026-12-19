@@ -11,7 +11,7 @@ class Gmmlib < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '6433614f65fe23445a1545257553e118522cbc3acc432c28ed322db8be433f26'
+     x86_64: '4d0d556102e5dc13e62b01c0fbc79ea7c7336dd40596694fb537333020bda301'
   })
 
   depends_on 'gcc_lib' => :library
