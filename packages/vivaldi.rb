@@ -5,7 +5,7 @@ class Vivaldi < Package
   description 'Vivaldi is a new browser that blocks unwanted ads, protects you from trackers, and puts you in control with unique built-in features.'
   homepage 'https://vivaldi.com/'
   # The project stopped supporting armv7l after the 7.5 release.
-  version ARCH.eql?('x86_64') ? '8.3.4191.59' : '7.5.3735.74-1'
+  version ARCH.eql?('x86_64') ? '8.3.4191.64' : '7.5.3735.74-1'
   license 'Vivaldi'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.37'
@@ -46,7 +46,7 @@ class Vivaldi < Package
     source_sha256 '9017e6327c140ad9a9e1f0ce450681a729a15ea764337c30226f51c042ff7e62'
   when 'x86_64'
     arch = 'amd64'
-    source_sha256 '9319c71b9bad5f1f78884e0676d84e7183ada1f2d700b84c0ba018cbc9683e19'
+    source_sha256 '850289c2fa3c353207f3ff4effcb88de7cde4e3134c329d2adcd1c2546d9b1a3'
   end
 
   case ARCH
