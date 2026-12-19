@@ -11,9 +11,9 @@ class Iperf3 < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eff9bfdb30930ddadd5d575fe2ebbcc085f6df91e68ad4c2660e7f550db826a2',
-     armv7l: 'eff9bfdb30930ddadd5d575fe2ebbcc085f6df91e68ad4c2660e7f550db826a2',
-     x86_64: 'b9ed63641fd34a025a2e5c1c15a72951e047e7a8651ea9993547d1652331e088'
+    aarch64: '786f682ef28d03b2e54b79e952c3247d57fbfe9857c9e21ca736275630e0223c',
+     armv7l: '786f682ef28d03b2e54b79e952c3247d57fbfe9857c9e21ca736275630e0223c',
+     x86_64: 'd3e2b3ad497a89752fcd87e17a5f204ebdb0579b53848ca8f5880281ae295a33'
   })
 
   depends_on 'glibc' => :library
