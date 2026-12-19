@@ -3,12 +3,12 @@ require 'package'
 class Uzdoom < Package
   description 'UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities'
   homepage 'http://zdoom.org/'
-  version '5.0.3'
+  version '5.0.4'
   license 'GPL-3'
   compatibility 'x86_64'
   min_glibc '2.29'
   source_url "https://github.com/UZDoom/UZDoom/releases/download/#{version}/Linux-UZDoom-Release-x86_64.AppImage"
-  source_sha256 '9c5166febc09cbf80c24612a78829037c953f38c4d986e36f8475ddd507e0228'
+  source_sha256 'b96eb14442581212600408bc6e37b9a3fa809515383a6ba1a88e749deda94543'
 
   no_compile_needed
 
