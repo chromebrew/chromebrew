@@ -10,10 +10,10 @@ class Py3_filelock < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7b65ac1e342fc14cef8c1b3f81ee6fb93b2ff479884965c707e4e486d8318980',
-     armv7l: '7b65ac1e342fc14cef8c1b3f81ee6fb93b2ff479884965c707e4e486d8318980',
-       i686: '110160ff43a38fd9aa369c817ea22cd445c478e61ebcb11e149023ec87a99711',
-     x86_64: 'ee28543e03b5e51b2d8856aae04a1d8c72163e9e6ca490e927ed234eede8ca0d'
+    aarch64: '1ca4947ff087a6ac565d7beaab147e3cbb51321652877fc03afc862b7d3953b0',
+     armv7l: '1ca4947ff087a6ac565d7beaab147e3cbb51321652877fc03afc862b7d3953b0',
+       i686: '198ee42d1e2fb8cdfeaa55ee45f08a4224da6782b37fb906a7428cd0c15ef212',
+     x86_64: '634e49661b0c595caa001f48c9789b7679eadf470b3949ff273d7fe6d5ab75bf'
   })
 
   depends_on 'py3_python_discovery' => :logical
