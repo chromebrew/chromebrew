@@ -3,11 +3,11 @@ require 'package'
 class Smbclient < Package
   description 'Tools to access a servers filespace and printers via SMB'
   homepage 'https://www.samba.org'
-  version "4.25.2-#{CREW_ICU_VER}"
+  version "4.25.4-#{CREW_ICU_VER}"
   license 'GPLv3'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://download.samba.org/pub/samba/stable/samba-#{version.split('-').first}.tar.gz"
-  source_sha256 'd9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26'
+  source_sha256 '1a9e4545100e412e5404879689e07be8d9ded2b9675745984dbe115ec3e61355'
   binary_compression 'tar.zst'
 
   binary_sha256({
