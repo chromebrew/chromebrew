@@ -3,12 +3,12 @@ require 'package'
 class Cloudroom < Package
   description 'Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes'
   homepage 'https://www.cloudroom.dev/'
-  version '208'
+  version '209'
   license 'Apache-2.0'
   compatibility 'x86_64'
   min_glibc '2.29'
   source_url "https://github.com/davidondrej/cloudroom/releases/download/gui-v#{version}/Cloudroom-v#{version}-x86_64.AppImage"
-  source_sha256 '4e73235aab4342b626b14c38c0b7ce747cc2e281a1cbec3e396e4b19d635b09e'
+  source_sha256 'c3504da9845304675386a73ef4aa2ecc7ffc41ac41d2faa2b4cacba15d3c1a40'
 
   no_compile_needed
   no_shrink
