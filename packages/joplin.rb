@@ -3,12 +3,12 @@ require 'package'
 class Joplin < Package
   description 'Open source note-taking app'
   homepage 'https://joplinapp.org/'
-  version '3.8.4'
+  version '3.8.6'
   license 'AGPL-3.0'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://objects.joplinusercontent.com/v#{version}/Joplin-#{version}.AppImage"
-  source_sha256 '81cd5e55a9e389d648ced98d348b326350cc1918c1eeb05453616cc4e0a7063b'
+  source_sha256 '96031ad753ae6ac30c3c8822081d64c0bc10ef7c109b09b96c4474ff07a4438e'
 
   depends_on 'gtk3'
   depends_on 'gdk_base'
