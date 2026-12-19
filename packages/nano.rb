@@ -3,18 +3,18 @@ require 'buildsystems/autotools'
 class Nano < Autotools
   description 'Nano\'s ANOther editor, an enhanced free Pico clone.'
   homepage 'https://www.nano-editor.org/'
-  version '9.3'
+  version '9.4'
   license 'GPL-3'
   compatibility 'all'
   source_url "https://www.nano-editor.org/dist/v#{version.split('.').first}/nano-#{version}.tar.xz"
-  source_sha256 'a9affc52c9596ee0682bcdd4ceb3c0b235eb221d83d733dfd9b0dff45897cb0d'
+  source_sha256 'f3b688f50d7458cd6cfcea1200a8dad7405fe92da7036200eb7ecf42480c99be'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c5fe4302456c2954cb67de20a7d901c975f4017ea5b22fa656b86956329d7f44',
-     armv7l: 'c5fe4302456c2954cb67de20a7d901c975f4017ea5b22fa656b86956329d7f44',
-       i686: '360f73d7a805d3a845383a0975e6ec5d6307bfa4cdfcc35f40cd4154f3625699',
-     x86_64: '33fd5a2bc3b92af300e37ce0d8f2abadcc202816c3b3c70bbd823ad7c898c6c4'
+    aarch64: '94899747e3b28b63480d1d8c20a63ada6b2863bf2f33ddca998f2913bd3693c0',
+     armv7l: '94899747e3b28b63480d1d8c20a63ada6b2863bf2f33ddca998f2913bd3693c0',
+       i686: '86147c4740cc154d6a0be8bc5ac022ab86fd872b5076f954191eb1e88eac1c12',
+     x86_64: '7ff931a4139bab6acd6b94f4bb26a5146733e8b178202f34bd4d478329511b83'
   })
 
   depends_on 'filecmd' => :executable
