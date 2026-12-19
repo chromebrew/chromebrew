@@ -1,5 +1,5 @@
 #!/usr/local/bin/ruby
-# build_updated_packages version 5.8 (for Chromebrew)
+# build_updated_packages version 5.9 (for Chromebrew)
 # This updates the versions in python pip packages by calling
 # tools/update_python_pip_packages.rb, checks for updated ruby packages
 # by calling tools/update_ruby_gem_packages.rb, and then checks if any
@@ -139,7 +139,13 @@ end
 def update_manifests(pkg)
   unless CREW_BUILD_NO_PACKAGE_FILE_HASH_UPDATES
     # Update/add file manifests.
-    system "crew update_package_filelist #{pkg.name}"
+    # This is a temporary workaround until we figure out why the ruby
+    # filelists from running update_package_filelist are zeroed out.
+    if pkg.superclass.to_s == 'RUBY'
+      system "crew install --regenerate-filelist #{pkg.name} || crew reinstall --regenerate-filelist #{pkg.name}"
+    else
+      system "crew update_package_filelist #{pkg.name}"
+    end
   end
 end
 
