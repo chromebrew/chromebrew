@@ -3,11 +3,11 @@ require 'buildsystems/cmake'
 class Cfitsio < CMake
   description 'A library of C and Fortran subroutines for reading and writing data files in FITS Flexible Image Transport System data format'
   homepage 'https://heasarc.gsfc.nasa.gov/fitsio/'
-  version '4.7.0'
+  version '4.8.0'
   license 'ISC'
   compatibility 'all'
   source_url "https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-#{version}.tar.gz"
-  source_sha256 'ce573bbea8e75b429f8c3d3e86498741ba3dc9628a1530d2f65268397ad059e8'
+  source_sha256 'eaf067d2df06a8d46da0041d2e57328b259c6de67d97dc4764081b013760cd73'
   binary_compression 'tar.zst'
 
   binary_sha256({
