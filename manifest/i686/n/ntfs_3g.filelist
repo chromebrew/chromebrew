@@ -1,4 +1,4 @@
-# Total size: 3491969
+# Total size: 3494264
 /usr/local/bin/ntfscat
 /usr/local/bin/ntfscluster
 /usr/local/bin/ntfscmp
@@ -47,8 +47,8 @@
 /usr/local/lib/libntfs-3g.a
 /usr/local/lib/libntfs-3g.la
 /usr/local/lib/libntfs-3g.so
-/usr/local/lib/libntfs-3g.so.92
-/usr/local/lib/libntfs-3g.so.92.0.0
+/usr/local/lib/libntfs-3g.so.93
+/usr/local/lib/libntfs-3g.so.93.0.0
 /usr/local/lib/pkgconfig/libntfs-3g.pc
 /usr/local/sbin/mkfs.ntfs
 /usr/local/sbin/mkntfs
