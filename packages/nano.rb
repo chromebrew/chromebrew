@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Nano < Autotools
   description 'Nano\'s ANOther editor, an enhanced free Pico clone.'
   homepage 'https://www.nano-editor.org/'
-  version '9.3'
+  version '9.4'
   license 'GPL-3'
   compatibility 'all'
   source_url "https://www.nano-editor.org/dist/v#{version.split('.').first}/nano-#{version}.tar.xz"
-  source_sha256 'a9affc52c9596ee0682bcdd4ceb3c0b235eb221d83d733dfd9b0dff45897cb0d'
+  source_sha256 'f3b688f50d7458cd6cfcea1200a8dad7405fe92da7036200eb7ecf42480c99be'
   binary_compression 'tar.zst'
 
   binary_sha256({
