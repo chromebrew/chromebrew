@@ -11,10 +11,10 @@ class Libnvme < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd7cb55bea629bbdd33aa3d8b92f7e81fce275449713df7ddca6e01db09e4a953',
-     armv7l: 'd7cb55bea629bbdd33aa3d8b92f7e81fce275449713df7ddca6e01db09e4a953',
-       i686: '772af78edf394fbc1b751a9957fff0f6bf2a1ed9b1a28b345b747393d7641c63',
-     x86_64: 'c166c03c89208b9fd78bce15bc0ddeb35284640909ee4ed6f9f6baa9e96dc8d6'
+    aarch64: 'bced3f170037065fbefa84d41fa48b521b431f25fa70a018fdfa875eb29b3974',
+     armv7l: 'bced3f170037065fbefa84d41fa48b521b431f25fa70a018fdfa875eb29b3974',
+       i686: '29ad2ca77ff24a80dcbab26672c99984a1e70cdaffc3adaa5753010511d4295e',
+     x86_64: '215ffba3feca73df88788783441f53db8b60dac5f199c0a5a6db7dcd38388927'
   })
 
   depends_on 'glibc' => :library
