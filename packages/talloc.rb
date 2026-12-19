@@ -14,10 +14,10 @@ class Talloc < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'adf3581f6f13d7204665416c113a0c8996e60c393dc3cf8ace5a05e8a2c4c717',
-     armv7l: 'adf3581f6f13d7204665416c113a0c8996e60c393dc3cf8ace5a05e8a2c4c717',
-       i686: 'e104e0e57cca7ab93eb77a2a6d6ea78682d455daf9c5ab664f04539b79abfddb',
-     x86_64: '0d8a1563840cf4e83c5fdb1a14cd99f270e8be083e925c1f6c3b6f11fd2039ad'
+    aarch64: 'e28e8f9970d802b0b5232cef4eb3d2ee14a883a78eab56e656c6a95653128f27',
+     armv7l: 'e28e8f9970d802b0b5232cef4eb3d2ee14a883a78eab56e656c6a95653128f27',
+       i686: '6079445e0b39b718fb5a66d7d48e6e25752ef89b60096d7c1fbb606d93de4808',
+     x86_64: 'd5748df44c429a86f1252bcf210184ad6bea03aafac2a64fad993743ca5ed622'
   })
 
   depends_on 'docbook_xml' => :build
