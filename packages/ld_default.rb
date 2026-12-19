@@ -3,7 +3,7 @@ require 'package'
 class Ld_default < Package
   description "Select the default ld executable and check for libraries in #{CREW_LIB_PREFIX} first"
   homepage 'https://github.com/chromebrew/chromebrew/wiki/FAQ'
-  version '1.5'
+  version '1.6'
   license 'GPL-3+'
   compatibility 'all'
   source_url 'SKIP'
@@ -15,74 +15,92 @@ class Ld_default < Package
   def self.build
     File.write 'ld_default', <<~EOF
       #!/bin/bash
+      set -euo pipefail
 
-      set -e
+      BIN_DIR=#{CREW_PREFIX}/bin
+      LIB_DIR=#{CREW_LIB_PREFIX}
 
-      mktmp=$(mktemp -d)
+      cd "$BIN_DIR"
 
-      cd #{CREW_PREFIX}/bin
-
-      type=$(file ld | cut -d' ' -f2 | tr -d '\n')
-
-      if [[ "${type}" == "ELF" ]]; then
-        current=$(basename $(find . -inum $(ls -i ld | cut -d' ' -f1) | fgrep 'ld.'))
-      elif [[ "${type}" == "symbolic" ]]; then
-        current=$(basename $(readlink ld))
-      elif [[ "${type}" == "Bourne-Again" ]]; then
-        current=$(basename $(tail -1 ld | cut -d' ' -f1))
-      else # Fall back to "Unknown" if linker was not identified
-        current="Unknown"
+      current=Unknown
+      if [[ -L ld ]]; then
+        # ld is a symlink, e.g. ld -> ld.gold
+        current=$(basename "$(readlink ld)")
+      elif [[ -f ld ]]; then
+        case "$(file -b ld)" in
+          ELF*)
+            # ld is the real binary; find a hard link named ld.* with the same inode
+            inode=$(stat -c %i ld)
+            current=$(find . -maxdepth 1 -inum "$inode" -name 'ld.*' -printf '%f\n' | head -n1)
+            current=${current:-Unknown}
+            ;;
+          *"shell script"*)
+            # ld is our wrapper; the last line looks like: ld.gold --library-path ...
+            last=$(tail -n1 ld | awk '{print $2}')
+            [ "$last" == "--library-path" ] && last=$(tail -n1 ld | awk '{print $1}')
+            current=$(basename "${last:-Unknown}")
+            ;;
+        esac
       fi
 
-      if [[ -z "${1}" ]]; then
+      letter_for() {
+        case "$3" in
+          ld.bfd)  echo b ;;
+          ld.gold) echo g ;;
+          ld.lld)  echo l ;;
+          mold)    echo m ;;
+          *)     echo '?' ;;
+        esac
+      }
+
+      if [[ $# -eq 0 ]]; then
         echo
         echo "  Current default linker: ${current}"
         echo
-        echo '  Enter the new default linker:'
-        echo
         echo '  b = ld.bfd'
-        echo '  m = mold'
+        echo '  g = ld.gold'
         echo '  l = ld.lld'
+        echo '  m = mold'
         echo '  0 = Cancel'
         echo
+        read -r -n1 -p '  Select the default [0]: ' choice
+        echo
       else
-        echo "${current}" | cut -d'.' -f2 | cut -c1
+        choice=$1
       fi
 
-      while true; do
-        if [[ -z "${1}" ]]; then
-          read default
-        else
-          default="${1}"
-          if [[ "${default}" != 'b' ]] && [[ "${default}" != 'g' ]] && [[ "${default}" != 'l' ]]; then
-            echo "Invalid linker configuration: ${default}"
-            exit 1
-          fi
-        fi
-        case "${default}" in
-          b)
-            new='ld.bfd'
-            break;;
-          g)
-            new='mold'
-            break;;
-          l)
-            new='ld.lld'
-            break;;
-          0)
-            exit;;
-          *)
-            echo 'Please select from one of the options or enter 0 to cancel.'
-            echo
-        esac
-      done
+      choice=${choice:-0}
 
-      echo '#!/bin/bash' > ${mktmp}/ld
-      echo "${new}"' --library-path #{CREW_LIB_PREFIX} -rpath #{CREW_LIB_PREFIX} "$@"' >> ${mktmp}/ld
+      case "$choice" in
+        b) new=ld.bfd ;;
+        g) new=ld.gold ;;
+        l) new=ld.lld ;;
+        m) new=mold ;;
+        0) exit 0 ;;
+        *)
+          echo
+          echo "  Invalid linker selection: ${choice}" >&2
+          exit 1
+          ;;
+      esac
 
-      install -Dm755 ${mktmp}/ld #{CREW_PREFIX}/bin/ld
+      if ! command -v "$new" >/dev/null 2>&1; then
+        echo
+        echo "Error: ${new} is not installed or not in PATH." >&2
+        exit 1
+      fi
 
-      rm -rf ${mktmp}
+      tmpdir=$(mktemp -d)
+      trap 'rm -rf "$tmpdir"' EXIT
+
+      cat > "$tmpdir/ld" <<EO
+      #!/bin/bash
+      exec ${new} --library-path ${LIB_DIR} -rpath ${LIB_DIR} "\$@"
+      EO
+
+      install -Dm755 "$tmpdir/ld" "$BIN_DIR/ld"
+      echo
+      echo "  Default linker set to ${new}."
     EOF
   end
 
@@ -96,9 +114,8 @@ class Ld_default < Package
       To change the default linker, execute `ld_default`.
 
       To change the default linker without any user interaction,
-      execute `ld_default <letter>` where '<letter>' is b, g, or l
-      for BFD, Gold, or LLD, respectively.
-
+      execute `ld_default <letter>` where '<letter>' is b, g, l or m
+      for BFD, Gold, LLD or Mold, respectively.
     EOM
   end
 end
