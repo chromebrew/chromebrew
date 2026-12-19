@@ -11,9 +11,9 @@ class Xvfb < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1d8ac3dfc0c69ca5214685f2603f82446649370a224b92daebcf9201aa42e9a8',
-     armv7l: '1d8ac3dfc0c69ca5214685f2603f82446649370a224b92daebcf9201aa42e9a8',
-     x86_64: 'f155767b3d9fd62f2c02f818402af38ff8a996057f89dc402157325fa1fc18ad'
+    aarch64: '0649867a7f8735b24d76bb46e9da6446af10e60e58e63738e1aa95db78fe48e7',
+     armv7l: '0649867a7f8735b24d76bb46e9da6446af10e60e58e63738e1aa95db78fe48e7',
+     x86_64: 'f4c9c705cf0c8271ed1ab7c111efc606a1b6aeb10152f4d135364fcecc8af23d'
   })
 
   depends_on 'glibc' => :executable
