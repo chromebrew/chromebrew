@@ -6,11 +6,11 @@ require 'buildsystems/autotools'
 class Talloc < Autotools
   description 'Hierarchical pool based memory allocator with destructors'
   homepage 'https://talloc.samba.org/'
-  version "2.5.0-#{CREW_PY_VER}"
+  version "2.6.0-#{CREW_PY_VER}"
   license 'LGPL'
   compatibility 'all'
   source_url "https://www.samba.org/ftp/talloc/talloc-#{version.split('-').first}.tar.gz"
-  source_sha256 '912afa237510ae542a7733998eb18a12bcda35ab6729c8e2ddb43e8d0ebab007'
+  source_sha256 '26e4cfaaf37ef924b453079fcc08ef5deb612caf6579b11fe29ebedd6f60d93d'
   binary_compression 'tar.zst'
 
   binary_sha256({
