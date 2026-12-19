@@ -3,12 +3,12 @@ require 'package'
 class Ollama < Package
   description 'Get up and running with large language models.'
   homepage 'https://ollama.com/'
-  version '0.40.23'
+  version '0.40.24'
   license 'MIT'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://github.com/ollama/ollama/releases/download/v#{version}/ollama-linux-amd64.tar.zst"
-  source_sha256 'fbf188459b018a528cfac8b6b0c084bf090999a4d68e7508d74cc714b30b5963'
+  source_sha256 '0c19ca9dd31b1c942442ddbe2eb901a9961ee55d127e3d0828f34cb4beef2245'
 
   no_compile_needed
   no_shrink
