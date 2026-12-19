@@ -14,9 +14,9 @@ class Crun < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'de4e5371551b4b19e582e1552d772d7d8132f306da29bbfd0d5ab88dd974dd39',
-     armv7l: 'de4e5371551b4b19e582e1552d772d7d8132f306da29bbfd0d5ab88dd974dd39',
-     x86_64: 'e3bc23ed13d47473434365c19da3b61ef00cb7518ff4e65d688d6f7e511c99e9'
+    aarch64: '3f0740af5896d4df60b6304fac3e18257ed22309b47f69eb0bb438eeede98595',
+     armv7l: '3f0740af5896d4df60b6304fac3e18257ed22309b47f69eb0bb438eeede98595',
+     x86_64: 'd69883153c56f0c5cfb14bdc2f12e68ebf81987a94251b4cf4c32bd65f633b50'
   })
 
   depends_on 'criu' if ARCH.eql?('x86_64')
