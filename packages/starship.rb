@@ -3,7 +3,7 @@ require 'package'
 class Starship < Package
   description 'Cross-shell prompt for astronauts'
   homepage 'https://starship.rs'
-  version '1.28.0'
+  version '1.28.1'
   license 'ISC'
   compatibility 'i686 x86_64'
   source_url({
@@ -11,8 +11,8 @@ class Starship < Package
      x86_64: "https://github.com/starship/starship/releases/download/v#{version}/starship-x86_64-unknown-linux-musl.tar.gz"
   })
   source_sha256({
-       i686: 'bc31b4ab5edeba5cb6a38cbd9629266cf0a0accc03bd310b13dbdc3069c1f1eb',
-     x86_64: 'fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04'
+       i686: '6d219f2e561c58a455b8e95a11a05111bb09e582347f8e2e017cb28493450a12',
+     x86_64: 'e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168'
   })
 
   no_compile_needed
