@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_soupsieve < Pip
   description 'CSS selector library designed to be used with Beautiful Soup 4.'
   homepage 'https://github.com/facelessuser/soupsieve'
-  version "4.1.5-#{CREW_PY_VER}"
+  version "4.1.6-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '2802d6c00f316fa74510a78e9c59cf81170b3dd52d35056e9785331463d6c9e4',
-     armv7l: '2802d6c00f316fa74510a78e9c59cf81170b3dd52d35056e9785331463d6c9e4',
-       i686: '8c2f18bf97b5af27a3cb448cbd7a8d83e6e919dbcf1706c660210dee76eb0c7a',
-     x86_64: '43d038a67c4b006788e8c16d9cc5cd1415e05ea43457c86d69d72cdfe494db77'
+    aarch64: '5e349c606b314ae5e3a16fcaa1c247bec141976c0eb8fc09c771b612e111a469',
+     armv7l: '5e349c606b314ae5e3a16fcaa1c247bec141976c0eb8fc09c771b612e111a469',
+       i686: '89b2c07155d806fa4d94e6c2a8b87c0b5870a3d54907ac5d29ef4fbda183a700',
+     x86_64: '48843108651ee836427129b9e9925a84be8cc44b75a3ae38b69ee8419ca6617b'
   })
 
   depends_on 'python3' => :logical
