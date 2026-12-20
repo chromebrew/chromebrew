@@ -3,11 +3,11 @@ require 'package'
 class Live555 < Package
   description 'This code forms a set of C++ libraries for multimedia streaming, using open standard protocols (RTP/RTCP, RTSP, SIP).'
   homepage 'http://www.live555.com'
-  version '2026.12.04'
+  version '2026.12.19'
   license 'LGPL'
   compatibility 'all'
   source_url "https://download.live555.com/live.#{version}.tar.gz"
-  source_sha256 'de382d1270076a3b5cbf27954d990609b54985e887f4177f7172064afaa46888'
+  source_sha256 'a390b3fdf02a90c5fe97f067bd04db031f64e9f314cc15501c80cfc30e86ace3'
   binary_compression 'tar.zst'
 
   binary_sha256({
