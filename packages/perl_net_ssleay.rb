@@ -3,11 +3,11 @@ require 'buildsystems/perl'
 class Perl_net_ssleay < PERL
   description 'Net::SSLeay - Perl bindings for OpenSSL and LibreSSL'
   homepage 'https://metacpan.org/pod/Net::SSLeay'
-  version "1.98-#{CREW_PERL_VER}"
+  version "2.00-#{CREW_PERL_VER}"
   license 'BSD'
   compatibility 'all'
   source_url "https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-#{version.split('-')[0]}.tar.gz"
-  source_sha256 '72c438275fe298494b057d4cf7d15832d24a4f3360d8511083b835de64d21401'
+  source_sha256 '627696f75665d85f6ad0a1b46bbe1e2aec0d4e6a194d9b7168c81f477df8923f'
   binary_compression 'tar.zst'
 
   binary_sha256({
