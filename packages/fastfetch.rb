@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Fastfetch < CMake
   description 'Like Neofetch, but much faster because written in C'
   homepage 'https://github.com/fastfetch-cli/fastfetch'
-  version '2.73.0'
+  version '2.73.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/fastfetch-cli/fastfetch.git'
@@ -14,9 +14,9 @@ class Fastfetch < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eb8b73a1962de7f11d039a7bb257d4a85e9646598fdd7fc1ddb41577d1249b44',
-     armv7l: 'eb8b73a1962de7f11d039a7bb257d4a85e9646598fdd7fc1ddb41577d1249b44',
-     x86_64: '860a24c7fd4a1ebbbf730bcc966056560b91caf64a1138b37d3f74bf85533e0c'
+    aarch64: '5029c21a9a989f56adc627ba69ed837bc7fc56d54f12432c55e7c35c1b2029e1',
+     armv7l: '5029c21a9a989f56adc627ba69ed837bc7fc56d54f12432c55e7c35c1b2029e1',
+     x86_64: '6663d9ccc3f0270121fd96779e34971d4e596756a80d7b96a6ba7f9a43f639f9'
   })
 
   depends_on 'chafa' => :build

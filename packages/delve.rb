@@ -3,15 +3,15 @@ require 'package'
 class Delve < Package
   description 'Debugger for the Go programming language'
   homepage 'https://github.com/go-delve/delve'
-  version '1.27.2'
+  version '1.28.0'
   license 'MIT'
   compatibility 'i686 x86_64'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-       i686: '9f010e8f551350b1ff73abaf52094d22a6145c1a17e90f9a2bd79453bc942210',
-     x86_64: 'd1904a60539b596d847ddd74c5aa8f76a33b9f20fc1dee6b7e344565b2a8d686'
+       i686: '2fe29cab1e6f317f8b7ef0aa175f84dd9e31ccbe01fe48c5a404eb9b588effbf',
+     x86_64: '14a68044f096e06b6e813b2125131874e480436bac6a97f9af4adc8ced7bb021'
   })
 
   depends_on 'glibc' => :executable

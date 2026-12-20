@@ -3,7 +3,7 @@ require 'package'
 class Hunspell_es_us < Package
   description 'Diccionarios de español de Hunspell'
   homepage 'http://hunspell.github.io/'
-  version '26.8.4.1'
+  version '27.2.0.1'
   license 'MPL-1.1, GPL-2 and LGPL-2.1'
   compatibility 'all'
   source_url 'https://github.com/LibreOffice/dictionaries.git'
@@ -11,10 +11,10 @@ class Hunspell_es_us < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd7e1466e35c22201e2e8886ec4ead8978a63b883a1958b01cefb7212e7819736',
-     armv7l: 'd7e1466e35c22201e2e8886ec4ead8978a63b883a1958b01cefb7212e7819736',
-       i686: '3f0b4bb738bbe39901881b5c540f8b6a878cdc509c8bdac9ed452f06fc1f91dd',
-     x86_64: '84fc10afecc36b55c264ef722c9e3c5193e76eba3a7e32a7182aeb8095b0aa7f'
+    aarch64: 'a9f9adb257021bc7684e222f1db2aa1ed94705b61a67e8a506ee4f9cb63deda5',
+     armv7l: 'a9f9adb257021bc7684e222f1db2aa1ed94705b61a67e8a506ee4f9cb63deda5',
+       i686: '4914a5a4a5d544051243638ab5e1f27f4b0e67984abbac654b800d35b58f7109',
+     x86_64: 'bbbd69e4787b4b20b3c3252b12084dedd75431a6d7bdeca2f84d010d788ca3cd'
   })
 
   depends_on 'hunspell_base'
