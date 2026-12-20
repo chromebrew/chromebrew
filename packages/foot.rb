@@ -11,9 +11,9 @@ class Foot < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '09f0cdd1c0faad01fe8c4ed1b158a34e0a9fe46e9938503d845185e101d1d3ec',
-     armv7l: '09f0cdd1c0faad01fe8c4ed1b158a34e0a9fe46e9938503d845185e101d1d3ec',
-     x86_64: '2877cd074ee79685fd46566b46cc3cc5764718ba5c2deebe95662e3e7e67394a'
+    aarch64: 'feb15060430a9b9060fbb264c57e12c6af22d1da50358825456bd854669050eb',
+     armv7l: 'feb15060430a9b9060fbb264c57e12c6af22d1da50358825456bd854669050eb',
+     x86_64: 'fddf444397b06bc6066f5cc8ff0dcc20edde6409e396d6200c5f8c70b2889d7d'
   })
 
   def self.patch
