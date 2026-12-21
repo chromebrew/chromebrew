@@ -1,13 +1,13 @@
-# Total size: 10906411
+# Total size: 11193909
 /usr/local/bin/meson
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/licenses/COPYING
-/usr/local/lib/python3.15/site-packages/meson-1.12.1.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/licenses/COPYING
+/usr/local/lib/python3.15/site-packages/meson-1.13.0.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/mesonbuild/__init__.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/_pathlib.cpython-315.pyc
@@ -24,6 +24,7 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mconf.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mdevenv.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mdist.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/meson_pickle.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mesondata.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mesonlib.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/__pycache__/mesonmain.cpython-315.pyc
@@ -62,6 +63,7 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/backends.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/ninjabackend.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/nonebackend.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/rspfile.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/vs2010backend.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/vs2012backend.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/__pycache__/vs2013backend.cpython-315.pyc
@@ -74,6 +76,7 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/backends.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/ninjabackend.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/nonebackend.py
+/usr/local/lib/python3.15/site-packages/mesonbuild/backend/rspfile.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/vs2010backend.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/vs2012backend.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/backend/vs2013backend.py
@@ -169,6 +172,8 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/metrowerks.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/microchip.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/pgi.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/qcc.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/sdcc.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/tasking.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/ti.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/__pycache__/visualstudio.cpython-315.pyc
@@ -186,6 +191,8 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/metrowerks.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/microchip.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/pgi.py
+/usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/qcc.py
+/usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/sdcc.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/tasking.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/ti.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/compilers/mixins/visualstudio.py
@@ -308,6 +315,7 @@
 /usr/local/lib/python3.15/site-packages/mesonbuild/mconf.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/mdevenv.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/mdist.py
+/usr/local/lib/python3.15/site-packages/mesonbuild/meson_pickle.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/mesondata.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/mesonlib.py
 /usr/local/lib/python3.15/site-packages/mesonbuild/mesonmain.py
