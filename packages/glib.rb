@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Glib < Meson
   description 'GLib provides the core application building blocks for libraries and applications written in C.'
   homepage 'https://developer.gnome.org/glib'
-  version '2.90.1'
+  version '2.90.3'
   license 'LGPL-2.1'
   compatibility 'all'
   source_url 'https://gitlab.gnome.org/GNOME/glib.git'
@@ -11,10 +11,10 @@ class Glib < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3790beb5853dae72017a40d473ff7fbe2eb3418d4a42352d51f9fe56e6f662e0',
-     armv7l: '3790beb5853dae72017a40d473ff7fbe2eb3418d4a42352d51f9fe56e6f662e0',
-       i686: 'a0e0abfbbe46aaacf9a01793feddd98a92425d91b8f1cdf586efc6abf8609eed',
-     x86_64: '4ddbde486f9f05cdff1dfe516fbd329dede06586d638949d7dcdee5fa3120966'
+    aarch64: 'bc01afb094844fe2921c43e9896e332642924e63c69c0e7d45cb2042415315ed',
+     armv7l: 'bc01afb094844fe2921c43e9896e332642924e63c69c0e7d45cb2042415315ed',
+       i686: '3651f0362926b7ea7d567d95494df530f503fd939d7f7df0278e6554a8486870',
+     x86_64: 'a4acb646f537114dfafb648a17663b66b079be0d547e0fa6ff1a49ad9e3baa1d'
   })
 
   depends_on 'elfutils' => :executable
@@ -31,46 +31,6 @@ class Glib < Meson
   conflicts_ok # Conflicts with glib_stub.
   gnome
   no_strip if %w[aarch64 armv7l].include? ARCH
-
-  def self.patch
-    # See: https://gitlab.gnome.org/GNOME/glib/-/work_items/4068
-    # https://gitlab.gnome.org/GNOME/glib/-/commit/5b7f4b0403d29753d7c8c57f883e55a3366b0f0a
-    # Breaks python's LD_LIBRARY_PATH during this build step:
-    # Generating girepository/introspection/...h a custom command (wrapped by meson to set env)
-    File.write 'reverse_5b7f4b0403d29753d7c8c57f883e55a3366b0f0a.patch', <<~PATCH_EOF
-      --- b/girepository/introspection/meson.build
-      +++ a/girepository/introspection/meson.build
-      @@ -19,13 +19,6 @@
-
-       gi_gen_env_variables = environment()
-
-      -# Use currently built libraries to run g-ir-scanner and the various tools
-      -# this may not happen if we don't set the library paths.
-      -# FIXME: https://github.com/mesonbuild/meson/issues/16127
-      -gi_gen_env_variables.prepend(glib_exec_var_library_path,
-      -  fs.parent(libglib.full_path()), fs.parent(libgobject.full_path()),
-      -  fs.parent(libgmodule.full_path()), fs.parent(libgio.full_path()))
-      -
-       if 'address' in glib_sanitizers
-         gi_gen_env_variables.append(
-           'ASAN_OPTIONS', glib_exec_asan_option_ignore_preload, separator: ',')
-      --- b/meson.build
-      +++ a/meson.build
-      @@ -2727,11 +2727,9 @@
-       glib_exec_preloaded_env = {}
-
-       if host_system in ['ios', 'darwin']
-      -  glib_exec_var_library_path = 'DYLD_LIBRARY_PATH'
-         glib_exec_var_preload = 'DYLD_INSERT_LIBRARIES'
-         glib_exec_var_preload_separator = ':'
-       else
-      -  glib_exec_var_library_path = 'LD_LIBRARY_PATH'
-         glib_exec_var_preload = 'LD_PRELOAD'
-         glib_exec_var_preload_separator = ' '
-       endif
-    PATCH_EOF
-    system 'patch -Np1 -i reverse_5b7f4b0403d29753d7c8c57f883e55a3366b0f0a.patch' if version == '2.90.1'
-  end
 
   meson_options '-Dglib_debug=disabled \
     -Dselinux=disabled \
