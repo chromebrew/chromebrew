@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Motif < Autotools
   description 'Motif is a freely available source code distribution for the Motif user interface component toolkit.'
   homepage 'https://motif.ics.com/'
-  version '2.5.2'
+  version '2.6.0'
   license 'LGPL-2.1+ and MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/thentenaar/motif.git'
@@ -11,9 +11,9 @@ class Motif < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4a09405b3c5573fa557388cb0fc6a562100afe447bb451d34f752a2df6a86285',
-     armv7l: '4a09405b3c5573fa557388cb0fc6a562100afe447bb451d34f752a2df6a86285',
-     x86_64: '1b294be4e0909d9e49a37fa0d430a7b3bdc9cc7ac5e4f311294fd589d9cf59ac'
+    aarch64: '47e5cf00912cc37b7c9f04d77d8cc72ecf1aaab5fb279c6d9670561d40e6af74',
+     armv7l: '47e5cf00912cc37b7c9f04d77d8cc72ecf1aaab5fb279c6d9670561d40e6af74',
+     x86_64: '2b6c671649b4b10a3b540c466dee01b136afa23442704eaa6f3b412ddd038038'
   })
 
   depends_on 'check' => :build
