@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Libngtcp2 < CMake
   description 'Implementation of IETF QUIC protocol'
   homepage 'https://github.com/ngtcp2/ngtcp2'
-  version '1.26.0'
+  version '1.27.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/ngtcp2/ngtcp2.git'
@@ -14,10 +14,10 @@ class Libngtcp2 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c68a18fd99af1b4a2501c2c0efb631af3f6a820f1ec4dd579f8f1049a18f018c',
-     armv7l: 'c68a18fd99af1b4a2501c2c0efb631af3f6a820f1ec4dd579f8f1049a18f018c',
-       i686: '99d7af055d77dc6769aeda12efb1dabfe479121bccc3247d1d7b0f671bf7fffc',
-     x86_64: '4e7b78bd43e827c2b9adf937386fdd234eb83f1ef6d9f271b913e050e35578df'
+    aarch64: '3be202690f4927a32518265bcd2c7ff29ed457abb8c03eb4959cac36d6fe7bbc',
+     armv7l: '3be202690f4927a32518265bcd2c7ff29ed457abb8c03eb4959cac36d6fe7bbc',
+       i686: '6ea46753724084365f3f14dd2503928a964634fbb0ee4990a64e46ec802579fe',
+     x86_64: '36d03a5b22eaa8b0029252a31ff9dd063afeec4f174457a73d568bed6044d35d'
   })
 
   depends_on 'glibc' => :library
