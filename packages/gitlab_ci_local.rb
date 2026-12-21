@@ -3,11 +3,11 @@ require 'package'
 class Gitlab_ci_local < Package
   description 'Tired of pushing to test your .gitlab-ci.yml?'
   homepage 'https://github.com/firecow/gitlab-ci-local'
-  version '4.78.0'
+  version '4.79.1'
   license 'MIT'
   compatibility 'x86_64'
   source_url "https://github.com/firecow/gitlab-ci-local/releases/download/#{version}/gitlab-ci-local-linux-amd64.tar.gz"
-  source_sha256 '4b024dd04657a2805a44d802b0288da0020d0bbad655123d3f38d7b568b87369'
+  source_sha256 'ed61487afc8ff7a4dd1402e9c8fb1735295ae15018404cd89619120cf9188fa2'
 
   no_compile_needed
 
