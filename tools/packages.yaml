@@ -40,6 +40,11 @@ url: https://github.com/acquia/cli/releases
 activity: medium
 ---
 kind: url
+name: accountsservice
+url: https://gitlab.freedesktop.org/accountsservice/accountsservice/-/tags
+activity: low
+---
+kind: url
 name: acpi
 url: https://sourceforge.net/projects/acpiclient/files/acpiclient/
 activity: none
