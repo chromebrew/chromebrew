@@ -1,7 +1,7 @@
-# Total size: 569538
+# Total size: 574834
 /usr/local/bin/ansifilter
 /usr/local/bin/ansifilter-gui
-/usr/local/share/applications/ansifilter.desktop
+/usr/local/share/applications/io.gitlab.saalen.ansifilter.desktop
 /usr/local/share/bash-completion/completions/ansifilter
 /usr/local/share/doc/COPYING
 /usr/local/share/doc/ChangeLog.adoc
