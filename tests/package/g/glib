@@ -1,16 +1,16 @@
 #!/bin/bash
-gapplication help | head
+gapplication help | head -5
 gapplication version
 gdbus help
-gi-compile-repository -h
+gi-compile-repository -h | head -5
 gi-compile-repository --version
-gi-inspect-typelib -h
-gio --help | head
+gi-inspect-typelib -h | head -5
+gio --help | head -5
 gio --version
-gio-querymodules
-glib-compile-resources --help
+gio-querymodules | head -5
+glib-compile-resources --help | head -5
 glib-compile-resources --version
-glib-mkenums --help | head
+glib-mkenums --help | head -5
 glib-mkenums --version
-gobject-query --help
+gobject-query --help | head -5
 gresource help
