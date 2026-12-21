@@ -6,7 +6,7 @@ require 'buildsystems/rust'
 class Tex_fmt < RUST
   description 'An extremely fast LaTeX formatter written in Rust'
   homepage 'https://github.com/WGUNDERWOOD/tex-fmt'
-  version '0.5.8'
+  version '0.6.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/WGUNDERWOOD/tex-fmt.git'
