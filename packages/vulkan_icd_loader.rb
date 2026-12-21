@@ -11,9 +11,9 @@ class Vulkan_icd_loader < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f4137be8aabc53347b44925bf271f9522811f259dd37eef3a1a3791538b69d1a',
-     armv7l: 'f4137be8aabc53347b44925bf271f9522811f259dd37eef3a1a3791538b69d1a',
-     x86_64: '9c3333922b494bac001df8d0badd2994a46acfc1e5ed5a7c3c6b6a137d9788cb'
+    aarch64: 'e066c5094f86ace99243a2764e7ffd1e6d61a09fdb15be1a6dd4ad822ab6f0ad',
+     armv7l: 'e066c5094f86ace99243a2764e7ffd1e6d61a09fdb15be1a6dd4ad822ab6f0ad',
+     x86_64: '73b6acfef3e84a76bc8854aaa9ff4b6e6cdd8c1514d29769515ae7eadb8622dd'
   })
 
   depends_on 'glibc' => :library
