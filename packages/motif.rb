@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Motif < Autotools
   description 'Motif is a freely available source code distribution for the Motif user interface component toolkit.'
   homepage 'https://motif.ics.com/'
-  version '2.5.2'
+  version '2.6.0'
   license 'LGPL-2.1+ and MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/thentenaar/motif.git'
