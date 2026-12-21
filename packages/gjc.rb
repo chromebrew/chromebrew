@@ -3,12 +3,12 @@ require 'package'
 class Gjc < Package
   description 'Gajae-Code (gjc) is an external coding-agent harness'
   homepage 'https://github.com/Yeachan-Heo/gajae-code'
-  version '0.23.3'
+  version '0.23.4'
   license 'MIT'
   compatibility 'x86_64'
   min_glibc '2.29'
   source_url "https://github.com/Yeachan-Heo/gajae-code/releases/download/v#{version}/gjc-linux-x64"
-  source_sha256 'b04257a007becde5957465c2d3787d0e9557da5368bd669a7c27cf888c927551'
+  source_sha256 '85045e1d80011d0a4a64c3bd3335c1757336490de4e37a31c939aa286457fd18'
 
   no_compile_needed
 
