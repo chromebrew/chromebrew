@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Zsh < Autotools
   description 'Zsh is a shell designed for interactive use, although it is also a powerful scripting language.'
   homepage 'https://zsh.sourceforge.io/'
-  version '5.9.2'
+  version '5.9.3'
   license 'ZSH and GPL-2'
   compatibility 'all'
   source_url "https://downloads.sourceforge.net/project/zsh/zsh/#{version}/zsh-#{version}.tar.xz"
-  source_sha256 '36fa734374b44783582cec09bcd67822e2f992c779ec1624ab5596df078d2f81'
+  source_sha256 '460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26'
   binary_compression 'tar.zst'
 
   binary_sha256({
