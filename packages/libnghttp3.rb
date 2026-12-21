@@ -6,7 +6,7 @@ require 'buildsystems/cmake'
 class Libnghttp3 < CMake
   description 'HTTP/3 library written in C'
   homepage 'https://github.com/ngtcp2/nghttp3'
-  version '1.19.0'
+  version '1.20.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/ngtcp2/nghttp3.git'
@@ -14,10 +14,10 @@ class Libnghttp3 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '43a1aabd0c85afba425942ba6ef7ca5dd90b4c68258d7c9af9eebef92cfd4a09',
-     armv7l: '43a1aabd0c85afba425942ba6ef7ca5dd90b4c68258d7c9af9eebef92cfd4a09',
-       i686: '75671e1df472a313ada228b8de494c33248581ec6e98b6fd24252cf7cda7f4ef',
-     x86_64: '29dacdcd2352dd9dd490da2006fc5b341da22f161add18314dc05f737748915f'
+    aarch64: 'e844698dff30e8197fda5551ecc83c261a2f1052f7f6ac54e543c6569297bc75',
+     armv7l: 'e844698dff30e8197fda5551ecc83c261a2f1052f7f6ac54e543c6569297bc75',
+       i686: '5997d85eeed71d7167189fd2a7389e14601d355dfe0bc38e5ef6a3cfb0fc0806',
+     x86_64: '310a5ba0aa480a8509ebaac25b6506d0b851a9676bf5a6fa4e9298364e462d50'
   })
 
   depends_on 'glibc' => :library
