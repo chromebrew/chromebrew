@@ -1,0 +1,27 @@
+# Total size: 198615
+/usr/local/share/cmake/CopyrightTest/CopyrightTestConfig.cmake
+/usr/local/share/cmake/CopyrightTest/check_copyright.sh
+/usr/local/share/cmake/CoverageReport/CoverageReportConfig.cmake
+/usr/local/share/cmake/CoverageReport/EnableCoverageReport.cmake
+/usr/local/share/cmake/DoxygenBuilder/Doxyfile.in
+/usr/local/share/cmake/DoxygenBuilder/DoxygenBuilderConfig.cmake
+/usr/local/share/cmake/FormatCode/FormatCodeConfig.cmake
+/usr/local/share/cmake/FormatCode/formatcode.in
+/usr/local/share/cmake/FormatCode/formatcode_common.cmake
+/usr/local/share/cmake/FormatCode/formatcode_format.cmake.in
+/usr/local/share/cmake/FormatCode/formatcode_test.cmake.in
+/usr/local/share/cmake/FormatCode/unity-api.astyle
+/usr/local/share/cmake/FormatCode/unity-api.clang-format
+/usr/local/share/cmake/GDbus/GDbusConfig.cmake
+/usr/local/share/cmake/GMock/GMockConfig.cmake
+/usr/local/share/cmake/GObjectIntrospection/GObjectIntrospectionConfig.cmake
+/usr/local/share/cmake/GSettings/GSettingsConfig.cmake
+/usr/local/share/cmake/GdbusCodegen/GdbusCodegenConfig.cmake
+/usr/local/share/cmake/IncludeChecker/IncludeCheckerConfig.cmake
+/usr/local/share/cmake/IncludeChecker/deps
+/usr/local/share/cmake/IncludeChecker/include_checker.py
+/usr/local/share/cmake/Intltool/IntltoolConfig.cmake
+/usr/local/share/cmake/Lcov/LcovConfig.cmake
+/usr/local/share/cmake/QmlPlugins/QmlPluginsConfig.cmake
+/usr/local/share/cmake/Vala/ValaConfig.cmake
+/usr/local/share/cmake/gcovr/gcovrConfig.cmake
