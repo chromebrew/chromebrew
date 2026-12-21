@@ -11,10 +11,10 @@ class Zsh < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7758a2c5c8c6edc3c78ae334bdf416b7b0d84b5bb6683b56bec206f0c0ba8d8d',
-     armv7l: '7758a2c5c8c6edc3c78ae334bdf416b7b0d84b5bb6683b56bec206f0c0ba8d8d',
-       i686: '2ff55f857f7443e133b789c9755fa4e302893333f1b17fd67fe47354c0d4d874',
-     x86_64: '6510b27762d5d3138bbbca19aa537bbbd7c7d35d0fa3dbc8794fbd6760e267bd'
+    aarch64: '66f318c2a5666163dc00fcac20e4d014c706ab61aefd3f05b17f17ca737c09e2',
+     armv7l: '66f318c2a5666163dc00fcac20e4d014c706ab61aefd3f05b17f17ca737c09e2',
+       i686: '47a14cf6ee663206b0ebd63779dfdfd797e50e2946efa2088e422c19677bdc6f',
+     x86_64: '24cc9bd984ddee543bfbc7cc97a5b100c853dd76699afcbaa6fa3553cd9c8079'
   })
 
   depends_on 'gcc_lib' => :library
