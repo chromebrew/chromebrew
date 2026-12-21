@@ -6,7 +6,7 @@ require 'buildsystems/rust'
 class Tex_fmt < RUST
   description 'An extremely fast LaTeX formatter written in Rust'
   homepage 'https://github.com/WGUNDERWOOD/tex-fmt'
-  version '0.5.8'
+  version '0.6.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/WGUNDERWOOD/tex-fmt.git'
@@ -14,10 +14,10 @@ class Tex_fmt < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'b01918e5db63443df89778c5dd486b4842f200d6f74d831c2a4c6cc521fee22a',
-     armv7l: 'b01918e5db63443df89778c5dd486b4842f200d6f74d831c2a4c6cc521fee22a',
-       i686: '3f3662f3e6f979d2ded4730c5f8b2cf65f71749cf235cb682dd086d9655ca126',
-     x86_64: '20f100c26772e53ba3f81127ff3d6edf19773451de9b6f124aa896340d42f561'
+    aarch64: '2f7f2fcd7bf023cdfba287e569b61581aa1249b5400f2135168dd1b29244d824',
+     armv7l: '2f7f2fcd7bf023cdfba287e569b61581aa1249b5400f2135168dd1b29244d824',
+       i686: '89d2bbe40b22b6f0e567af4e0fdf07623929d8cac8cc2ef955dbc4ff45825445',
+     x86_64: 'd4d9a974315923c8babb69154abce941aa24baa0b27a5643dc3d23c12f33acf6'
   })
 
   depends_on 'gcc_lib' => :executable
