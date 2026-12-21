@@ -3,7 +3,7 @@ require 'package'
 class Nushell < Package
   description 'A new type of shell'
   homepage 'https://www.nushell.sh/'
-  version '0.117.0'
+  version '0.118.0'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.28'
@@ -13,9 +13,9 @@ class Nushell < Package
      x86_64: "https://github.com/nushell/nushell/releases/download/#{version}/nu-#{version}-x86_64-unknown-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: 'b60d26660a82e88c66f9cca1a7c39be90ba337245f83759dbf876734c7517795',
-     armv7l: 'b60d26660a82e88c66f9cca1a7c39be90ba337245f83759dbf876734c7517795',
-     x86_64: '33b907da92b0e80bd10fea9fa0e8a1624cabfebd89ee2568e365da3c492ffc68'
+    aarch64: 'a3c97365670e14a22857035b3e1c4749cdaad5f6ca1de525517684e9397f7626',
+     armv7l: 'a3c97365670e14a22857035b3e1c4749cdaad5f6ca1de525517684e9397f7626',
+     x86_64: '914a5c3ba77a5c9395400247fd132de523b94026c16ff26921434a7ecd67c010'
   })
 
   no_compile_needed
