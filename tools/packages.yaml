@@ -1120,6 +1120,11 @@ url: https://github.com/Kitware/CMake/releases
 activity: high
 ---
 kind: url
+name: cmake_extras
+url: https://gitlab.com/ubports/development/core/cmake-extras/-/tags
+activity: low
+---
+kind: url
 name: cmatrix
 url: https://github.com/abishekvashok/cmatrix/releases
 activity: low
