@@ -11,9 +11,9 @@ class Libxcrypt < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3b48a42c6c7ae9844eeb09dfe56e9a7c18898921a489c8d96bd4aa0db4253cf2',
-     armv7l: '3b48a42c6c7ae9844eeb09dfe56e9a7c18898921a489c8d96bd4aa0db4253cf2',
-       i686: '88a9146e9b8088d2516352893284957a594e1aa97411129272e4724ac5755b1c',
+    aarch64: 'b9a0db5021bcdbd7370d3eb2f073bcad3a210431ec14b8ab420ab5d1e2ecd894',
+     armv7l: 'b9a0db5021bcdbd7370d3eb2f073bcad3a210431ec14b8ab420ab5d1e2ecd894',
+       i686: 'c7302edd5860d24ae465cc1c8630191e4dd3e718b14a8b16925f2251b876fe9c',
      x86_64: '67f9ad390f2891a31ca957029ad8c3c65eefe79ce231a9c5038a9aed2cd60688'
   })
 
