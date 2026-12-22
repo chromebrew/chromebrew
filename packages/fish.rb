@@ -11,10 +11,10 @@ class Fish < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f1688bc1f080140a15dfb094b8eb6706e68747b0890681413d0bcb5c1a642e33',
-     armv7l: 'f1688bc1f080140a15dfb094b8eb6706e68747b0890681413d0bcb5c1a642e33',
-       i686: '55f0150cb87520064bc1b8b3bf97af6b9c26504436766ac2674bc368ea64abc7',
-     x86_64: '0dcc051c253dc780207730dc323c76410eaafc729dcacfac8ce7651088daab6a'
+    aarch64: '27e64614164ad83b9e8bbae2d26b48264bc3d5a63e3059b222c51214f0551bda',
+     armv7l: '27e64614164ad83b9e8bbae2d26b48264bc3d5a63e3059b222c51214f0551bda',
+       i686: 'e6b0dc24aa72065f4434ce74efa5104b2600e91c06c1b6a0750eac17569b2f9c',
+     x86_64: 'addf59998ce9b6c063dbf679f82c870319ddfbe14bc3ca94a1cb9fcc18704cd6'
   })
 
   depends_on 'gcc_lib' => :executable
