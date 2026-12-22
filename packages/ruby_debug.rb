@@ -10,10 +10,10 @@ class Ruby_debug < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0200d721aa8de313f9ad59414eed3d8ff2a00b2ce86435e943328f174cef3bde',
-     armv7l: '0200d721aa8de313f9ad59414eed3d8ff2a00b2ce86435e943328f174cef3bde',
-       i686: '6fd069fed8b83aac56b096ef3f48d201494499639920ec4bbd633b6537fcb080',
-     x86_64: '5e2d58af24a9f763a81bc8899fb59f83ba8fab1fd3adef5b3570f05b39f15d29'
+    aarch64: '1f2ab9c14e864dd557e85f52dd37b6fc143297fcd59a231e542f0a77cd2e5137',
+     armv7l: '1f2ab9c14e864dd557e85f52dd37b6fc143297fcd59a231e542f0a77cd2e5137',
+       i686: '98110b6e018613f62e926adc2181535639d0d7315ab21ce758489719a5a854c5',
+     x86_64: 'aeef83f6d332f123bd17eae18293cd22321fbceafa19b04408b3cb93489c5f62'
   })
 
   depends_on 'glibc' => :library
