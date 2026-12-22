@@ -1,4 +1,4 @@
-# Total size: 5520756
+# Total size: 5583913
 /usr/local/include/gmime-3.0/gmime/gmime-application-pkcs7-mime.h
 /usr/local/include/gmime-3.0/gmime/gmime-autocrypt.h
 /usr/local/include/gmime-3.0/gmime/gmime-certificate.h
@@ -66,7 +66,7 @@
 /usr/local/lib/libgmime-3.0.la
 /usr/local/lib/libgmime-3.0.so
 /usr/local/lib/libgmime-3.0.so.0
-/usr/local/lib/libgmime-3.0.so.0.214.1
+/usr/local/lib/libgmime-3.0.so.0.216.0
 /usr/local/lib/pkgconfig/gmime-3.0.pc
 /usr/local/share/gir-1.0/GMime-3.0.gir
 /usr/local/share/vala/vapi/gmime-3.0.deps
