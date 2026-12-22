@@ -16,6 +16,12 @@ class Tk < Autotools
      x86_64: 'da87c608f95e7b88aba6ac74e421359595e65a73b24741abc460128d6dc387aa'
   })
 
+  binary_sha256({
+    aarch64: '8d9a9dbbdabb8da61543a49d34fac357d9496fed5f66e5ae4d618042f5ad08ff',
+     armv7l: '8d9a9dbbdabb8da61543a49d34fac357d9496fed5f66e5ae4d618042f5ad08ff',
+     x86_64: '2e4c900d96f5ae9fb2a5d360b0f1f40344ddd6fb6105ca4e0fdd371b0f5224c3'
+  })
+
   depends_on 'fontconfig' => :library
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
@@ -23,6 +29,7 @@ class Tk < Autotools
   depends_on 'libx11' => :library
   depends_on 'libxext' => :library
   depends_on 'libxft' => :library
+  depends_on 'libxrender' => :library
   depends_on 'libxss' => :library
   depends_on 'tcl' => :executable
   depends_on 'zlib' => :library
@@ -30,7 +37,7 @@ class Tk < Autotools
   no_lto
 
   autotools_build_relative_dir 'unix'
-  autotools_pre_configure_options "CFLAGS='-I#{CREW_PREFIX}/include/tcl9.0'"
+  autotools_pre_configure_options "CFLAGS='-I#{CREW_PREFIX}/include/tcl#{version.rpartition('.')[0]}'"
   autotools_configure_options "--with-tcl=#{CREW_LIB_PREFIX} \
           --enable-threads \
           --#{ARCH == 'x86_64' ? 'enable' : 'disable'}-64bit"
@@ -39,7 +46,7 @@ class Tk < Autotools
     FileUtils.ln_s "#{CREW_PREFIX}/bin/wish#{version.rpartition('.')[0]}", "#{CREW_DEST_PREFIX}/bin/wish"
     if ARCH.eql?('x86_64')
       # FileUtils.mkdir_p  CREW_DEST_LIB_PREFIX
-      FileUtils.mv Dir["#{CREW_DEST_PREFIX}/lib/tk9.0/*"], "#{CREW_DEST_LIB_PREFIX}/tk9.0"
+      FileUtils.mv Dir["#{CREW_DEST_PREFIX}/lib/tk#{version.rpartition('.')[0]}/*"], "#{CREW_DEST_LIB_PREFIX}/tk#{version.rpartition('.')[0]}"
     end
     Dir['../library/*.tcl'].each do |tclpath|
       tcl = File.basename(tclpath)
