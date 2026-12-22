@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Simde < Meson
   description "Implementations of SIMD instruction sets for systems which don't natively support them."
   homepage 'https://simd-everywhere.github.io/blog/'
-  version '0.8.2'
+  version '0.8.4'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/simd-everywhere/simde.git'
