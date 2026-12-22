@@ -11,9 +11,9 @@ class Magic < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '51fc61d7e3e8ee1b173b152ec07e32e988acba418ab1816b9520f21b7b7249ec',
-     armv7l: '51fc61d7e3e8ee1b173b152ec07e32e988acba418ab1816b9520f21b7b7249ec',
-     x86_64: 'b618afbcbe4fa8559cc98ce724e6fbf5f2004eb49878fc09a9521f801ade61d4'
+    aarch64: '354766717e3e0da12809b900d7c019d35a3c1fb20a93a3c71fc9a415356f4f80',
+     armv7l: '354766717e3e0da12809b900d7c019d35a3c1fb20a93a3c71fc9a415356f4f80',
+     x86_64: '244083d728c6f8262ba921410fdb847654b92896ad927dbe20ab17b4543c7548'
   })
 
   depends_on 'cairo' => :executable
