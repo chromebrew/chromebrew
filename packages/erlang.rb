@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Erlang < Autotools
   description 'Erlang is a programming language used to build massively scalable soft real-time systems with requirements on high availability.'
   homepage 'https://www.erlang.org/'
-  version '29.2'
+  version '29.2.1'
   license 'Apache-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/erlang/otp.git'
@@ -11,9 +11,9 @@ class Erlang < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5583e7c47771400707872e70961d7c4b64b60f8b67e3b49ddd010fa1af347da1',
-     armv7l: '5583e7c47771400707872e70961d7c4b64b60f8b67e3b49ddd010fa1af347da1',
-     x86_64: '2e75d4ba6292d895f7e31f65fa9d94cfb27d70b008eba332c2b1f52ba859a3ae'
+    aarch64: '230526224fb0117dd9163bf1069a075fa5b364c985487649d882fcff1e9f20a0',
+     armv7l: '230526224fb0117dd9163bf1069a075fa5b364c985487649d882fcff1e9f20a0',
+     x86_64: '12bb634487bb9b018295063be67e94def3a5e036f8850affd92573398641a02d'
   })
 
   depends_on 'gcc_lib' => :library
