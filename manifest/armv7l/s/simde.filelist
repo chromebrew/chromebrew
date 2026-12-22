@@ -1,4 +1,4 @@
-# Total size: 8288565
+# Total size: 9229951
 /usr/local/include/simde/arm/neon.h
 /usr/local/include/simde/arm/neon/aba.h
 /usr/local/include/simde/arm/neon/abal.h
@@ -373,11 +373,13 @@
 /usr/local/include/simde/x86/avx512/dpwssd.h
 /usr/local/include/simde/x86/avx512/dpwssds.h
 /usr/local/include/simde/x86/avx512/expand.h
+/usr/local/include/simde/x86/avx512/expandloadu.h
 /usr/local/include/simde/x86/avx512/extract.h
 /usr/local/include/simde/x86/avx512/fixupimm.h
 /usr/local/include/simde/x86/avx512/fixupimm_round.h
 /usr/local/include/simde/x86/avx512/flushsubnormal.h
 /usr/local/include/simde/x86/avx512/fmadd.h
+/usr/local/include/simde/x86/avx512/fmaddsub.h
 /usr/local/include/simde/x86/avx512/fmsub.h
 /usr/local/include/simde/x86/avx512/fnmadd.h
 /usr/local/include/simde/x86/avx512/fnmsub.h
@@ -445,6 +447,7 @@
 /usr/local/include/simde/x86/avx512/srlv.h
 /usr/local/include/simde/x86/avx512/store.h
 /usr/local/include/simde/x86/avx512/storeu.h
+/usr/local/include/simde/x86/avx512/stream.h
 /usr/local/include/simde/x86/avx512/sub.h
 /usr/local/include/simde/x86/avx512/subs.h
 /usr/local/include/simde/x86/avx512/ternarylogic.h
@@ -455,6 +458,7 @@
 /usr/local/include/simde/x86/avx512/unpacklo.h
 /usr/local/include/simde/x86/avx512/xor.h
 /usr/local/include/simde/x86/avx512/xorsign.h
+/usr/local/include/simde/x86/bmi.h
 /usr/local/include/simde/x86/clmul.h
 /usr/local/include/simde/x86/f16c.h
 /usr/local/include/simde/x86/fma.h
