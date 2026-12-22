@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Libnghttp2 < CMake
   description 'library implementing HTTP/2 protocol'
   homepage 'https://nghttp2.org/'
-  version "1.71.0-#{CREW_PY_VER}"
+  version "1.72.0-#{CREW_PY_VER}"
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/nghttp2/nghttp2.git'
@@ -11,10 +11,10 @@ class Libnghttp2 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7b878398c26dd4a63e7adf3f0192fa6af029d21e142461e0230327c0e7f39805',
-     armv7l: '7b878398c26dd4a63e7adf3f0192fa6af029d21e142461e0230327c0e7f39805',
-       i686: '2870c80a63f1f49e4b05475da510447fe49ef6fc353f41365bd425b664cb034e',
-     x86_64: 'b2782668d333deb1d3076ed3d12fbd1d5b8f54b65aa2162d334811020f23f058'
+    aarch64: 'cfb4f20eb7705a68b06b92776286b7e5a936a2626d5500d11779f49d2f80ca77',
+     armv7l: 'cfb4f20eb7705a68b06b92776286b7e5a936a2626d5500d11779f49d2f80ca77',
+       i686: '470296d8419651376bce5c07a55072848e441a3a14ccdc2221028f7fa389cb7f',
+     x86_64: '16032d0a719c7cee0aa50a4508f56233c2756b0e39ec3dbe7fe316b3294aa8dd'
   })
 
   depends_on 'glibc' => :library
