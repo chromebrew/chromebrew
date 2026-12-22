@@ -2,7 +2,7 @@ require 'buildsystems/autotools'
 
 class Tcl < Autotools
   description 'Tcl (Tool Command Language) is a very powerful but easy to learn dynamic programming language, suitable for a very wide range of uses, including web and desktop applications, networking, administration, testing and many more.'
-  homepage 'http://www.tcl.tk/'
+  homepage 'https://www.tcl-lang.org/'
   version '9.1.0'
   license 'tcltk'
   compatibility 'all'
