@@ -11,9 +11,9 @@ class Simde < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ce3be32a98c661182e4470ba8eb618f7521a974cc3437d02d048bdc4fdb84582',
-     armv7l: 'ce3be32a98c661182e4470ba8eb618f7521a974cc3437d02d048bdc4fdb84582',
-     x86_64: '73aee39beff9d1e20ed78b9369da059e348d00a8330d62b70730d0c5844e862b'
+    aarch64: '7deea63c301be5932760716390d7c2d809f327e28a4b6aea11331af4c31e4bc8',
+     armv7l: '7deea63c301be5932760716390d7c2d809f327e28a4b6aea11331af4c31e4bc8',
+     x86_64: 'ae214e60954bf3accc278f3f48a409b89be3ed9e2a393395f811aa277bb04843'
   })
 
   depends_on 'glibc' # R
