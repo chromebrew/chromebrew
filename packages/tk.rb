@@ -2,12 +2,12 @@ require 'buildsystems/autotools'
 
 class Tk < Autotools
   description 'Tk is a graphical user interface toolkit that takes developing desktop applications to a higher level than conventional approaches.'
-  homepage 'https://tcl.tk'
-  version '9.0.4'
+  homepage 'https://www.tcl-lang.org'
+  version '9.1.0'
   license 'tcltk'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://downloads.sourceforge.net/project/tcl/Tcl/#{version}/tk#{version}-src.tar.gz"
-  source_sha256 'd7a146d2917eb8b5cc95276dbf0e3d03c7464d2b19c1675357857c989301dbb4'
+  source_sha256 '772ce7a97c07c2db4c957c93af7ab4dff4bd3037772836b6afbcd0974023b3d6'
   binary_compression 'tar.zst'
 
   binary_sha256({
