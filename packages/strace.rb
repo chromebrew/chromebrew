@@ -11,9 +11,9 @@ class Strace < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '01dffb8827a8602174f77133d7faa3d2987ca0119dea0c4bad28b48066650bd2',
-     armv7l: '01dffb8827a8602174f77133d7faa3d2987ca0119dea0c4bad28b48066650bd2',
-     x86_64: 'de26e9aaa914fd8cabf27a111ecd3086520e5495d2c3c8a8df3867024cceb236'
+    aarch64: '6c4e6a521b9d4f75d515ea8c77a41d1796f32b83f99302a988c83003d64b29ed',
+     armv7l: '6c4e6a521b9d4f75d515ea8c77a41d1796f32b83f99302a988c83003d64b29ed',
+     x86_64: '566d4c008958e74cc4e56a2884b47dd28a046ebc2d053d717feb6ef378256969'
   })
 
   depends_on 'elfutils' => :executable
