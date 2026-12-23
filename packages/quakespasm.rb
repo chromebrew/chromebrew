@@ -11,9 +11,9 @@ class Quakespasm < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '67f8a77193a1f335c1d9bf10d41eb91da573b2472c49e97b1ec0b27b56f933db',
-     armv7l: '67f8a77193a1f335c1d9bf10d41eb91da573b2472c49e97b1ec0b27b56f933db',
-     x86_64: '6c6cb9d2599172af49ceeb6a6f6e123e986a35c488c8f491cccb6d12d8fe1ddf'
+    aarch64: 'cc6916a96fd8338a3f17911981b807ee84cdd53c06a4141ac00226c54c52a89f',
+     armv7l: 'cc6916a96fd8338a3f17911981b807ee84cdd53c06a4141ac00226c54c52a89f',
+     x86_64: '1ec69842a927dff283b48b58c38ac2016db2405ce3a09273d32e6d127609a557'
   })
 
   depends_on 'freeglut' => :executable
