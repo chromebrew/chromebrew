@@ -1,4 +1,4 @@
-# Total size: 106380690
+# Total size: 107289255
 /usr/local/bin/create_backup_from_onprem
 /usr/local/bin/oci
 /usr/local/lib/python3.15/site-packages/alloy/__init__.py
@@ -37,15 +37,15 @@
 /usr/local/lib/python3.15/site-packages/interactive/prompt_session.py
 /usr/local/lib/python3.15/site-packages/interactive/supported_resource_types.py
 /usr/local/lib/python3.15/site-packages/interactive/utils.py
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/licenses/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/licenses/THIRD_PARTY_LICENSES.txt
-/usr/local/lib/python3.15/site-packages/oci_cli-3.99.0.dist-info/top_level.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/licenses/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/licenses/THIRD_PARTY_LICENSES.txt
+/usr/local/lib/python3.15/site-packages/oci_cli-3.99.1.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/oci_cli/__init__.py
 /usr/local/lib/python3.15/site-packages/oci_cli/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/oci_cli/__pycache__/cli.cpython-315.pyc
@@ -3038,7 +3038,9 @@
 /usr/local/lib/python3.15/site-packages/services/network_firewall/src/oci_cli_network_firewall/networkfirewall_cli_extended.py
 /usr/local/lib/python3.15/site-packages/services/network_firewall/tests/__init__.py
 /usr/local/lib/python3.15/site-packages/services/network_firewall/tests/__pycache__/__init__.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/services/network_firewall/tests/__pycache__/test_aurl_manual_inputs.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/services/network_firewall/tests/__pycache__/test_networkfirewall_cli_extended.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/services/network_firewall/tests/test_aurl_manual_inputs.py
 /usr/local/lib/python3.15/site-packages/services/network_firewall/tests/test_networkfirewall_cli_extended.py
 /usr/local/lib/python3.15/site-packages/services/network_load_balancer/__init__.py
 /usr/local/lib/python3.15/site-packages/services/network_load_balancer/__pycache__/__init__.cpython-315.pyc
