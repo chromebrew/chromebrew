@@ -3,11 +3,11 @@ require 'package'
 class Deno < Package
   description 'A secure runtime for JavaScript and TypeScript'
   homepage 'https://deno.land'
-  version '2.9.9'
+  version '2.9.10'
   license 'MIT'
   compatibility 'x86_64'
   source_url "https://dl.deno.land/release/v#{version}/deno-x86_64-unknown-linux-gnu.zip"
-  source_sha256 '96da89ab0779d69b8448930e5ec04b0313577a0efc6a7ed401e3fb01c5e8cf15'
+  source_sha256 '8e107a598f66d9d48f1999265db7a6e9fc4f3454c30a1a0fe5e02b7ea46f2cd4'
 
   depends_on 'gcc_lib' => :executable
   depends_on 'glibc' => :executable
