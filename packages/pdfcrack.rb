@@ -11,10 +11,10 @@ class Pdfcrack < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '021b66bc71dc94a89e2cb80cef566505fbf45baac2135b805952cdd9da38e048',
-     armv7l: '021b66bc71dc94a89e2cb80cef566505fbf45baac2135b805952cdd9da38e048',
-       i686: '0cf5afad35cdc32108a84a1b6629ead0b0d58f27fe4593f57374c3368446273d',
-     x86_64: '1d0dc532320ddb6ecdc188a192ebcee5519ce74429d79062ca2a96bc84532c3c'
+    aarch64: 'd5bc520d267545f51d5a23aead63398d72d64ca168ba575804b101144c6b5e17',
+     armv7l: 'd5bc520d267545f51d5a23aead63398d72d64ca168ba575804b101144c6b5e17',
+       i686: 'ed046ed27edc22f20950ed8ce26deacecd331ed5c9ac7740b26bb1122a01ad1a',
+     x86_64: 'b2f93f5d8e4e0cd7add5e4c02d56d1e19aca292e24d62fff6648492e580d171a'
   })
 
   depends_on 'glibc' => :executable
