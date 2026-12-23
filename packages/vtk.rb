@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Vtk < CMake
   description 'VTK is an open-source software system for image processing, 3D graphics, volume rendering and visualization.'
   homepage 'https://vtk.org/'
-  version '9.7.2'
+  version '9.7.3'
   license 'BSD-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.kitware.com/vtk/vtk.git'
@@ -11,9 +11,9 @@ class Vtk < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f30084d362f3145fe2f29346d781af3fb72568b58d46b30c35e79470f8184d1d',
-     armv7l: 'f30084d362f3145fe2f29346d781af3fb72568b58d46b30c35e79470f8184d1d',
-     x86_64: '02e173d576472dafba052621cf184602f89343d122d1cdd0c9cb12b47f7d99f8'
+    aarch64: 'acccca3896d28dd22dfe91924948da88446ad3916a3eece887ef680660b0f89d',
+     armv7l: 'acccca3896d28dd22dfe91924948da88446ad3916a3eece887ef680660b0f89d',
+     x86_64: '6926cb3f29a6db7168254b60edcfeda035baa1a0d70dbbe2295b138672380269'
   })
 
   depends_on 'gcc_lib' => :library
