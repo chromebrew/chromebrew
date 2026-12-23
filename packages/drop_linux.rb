@@ -3,11 +3,11 @@ require 'package'
 class Drop_linux < Package
   description "Linux sandboxing that doesn't get in your way"
   homepage 'https://droprun.sh/'
-  version '0.3.2'
+  version '0.4.0'
   license 'Apache-2.0'
   compatibility 'x86_64'
   source_url "https://github.com/wrr/drop/releases/download/v#{version}/drop-linux-amd64"
-  source_sha256 '5874e97ca06e95c286a82c7c2939456142f6ae7e06ff8f56b5930e2364ead8d5'
+  source_sha256 '8f995e9555a55f3358874016b5afb73829b2b11c1b3a66fda40dafba9d819fc6'
 
   depends_on 'passt'
 
