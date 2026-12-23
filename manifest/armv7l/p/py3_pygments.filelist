@@ -1,13 +1,13 @@
-# Total size: 9039696
+# Total size: 9054516
 /usr/local/bin/pygmentize
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/licenses/AUTHORS
-/usr/local/lib/python3.15/site-packages/pygments-2.21.0.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/licenses/AUTHORS
+/usr/local/lib/python3.15/site-packages/pygments-2.21.1.dist-info/licenses/LICENSE
 /usr/local/lib/python3.15/site-packages/pygments/__init__.py
 /usr/local/lib/python3.15/site-packages/pygments/__main__.py
 /usr/local/lib/python3.15/site-packages/pygments/__pycache__/__init__.cpython-315.pyc

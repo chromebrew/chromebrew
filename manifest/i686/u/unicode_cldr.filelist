@@ -1,4 +1,4 @@
-# Total size: 337935215
+# Total size: 339315405
 /usr/local/share/unicode/cldr/common/README.md
 /usr/local/share/unicode/cldr/common/annotations/README.md
 /usr/local/share/unicode/cldr/common/annotations/af.xml
@@ -2531,6 +2531,7 @@
 /usr/local/share/unicode/cldr/common/rbnf/km.xml
 /usr/local/share/unicode/cldr/common/rbnf/kn.xml
 /usr/local/share/unicode/cldr/common/rbnf/ko.xml
+/usr/local/share/unicode/cldr/common/rbnf/ku.xml
 /usr/local/share/unicode/cldr/common/rbnf/ky.xml
 /usr/local/share/unicode/cldr/common/rbnf/lb.xml
 /usr/local/share/unicode/cldr/common/rbnf/lo.xml
@@ -2736,6 +2737,17 @@
 /usr/local/share/unicode/cldr/common/supplemental/units.xml
 /usr/local/share/unicode/cldr/common/supplemental/windowsZones.xml
 /usr/local/share/unicode/cldr/common/testData/README.md
+/usr/local/share/unicode/cldr/common/testData/currency/README.md
+/usr/local/share/unicode/cldr/common/testData/currency/currencies.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_code_extended_numbers.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_code_modern_currencies.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_modern_locales.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_name_extended_numbers.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_name_modern_currencies.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_narrow_extended_numbers.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_narrow_modern_currencies.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_symbol_extended_numbers.tsv
+/usr/local/share/unicode/cldr/common/testData/currency/currencies_symbol_modern_currencies.tsv
 /usr/local/share/unicode/cldr/common/testData/datetime/README.md
 /usr/local/share/unicode/cldr/common/testData/datetime/datetime.json
 /usr/local/share/unicode/cldr/common/testData/datetime/skeletons.tsv
@@ -2935,6 +2947,7 @@
 /usr/local/share/unicode/cldr/common/testData/rbnf/km.ssv
 /usr/local/share/unicode/cldr/common/testData/rbnf/kn.ssv
 /usr/local/share/unicode/cldr/common/testData/rbnf/ko.ssv
+/usr/local/share/unicode/cldr/common/testData/rbnf/ku.ssv
 /usr/local/share/unicode/cldr/common/testData/rbnf/ky.ssv
 /usr/local/share/unicode/cldr/common/testData/rbnf/lb.ssv
 /usr/local/share/unicode/cldr/common/testData/rbnf/lo.ssv

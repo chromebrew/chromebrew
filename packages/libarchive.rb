@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Libarchive < CMake
   description 'Multi-format archive and compression library.'
   homepage 'https://www.libarchive.org/'
-  version "3.8.11-#{CREW_ICU_VER}"
+  version "3.8.12-#{CREW_ICU_VER}"
   license 'BSD, BSD-2, BSD-4 and public-domain'
   compatibility 'all'
   source_url 'https://github.com/libarchive/libarchive.git'
@@ -11,10 +11,10 @@ class Libarchive < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'adc1c93507b32489c97f43849e15b08a789bec9dced156ee6821051ea9f9d2cd',
-     armv7l: 'adc1c93507b32489c97f43849e15b08a789bec9dced156ee6821051ea9f9d2cd',
-       i686: '990f11022b86a66f925801114b694df64952065b4c271edb656ce85a2678d726',
-     x86_64: '0b30a5d54f31ae69b80f5610b7387ec49d278a91d70d4472d8e1d41d35b74589'
+    aarch64: 'c91886c773757e310790e043779ec2913d8b0da5feafe00676d41f23978a525d',
+     armv7l: 'c91886c773757e310790e043779ec2913d8b0da5feafe00676d41f23978a525d',
+       i686: '8ee377a5cc99f0599db232d8a08641f446df8e64908fb0f894b5cb90ab154317',
+     x86_64: 'd7695a2647961058e6bf38ab3e0caa84d81b2ad20af5801759e26864a23a8da5'
   })
 
   depends_on 'acl' => :library
