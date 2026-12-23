@@ -11,9 +11,9 @@ class Xterm < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'b8cb5d79279fe3e861f2083bc501a36f56a9be1851a16cbb9c16fe67de93087f',
-     armv7l: 'b8cb5d79279fe3e861f2083bc501a36f56a9be1851a16cbb9c16fe67de93087f',
-     x86_64: '52bc4cb1e82b02e846a938ecb2b23502031293db47917affb27eaf56d9cedb92'
+    aarch64: 'cdf39419d2a992114d1c314929ad501e1f5a88a187c7483485f30d9cef67a514',
+     armv7l: 'cdf39419d2a992114d1c314929ad501e1f5a88a187c7483485f30d9cef67a514',
+     x86_64: '367b7be2e75cbac08d60377c0926f3f782e513c142abf44ad2694d203e2f05a0'
   })
 
   depends_on 'fontconfig' => :executable
