@@ -3,11 +3,11 @@ require 'package'
 class Opencode < Package
   description 'The open source coding agent.'
   homepage 'https://opencode.ai/'
-  version '2.6.5'
+  version '2.6.7'
   license 'MIT'
   compatibility 'x86_64'
   source_url "https://github.com/sst/opencode/releases/download/v#{version}/opencode-linux-x64.tar.gz"
-  source_sha256 'cf5c94301005eb2691aa526a1fb5f2295ad87cea960b8c10af1efa3e0857c668'
+  source_sha256 '528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217'
 
   no_compile_needed
 
