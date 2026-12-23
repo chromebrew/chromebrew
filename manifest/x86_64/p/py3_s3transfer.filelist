@@ -1,12 +1,12 @@
-# Total size: 762504
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/NOTICE.txt
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/s3transfer-0.19.4.dist-info/top_level.txt
+# Total size: 762555
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/NOTICE.txt
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/s3transfer-0.19.5.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/s3transfer/__init__.py
 /usr/local/lib/python3.15/site-packages/s3transfer/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/s3transfer/__pycache__/bandwidth.cpython-315.pyc

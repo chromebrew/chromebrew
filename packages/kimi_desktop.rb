@@ -3,7 +3,7 @@ require 'package'
 class Kimi_desktop < Package
   description 'Kimi Code is an intelligent programming service provided specifically for developers'
   homepage 'https://www.kimi.com/code'
-  version '1.7.1'
+  version '1.7.2'
   license 'MIT'
   compatibility 'x86_64'
   min_glibc '2.28'

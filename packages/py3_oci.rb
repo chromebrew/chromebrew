@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_oci < Pip
   description 'Oracle Cloud Infrastructure Python SDK'
   homepage 'https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/'
-  version "2.195.0-#{CREW_PY_VER}"
+  version "2.195.1-#{CREW_PY_VER}"
   license 'UPL-1.0 or Apache-2.0'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3af09e0abb13638b0de401754034f9a9fc899fcbe5171d7d5b4d6489379833a4',
-     armv7l: '3af09e0abb13638b0de401754034f9a9fc899fcbe5171d7d5b4d6489379833a4',
-       i686: 'c8298de8f35e5217905756160032f2c6e26231c1c50408151a61afc477e4dae9',
-     x86_64: '27a934952e6bfaaf3e08c017a9ff5087fedb517d5fe2f132c16e959effe69e12'
+    aarch64: 'db37822f36f25a79a31d4df7ff89ff4363fe963cc29d03a00f031d5d37d8fc8a',
+     armv7l: 'db37822f36f25a79a31d4df7ff89ff4363fe963cc29d03a00f031d5d37d8fc8a',
+       i686: '4020f441b21278b14aeeaa02d3ae88444d3e22657e7e33b0f2edb14710588e6b',
+     x86_64: 'e7a6151afbf0707e23d9dd250aff5d9482d8959657a5a9726347063f9c39c46f'
   })
 
   depends_on 'py3_certifi'

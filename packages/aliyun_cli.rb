@@ -3,7 +3,7 @@ require 'package'
 class Aliyun_cli < Package
   description 'Alibaba Cloud CLI'
   homepage 'https://www.alibabacloud.com/help/en/cli/'
-  version '3.7.0'
+  version '3.7.1'
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'https://github.com/aliyun/aliyun-cli.git'
@@ -11,10 +11,10 @@ class Aliyun_cli < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '432e00f49c45df1006f8a00cd83242b0dcfa0687d1406609ad0f70d97e467296',
-     armv7l: '432e00f49c45df1006f8a00cd83242b0dcfa0687d1406609ad0f70d97e467296',
-       i686: 'd0a451f795286b25dd67fe319d5c8f8d54be1250266020c55db2988068ac492b',
-     x86_64: '4e781d101d512987148e74e4c6383302a87ec37454fddea45679f3ceaa343b1f'
+    aarch64: '254393e0c32cbd7ceb49a8fa2e9339fb14ac310b514691cfa9bcdc3bcd2182a3',
+     armv7l: '254393e0c32cbd7ceb49a8fa2e9339fb14ac310b514691cfa9bcdc3bcd2182a3',
+       i686: 'e2695eb2ac9778737d4736e5dff67784c7d020f076fe9ccdda8c16e3a45fcad1',
+     x86_64: '169636141d1667296ecfcd2956bc49287512a6cde45b4c11a4554b4241759052'
   })
 
   depends_on 'glibc' => :executable
