@@ -6,7 +6,7 @@ require 'buildsystems/python'
 class Py3_maturin < Python
   description 'Build and publish crates with pyo3, rust-cpython and cffi bindings'
   homepage 'https://github.com/PyO3/maturin'
-  version "1.16.0-#{CREW_PY_VER}"
+  version "1.17.0-#{CREW_PY_VER}"
   license 'Apache-2.0 OR MIT'
   compatibility 'all'
   source_url 'https://github.com/PyO3/maturin.git'
@@ -14,10 +14,10 @@ class Py3_maturin < Python
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e0364da3273b66ae817e83530e2a194cc9de7393444c9895cbf8b81fa8cef1bc',
-     armv7l: 'e0364da3273b66ae817e83530e2a194cc9de7393444c9895cbf8b81fa8cef1bc',
-       i686: 'de41110c9a7a17e31951c6566087fb2142b62e6f9d48744d0a54f8c51984fe6a',
-     x86_64: '67e497747adf41cc56124e7b7d13cc0a5012d1162e6cb2bdbde683455b3fe81b'
+    aarch64: '8ac3ee940dfdee547485cffa0683f125b7a1f8976f00cbd6e889c27d7bc8cae3',
+     armv7l: '8ac3ee940dfdee547485cffa0683f125b7a1f8976f00cbd6e889c27d7bc8cae3',
+       i686: '57e713a1f4c8dc5a6e4d1f7474d8d1c7a6f4c2a41958dc5f41474b3424216994',
+     x86_64: 'cf82a40603db88ab3d34bc1061b0b06bafb04a7e1757bf9494611bd3f66a0e48'
   })
 
   depends_on 'gcc_lib' => :executable
