@@ -11,9 +11,9 @@ class Gspell < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '2c0e2c355caace54fd195c919e499a1e666ec5ece0f2e8fd635fdf829ccfff3a',
-     armv7l: '2c0e2c355caace54fd195c919e499a1e666ec5ece0f2e8fd635fdf829ccfff3a',
-     x86_64: '9442b776cd33ff97bffc52d29723f8fd6259fde87578c7c15dc1b616cc238d41'
+    aarch64: '2a760316c1dfc01cf2159c484f0091d06c7a6f00cd33d22307fa7977e4af0615',
+     armv7l: '2a760316c1dfc01cf2159c484f0091d06c7a6f00cd33d22307fa7977e4af0615',
+     x86_64: '70b7b31ad9fcf219bd561757a1ebc2eca36bd09c530e6855a929b126e1efebd2'
   })
 
   depends_on 'aspell' => :build
@@ -37,8 +37,8 @@ class Gspell < Meson
 
   gnome
 
-  meson_options '-Dgobject_introspection=false \
+  meson_options '-Dgobject_introspection=true \
                  -Dgtk_doc=false \
                  -Dtests=false \
-                 -Dvapi=false'
+                 -Dvapi=true'
 end
