@@ -3,7 +3,7 @@ require 'package'
 class Quakespasm < Package
   description 'A modern, cross-platform Quake game engine based on FitzQuake.'
   homepage 'https://quakespasm.sourceforge.net/'
-  version '0.97.0'
+  version '0.97.1'
   license 'GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/sezero/quakespasm.git'
