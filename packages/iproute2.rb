@@ -6,11 +6,11 @@ require 'package'
 class Iproute2 < Package
   description 'IP Routing Utilities'
   homepage 'https://git.kernel.org/pub/scm/network/iproute2/iproute2.git'
-  version '7.3.0'
+  version '7.4.0'
   license 'GPL2'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://www.kernel.org/pub/linux/utils/net/iproute2/iproute2-#{version}.tar.xz"
-  source_sha256 '5c1789d290bba048a6135ed1ab81b0402dd0fb528d1f1421765c42b1fc3d6289'
+  source_sha256 '4aeec92e1997e8a01ed67dd3677f243dd8c4342f972e82e7cd57dfdad92ec250'
   binary_compression 'tar.zst'
 
   binary_sha256({
