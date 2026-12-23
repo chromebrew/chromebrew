@@ -11,10 +11,10 @@ class Live555 < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '964e67b1a67a434dc03a1f7e30378173285ef76574401638e9ada1e364b44c6d',
-     armv7l: '964e67b1a67a434dc03a1f7e30378173285ef76574401638e9ada1e364b44c6d',
-       i686: 'e366cfdcc31a7a84563561a9f5aa721f2f33beebc8f0fa26bd0e306176a6ffb6',
-     x86_64: '8251a0d1bdfa2f7d7dcdfa5a28c646a15a34d6f3f6cdae7930c75df940a28b30'
+    aarch64: '4e992d85a65d99ed7ed378d37663d7ed116ef1f9564506218d44bcf39c79eedc',
+     armv7l: '4e992d85a65d99ed7ed378d37663d7ed116ef1f9564506218d44bcf39c79eedc',
+       i686: '6d747a88eba42279c6699ff1080e1b92fa7ee210f99563c3aca476ba7fb5b759',
+     x86_64: 'd3f3518873b9cee220f5de458200dbe3143315c33312bcc95c0c7ce37c03c2f5'
   })
 
   depends_on 'gcc_lib' => :executable
