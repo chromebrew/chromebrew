@@ -10,10 +10,10 @@ class Py3_meson < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '93e76a8fb335ce11371f94a4b38c4e061c5003c43f7afcc0e5deae1108ad1b24',
-     armv7l: '93e76a8fb335ce11371f94a4b38c4e061c5003c43f7afcc0e5deae1108ad1b24',
-       i686: '740a0ff83deb9e52edfc00da5298ea093a2bf3ab58b95eb0a1bbca8253462b91',
-     x86_64: '940bd83abf79967e819c901e48dc7ce3c8891c1a889fe362deb70b6e9fb68325'
+    aarch64: '1fc44bfe07c605cf4655ab16de8e855a7b135f8e304ee1c13ff8b83784b59b79',
+     armv7l: '1fc44bfe07c605cf4655ab16de8e855a7b135f8e304ee1c13ff8b83784b59b79',
+       i686: 'b10c398451c41c7cac26f634711894b43fcb1a910eee96c6c1faaa494ae9befa',
+     x86_64: '7111b9c89f8696dd454c416c61b5f7f8ef5b3de555c302bf00a976b95b9e2228'
   })
 
   depends_on 'ninja'
