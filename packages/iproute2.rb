@@ -14,9 +14,9 @@ class Iproute2 < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '21912570f001a3865469b434df699169e88f55ae2d743212f0212c17283c4a65',
-     armv7l: '21912570f001a3865469b434df699169e88f55ae2d743212f0212c17283c4a65',
-     x86_64: '85dfc2375b535ffd67862eab9f2228b2da75fa07d77a2b8d14fdd342c89dc399'
+    aarch64: '577a1a0b52d2a2febeffb726cfec99323d4a130c0fd718d2f9a7fc29b634067b',
+     armv7l: '577a1a0b52d2a2febeffb726cfec99323d4a130c0fd718d2f9a7fc29b634067b',
+     x86_64: '7515946e334ca0c068544ac0e7ca2325d0998f5391bb6baf0c2f9677405e0af6'
   })
 
   depends_on 'elfutils' => :executable
