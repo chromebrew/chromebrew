@@ -3,7 +3,7 @@ require 'package'
 class Asdf < Package
   description 'Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more'
   homepage 'https://asdf-vm.com/'
-  version '0.20.2'
+  version '0.20.3'
   license 'MIT'
   compatibility 'i686 x86_64'
   source_url({
@@ -11,8 +11,8 @@ class Asdf < Package
       i686: "https://github.com/asdf-vm/asdf/releases/download/v#{version}/asdf-v#{version}-linux-386.tar.gz"
   })
   source_sha256({
-    x86_64: '6d45e6fab12f50a259b5643adf06a2e77af30a87300b4402440eda09af467a6d',
-      i686: '140141311f21a25882a1d2c419771449ed5dec1fffb01d323c115e741f3c3719'
+    x86_64: '25b1521a800d1f6b4428666e17bea39e6f6775823b0713695a884b0589ccab13',
+      i686: '41ed7637bf4baf4016b20f28ef82f46a64d4bf626a61b253c2f812f207950c29'
   })
 
   no_compile_needed
