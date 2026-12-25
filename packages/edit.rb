@@ -3,7 +3,7 @@ require 'package'
 class Edit < Package
   description 'A simple editor for simple needs.'
   homepage 'https://github.com/microsoft/edit'
-  version '2.0.0'
+  version '2.1.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/microsoft/edit.git'
@@ -11,14 +11,15 @@ class Edit < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '33192a2763cd52dce9d73a9bdb1a611e9666e12aec855aebf70b22e97710548a',
-     armv7l: '33192a2763cd52dce9d73a9bdb1a611e9666e12aec855aebf70b22e97710548a',
-       i686: 'bff933e27ffda8a7536984d96c38d4a53de1f00a651350f4e9d538f371de1e71',
-     x86_64: '4aa60ab9ea1e29a9b06023d3a91aaa588fadefba0e25e3d9b6375ed5b0af6794'
+    aarch64: '999376fbe830814077ad2b8d92ecb278c3fa3a0c7a32c1f383083b852cc905d6',
+     armv7l: '999376fbe830814077ad2b8d92ecb278c3fa3a0c7a32c1f383083b852cc905d6',
+       i686: 'ba41df119a83cb7dedf12f47657b9dfc986a6a56eb6967ff04cfe7a675781037',
+     x86_64: '8e0cdc82d697d751ab95387e6dcf945a7e13c0c3f9f073f9d0ed3487080238c0'
   })
 
   depends_on 'gcc_lib' => :executable
   depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
   depends_on 'rust' => :build
 
   def self.build
