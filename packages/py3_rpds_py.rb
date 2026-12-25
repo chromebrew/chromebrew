@@ -6,17 +6,17 @@ require 'buildsystems/pip'
 class Py3_rpds_py < Pip
   description 'Python bindings to the Rust rpds crate for persistent data structures'
   homepage 'https://github.com/crate-py/rpds'
-  version '2026.9.1'
+  version '2026.12.2'
   license 'MIT'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5c7e2c6e27a1856690b894bcab6554b0f6d3e4e2fb0466f313a0bab4b28dacc1',
-     armv7l: '5c7e2c6e27a1856690b894bcab6554b0f6d3e4e2fb0466f313a0bab4b28dacc1',
-       i686: '82029550a46607a6e6372bb2535a59954d9cb3905e4cba51c447ae9e160df83a',
-     x86_64: '53900c688cfd6e0c1f9a9c8e935ce845371ef6cec285bc2cf8c22c46d4c08c0c'
+    aarch64: '045a2b1e2f2c8bd99699223bb299c915c94f285f2401ec20856be0ee58bbda14',
+     armv7l: '045a2b1e2f2c8bd99699223bb299c915c94f285f2401ec20856be0ee58bbda14',
+       i686: 'f767dbd08b11efdbe602412f79740f5d92a1f49fcf756f22aee63846a3cbd9bd',
+     x86_64: 'c7ce7c3a58a810515b8f5c32426168c149b2a8078fc5e37420b5eae31d7e7394'
   })
 
   depends_on 'gcc_lib' => :library
