@@ -14,8 +14,8 @@ class Mold < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e77a0fb0921c811fc82623ee457f6923d3ce4f9a1437abab95e7a0203c70b8a5',
-     armv7l: 'e77a0fb0921c811fc82623ee457f6923d3ce4f9a1437abab95e7a0203c70b8a5',
+    aarch64: 'e649d5315f2c4ac58d8974c069967c00cd864fb3c43c2d2d549b6cc5b821ce06',
+     armv7l: 'e649d5315f2c4ac58d8974c069967c00cd864fb3c43c2d2d549b6cc5b821ce06',
        i686: '5a9866f294b4c6e353aa417f84c57824673e26a9825d2cfbef0c506b95dd6b8f',
      x86_64: 'ed1382d4416e4d648daf7d225d7806c636cfc7b2733ace5f4eee64c2fb17cfb8'
   })
