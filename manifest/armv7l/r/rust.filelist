@@ -1,6 +1,8 @@
-# Total size: 724372854
+# Total size: 724373334
 /home/chronos/user/.cargo
+/home/chronos/user/.cargo/env
 /home/chronos/user/.rustup
+/home/chronos/user/.rustup/settings.toml
 /usr/local/etc/bash.d/rust
 /usr/local/etc/env.d/rust
 /usr/local/share/bash-completion/completions/rustup
