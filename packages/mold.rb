@@ -6,7 +6,7 @@ require 'buildsystems/rust'
 class Mold < RUST
   description 'A Modern Linker'
   homepage 'https://github.com/rui314/mold'
-  version '3.0.0'
+  version '3.1.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/rui314/mold.git'
@@ -14,21 +14,20 @@ class Mold < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'e77a0fb0921c811fc82623ee457f6923d3ce4f9a1437abab95e7a0203c70b8a5',
-     armv7l: 'e77a0fb0921c811fc82623ee457f6923d3ce4f9a1437abab95e7a0203c70b8a5',
-       i686: '5a9866f294b4c6e353aa417f84c57824673e26a9825d2cfbef0c506b95dd6b8f',
-     x86_64: 'ed1382d4416e4d648daf7d225d7806c636cfc7b2733ace5f4eee64c2fb17cfb8'
+    aarch64: '7833997f5fbde6238aeeb847f820bf972f02eaaa0f9d67fd2e2f087a069d0844',
+     armv7l: '7833997f5fbde6238aeeb847f820bf972f02eaaa0f9d67fd2e2f087a069d0844',
+       i686: '91adc0974c67f3490e3b9fbdb67260ff19ad31b4c9a8f86205452e3e9965ce90',
+     x86_64: '5f9e23af8834fad134b988d9d914bf9c0807c40c84fae2d07eac75d7bb0cfe53'
   })
 
   depends_on 'gcc_lib' => :executable
-  depends_on 'gcc_lib' => :library
-  depends_on 'glibc' => :library
-  depends_on 'glibc_lib' => :library
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
   depends_on 'xxhash' => :build
+  depends_on 'zlib' => :build
   depends_on 'zlib' => :executable
-  depends_on 'zlib' => :library
+  depends_on 'zstd' => :build
   depends_on 'zstd' => :executable
-  depends_on 'zstd' => :library
 
   print_source_bashrc
 
