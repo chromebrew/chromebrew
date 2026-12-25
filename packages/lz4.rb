@@ -11,10 +11,10 @@ class Lz4 < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '163eb43ecd5c0955de31128d11ac4c7ae77d649c49c5222dbb77d74cbff90d89',
-     armv7l: '163eb43ecd5c0955de31128d11ac4c7ae77d649c49c5222dbb77d74cbff90d89',
-       i686: '9a14b63419ae37b5396c58127dcd3b869f5a13495f1cc5b0f539e98481d6be6e',
-     x86_64: 'b7ec39e95d7fa1bb1db740ab3340fcbdc4186cc4f60cc2de6c33fb7bf6e312be'
+    aarch64: '3d77b08a51ab30dd5a8de3d07876ccab2154525754d4dba0a74f87723c3e4405',
+     armv7l: '3d77b08a51ab30dd5a8de3d07876ccab2154525754d4dba0a74f87723c3e4405',
+       i686: 'f7a3fa61e52bf9fa211382781b6073130a8534caccb046881de6bef26a438106',
+     x86_64: 'e23c3463938f176880deb720b0563b514c031c8e4d266f31fd0d48f83e725e3c'
   })
 
   depends_on 'glibc' => :library
