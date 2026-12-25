@@ -21,14 +21,13 @@ class Mold < RUST
   })
 
   depends_on 'gcc_lib' => :executable
-  depends_on 'gcc_lib' => :library
-  depends_on 'glibc' => :library
-  depends_on 'glibc_lib' => :library
+  depends_on 'glibc' => :executable
+  depends_on 'glibc_lib' => :executable
   depends_on 'xxhash' => :build
+  depends_on 'zlib' => :build
   depends_on 'zlib' => :executable
-  depends_on 'zlib' => :library
+  depends_on 'zstd' => :build
   depends_on 'zstd' => :executable
-  depends_on 'zstd' => :library
 
   print_source_bashrc
 
