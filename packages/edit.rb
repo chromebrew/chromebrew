@@ -3,7 +3,7 @@ require 'package'
 class Edit < Package
   description 'A simple editor for simple needs.'
   homepage 'https://github.com/microsoft/edit'
-  version '2.0.0'
+  version '2.1.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/microsoft/edit.git'
