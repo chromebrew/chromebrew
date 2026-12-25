@@ -11,9 +11,9 @@ class Passt < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '34f9a049b134c023e068db62a84b7d225b3e8b129b6297a66a41cc84e7a2cdca',
-     armv7l: '34f9a049b134c023e068db62a84b7d225b3e8b129b6297a66a41cc84e7a2cdca',
-     x86_64: 'd7127e14bf6f12ae35a6f26e710be0625a6732d360e00aebc81df76db52c9b3c'
+    aarch64: 'e660cfdd23a1d4ede3f2b28fd1c47ac2c3006a983e158ea5726b56b2a4ea639c',
+     armv7l: 'e660cfdd23a1d4ede3f2b28fd1c47ac2c3006a983e158ea5726b56b2a4ea639c',
+     x86_64: '9060e5ec83501da93d6364d98a3c1546caed8f15adca7f171db71f55714dc92e'
   })
 
   depends_on 'glibc' => :executable
