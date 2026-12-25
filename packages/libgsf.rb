@@ -11,9 +11,9 @@ class Libgsf < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ec6374c0bbcd502bf57811dd06f1a13b45d3e4bbf772d743a7dc92d51dbe73b2',
-     armv7l: 'ec6374c0bbcd502bf57811dd06f1a13b45d3e4bbf772d743a7dc92d51dbe73b2',
-     x86_64: '9d840268bbabacab1289c466d5f41108cd9c98f9545a4e362eed47194e2e5226'
+    aarch64: '85f8ac22a91622a1431e2e53da6cf788ac78630ad0603ff5facd1feb17bc6de7',
+     armv7l: '85f8ac22a91622a1431e2e53da6cf788ac78630ad0603ff5facd1feb17bc6de7',
+     x86_64: '584c5d6d2d14e31ffbb6fad853975a5bcbf461297ff5e7d04db97e097b017c37'
   })
 
   depends_on 'bzip2' => :library
