@@ -3,7 +3,7 @@ require 'package'
 class Hugo < Package
   description 'Hugo is one of the most popular open-source static site generators.'
   homepage 'https://gohugo.io'
-  version %w[aarch64 armv7l x86_64].include?(ARCH) ? '0.173.0' : '0.101.0'
+  version %w[aarch64 armv7l x86_64].include?(ARCH) ? '0.173.1' : '0.101.0'
   license 'Apache-2.0, Unlicense, BSD, BSD-2 and MPL-2.0'
   compatibility 'all'
   min_glibc '2.29' if ARCH.eql?('x86_64')
@@ -14,10 +14,10 @@ class Hugo < Package
      x86_64: "https://github.com/gohugoio/hugo/releases/download/v#{version}/hugo_extended_#{version}_linux-amd64.tar.gz"
   })
   source_sha256({
-    aarch64: '8a289f5a7c9a116de27e85eff44c46ee94fdba769aa90ba0c781fc9c8366916b',
-     armv7l: '8a289f5a7c9a116de27e85eff44c46ee94fdba769aa90ba0c781fc9c8366916b',
+    aarch64: 'b5547d74552908630cc216b7054834da0e73904ddc572f52d9600e209495c977',
+     armv7l: 'b5547d74552908630cc216b7054834da0e73904ddc572f52d9600e209495c977',
        i686: '9ae794edd86415a611cae15fc72382ee6f2b729754e15319c144057a5457eaed',
-     x86_64: '9fbb26f0856f77526827852818a34afd336b7739cbb48a9780177741dd596f22'
+     x86_64: '0cc7262712d5e0da6a391c2d50d5aad54c49a7a42cb5e26c34a0ff7621eb3ab7'
   })
 
   no_compile_needed
