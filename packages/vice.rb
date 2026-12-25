@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Vice < Autotools
   description 'Emulates the C64, the C64DTV, the C128, the VIC20, practically all PET models, the PLUS4 and the CBM-II (aka C610/C510).'
   homepage 'https://vice-emu.sourceforge.io/'
-  version '3.10'
+  version '3.11'
   license 'GPL-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://downloads.sourceforge.net/project/vice-emu/releases/vice-#{version}.tar.gz"
-  source_sha256 '8e5bac18cbcb9f192380ad3ef881f8790f5b75c41d7b3da65d831985d864d6d1'
+  source_sha256 'e1a01e74b277e651b18a15a51d9a9c635bc976ce76ce678ca0009a1739250c96'
   binary_compression 'tar.zst'
 
   binary_sha256({
