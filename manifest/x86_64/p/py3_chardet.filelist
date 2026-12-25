@@ -1,18 +1,20 @@
-# Total size: 2961293
+# Total size: 3358533
 /usr/local/bin/chardetect
 /usr/local/lib64/python3.15/site-packages/650fdafa2468af73c11f__mypyc.cpython-315-x86_64-linux-gnu.so
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/INSTALLER
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/METADATA
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/RECORD
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/REQUESTED
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/WHEEL
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/entry_points.txt
-/usr/local/lib64/python3.15/site-packages/chardet-7.7.0.dist-info/licenses/LICENSE
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/INSTALLER
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/METADATA
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/RECORD
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/REQUESTED
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/WHEEL
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/entry_points.txt
+/usr/local/lib64/python3.15/site-packages/chardet-7.8.0.dist-info/licenses/LICENSE
 /usr/local/lib64/python3.15/site-packages/chardet/__init__.py
 /usr/local/lib64/python3.15/site-packages/chardet/__main__.py
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/__main__.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/_kernel.cpython-315.pyc
+/usr/local/lib64/python3.15/site-packages/chardet/__pycache__/_request.cpython-315.pyc
+/usr/local/lib64/python3.15/site-packages/chardet/__pycache__/_unicode_scripts.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/_utils.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/_version.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/cli.cpython-315.pyc
@@ -25,6 +27,8 @@
 /usr/local/lib64/python3.15/site-packages/chardet/__pycache__/universaldetector.cpython-315.pyc
 /usr/local/lib64/python3.15/site-packages/chardet/_kernel.cpython-315-x86_64-linux-gnu.so
 /usr/local/lib64/python3.15/site-packages/chardet/_kernel.py
+/usr/local/lib64/python3.15/site-packages/chardet/_request.py
+/usr/local/lib64/python3.15/site-packages/chardet/_unicode_scripts.py
 /usr/local/lib64/python3.15/site-packages/chardet/_utils.py
 /usr/local/lib64/python3.15/site-packages/chardet/_version.py
 /usr/local/lib64/python3.15/site-packages/chardet/cli.py
