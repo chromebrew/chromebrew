@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Xfce4_terminal < Meson
   description 'Modern terminal emulator primarily for the Xfce desktop environment'
   homepage 'https://docs.xfce.org/apps/xfce4-terminal/start'
-  version '1.2.0'
+  version '1.2.1'
   license 'GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.xfce.org/apps/xfce4-terminal.git'
