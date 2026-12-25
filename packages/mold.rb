@@ -6,7 +6,7 @@ require 'buildsystems/rust'
 class Mold < RUST
   description 'A Modern Linker'
   homepage 'https://github.com/rui314/mold'
-  version '3.0.0'
+  version '3.1.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/rui314/mold.git'
