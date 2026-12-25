@@ -1,4 +1,4 @@
-# Total size: 46605858
+# Total size: 48867773
 /usr/local/bin/c1541
 /usr/local/bin/cartconv
 /usr/local/bin/petcat
@@ -179,7 +179,7 @@
 /usr/local/share/vice/CBM-II/c64s.vpl
 /usr/local/share/vice/CBM-II/ccs64.vpl
 /usr/local/share/vice/CBM-II/chargen-901225-01.bin
-/usr/local/share/vice/CBM-II/chargen-901232-01.bin
+/usr/local/share/vice/CBM-II/chargen-901232-02.bin
 /usr/local/share/vice/CBM-II/chargen-901237-01.bin
 /usr/local/share/vice/CBM-II/cjam.vpl
 /usr/local/share/vice/CBM-II/colodore.vpl
@@ -389,10 +389,12 @@
 /usr/local/share/vice/VIC20/gtk3_pos.vkm
 /usr/local/share/vice/VIC20/gtk3_pos_de.vkm
 /usr/local/share/vice/VIC20/gtk3_pos_it.vkm
+/usr/local/share/vice/VIC20/gtk3_pos_uk.vkm
 /usr/local/share/vice/VIC20/gtk3_sym.vkm
 /usr/local/share/vice/VIC20/gtk3_sym_de.vkm
 /usr/local/share/vice/VIC20/gtk3_sym_fr.vkm
 /usr/local/share/vice/VIC20/gtk3_sym_it.vkm
+/usr/local/share/vice/VIC20/gtk3_sym_uk.vkm
 /usr/local/share/vice/VIC20/kernal.901486-02.bin
 /usr/local/share/vice/VIC20/kernal.901486-06.bin
 /usr/local/share/vice/VIC20/kernal.901486-07.bin
@@ -421,3 +423,39 @@
 /usr/local/share/vice/hotkeys/hotkeys-vsid.vhk
 /usr/local/share/vice/hotkeys/hotkeys-winvice-legacy.vhk
 /usr/local/share/vice/hotkeys/hotkeys.vhk
+/usr/local/share/vice/joymaps/gtk3_joymap_ds3.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds3_macos.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds3_scp_tools.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds3_windows_DsHidMini.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds3_windows_Sony.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds4.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds4_macos.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds4_windows.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds5.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_ds5_macos.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_logitech_x3dpro.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_logitech_x3dpro_windows.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_switch_pro.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_switch_pro_windows.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_thec64.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_thec64_windows.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_xbox_one.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_xbox_one_macos.vjm
+/usr/local/share/vice/joymaps/gtk3_joymap_xbox_one_windows.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_8bitdo_6b.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds3.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds3_windows_DsHidMini.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds3_windows_Sony.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds4.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds4_windows.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_ds5.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_keyrah_v3.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_logitech_x3dpro.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_logitech_x3dpro_windows.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_switch_pro.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_switch_pro_windows.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_thec64.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_thec64_windows.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_xbox360.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_xbox_one.vjm
+/usr/local/share/vice/joymaps/sdl_joymap_xbox_one_windows.vjm
