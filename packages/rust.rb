@@ -11,10 +11,10 @@ class Rust < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f2c8918e2d60167a75987bc9710dd0f47476debefe57c48aa1f9fd48a5eeb062',
-     armv7l: 'f2c8918e2d60167a75987bc9710dd0f47476debefe57c48aa1f9fd48a5eeb062',
-       i686: 'eb34ba41fc389254e2efb636e8c92f6cc5ab99208e68261ca3d41fd7f3f2b5a7',
-     x86_64: '5f287c9faa1e6ff2ab821595618177538e6febf1e333f4e0246b112a062bf464'
+    aarch64: '3ef54b8bbc396e868ada6083bff559fe145beb155ba42eecc4977027b59a856a',
+     armv7l: '3ef54b8bbc396e868ada6083bff559fe145beb155ba42eecc4977027b59a856a',
+       i686: 'd73b99b39b5effe1b5c484cdb915124043bd682ec9eb9117bc01d21fb7a400e6',
+     x86_64: 'b83a205c25bc3fd0e08376af6b8e103e5ba03abfe98dfa1717e13bc5f38046e5'
   })
 
   depends_on 'gcc_lib' => :library
