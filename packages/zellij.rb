@@ -14,7 +14,7 @@ class Zellij < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: 'd0f46ba6026084b0baa966531b8f1d88c5d4870c01ccb20799167eb314619aa3'
+     x86_64: '048a754da7378226169dabe6533db9714373b59ae6795f7eac2320e58394304f'
   })
 
   depends_on 'gcc_lib' => :executable
