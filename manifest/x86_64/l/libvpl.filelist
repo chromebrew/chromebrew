@@ -1,4 +1,4 @@
-# Total size: 20194773
+# Total size: 20226871
 /usr/local/etc/vpl/vars.sh
 /usr/local/include/vpl/mfx.h
 /usr/local/include/vpl/mfxadapter.h
@@ -27,7 +27,7 @@
 /usr/local/lib64/cmake/vpl/VPLConfigVersion.cmake
 /usr/local/lib64/libvpl.so
 /usr/local/lib64/libvpl.so.2
-/usr/local/lib64/libvpl.so.2.17
+/usr/local/lib64/libvpl.so.2.18
 /usr/local/lib64/pkgconfig/vpl.pc
 /usr/local/share/vpl/examples/api1x_core/legacy-decode/CMakeLists.txt
 /usr/local/share/vpl/examples/api1x_core/legacy-decode/License.txt
