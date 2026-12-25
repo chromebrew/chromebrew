@@ -16,8 +16,8 @@ class Py3_chardet < Pip
      x86_64: '116b21b50cf170c5b3674a39bf24dbf627d20bdbbef612300311bf782d48f7ef'
   })
 
-  depends_on 'glibc' => :library
-  depends_on 'glibc_lib' => :library
+  depends_on 'glibc' => :build
+  depends_on 'glibc_lib' => :build
   depends_on 'python3' => :logical
 
   no_source_build
