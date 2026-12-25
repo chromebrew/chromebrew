@@ -11,9 +11,9 @@ class Opencl_headers < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '36148ca22d9d64e32485a61e8b5b378ae0f8b72e08ab7b2e2030bec00058fed3',
-     armv7l: '36148ca22d9d64e32485a61e8b5b378ae0f8b72e08ab7b2e2030bec00058fed3',
-       i686: '876fa729669cb4b0b03f65aa5d5567cde6cd75c03bbba6df1cf5cf0a2c31ad08',
-     x86_64: '36e36e21b35cf17676625f7bd88d595ef485a17ca17dbc95fcda00c3f0f59bc3'
+    aarch64: '506582ec300058c0987dfeaed75b1b82d8b06e15bcb5bc009306e574fc8ed22f',
+     armv7l: '506582ec300058c0987dfeaed75b1b82d8b06e15bcb5bc009306e574fc8ed22f',
+       i686: 'a1dfd562b4db3f48d39cd76a4822b0405dd350c8fa52ff8fc29f78dabcc862ee',
+     x86_64: '64dccbc689f5a342a68c62e81f5c7d08e91abdf705669e6cc64019b61855c119'
   })
 end
