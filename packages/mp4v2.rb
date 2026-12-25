@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Mp4v2 < Autotools
   description 'MP4v2 Library: This library provides functions to read, create, and modify mp4 files'
   homepage 'https://code.google.com/archive/p/mp4v2/'
-  version '2.1.3'
+  version '2.1.4'
   license 'MPL-1.1'
   compatibility 'all'
   source_url 'https://github.com/enzo1982/mp4v2.git'
