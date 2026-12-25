@@ -7,11 +7,11 @@ class Libvpl < CMake
   license 'MIT'
   compatibility 'x86_64'
   source_url 'https://github.com/intel/libvpl.git'
-  git_hashtag "v#{version.split('-').first}"
+  git_hashtag "v#{version}"
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '37b60625bd80ec7ab1acb5bb271d229afbd6413dc55fff914d7603689350a5e3'
+     x86_64: '4d8a0cdd86a58f37b5708d813649568166e7cbc13d2d4f48bb76fd7c9d6295d8'
   })
 
   depends_on 'gcc_lib' => :library
