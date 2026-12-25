@@ -1,8 +1,10 @@
-# Total size: 36074516
+# Total size: 35722322
 /usr/local/bin/ld.mold
+/usr/local/bin/ld64.mold
 /usr/local/bin/mold
+/usr/local/bin/mold-lib
+/usr/local/bin/mold-link
 /usr/local/etc/env.d/mold
-/usr/local/lib/mold/mold-wrapper.so
 /usr/local/libexec/mold/ld
 /usr/local/share/doc/mold/LICENSE
 /usr/local/share/man/man1/ld.mold.1.zst

@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_gvdb < Pip
   description 'Python client for GVDB distributed vector database'
   homepage 'https://github.com/JonathanBerhe/gvdb'
-  version "0.38.0-#{CREW_PY_VER}"
+  version "0.39.1-#{CREW_PY_VER}"
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4d049714fa5028829b7d9552699affa7a885025fc631b90756c3d01edf1c6447',
-     armv7l: '4d049714fa5028829b7d9552699affa7a885025fc631b90756c3d01edf1c6447',
-       i686: '509084a12f7bd8587b6c4ec74eab676ad36423fb423d60cd0d60c5706b16fa75',
-     x86_64: '5918c765c327c0b5e959b47ec9e786a6cde85601f4706e793f9fe6affcd9bea3'
+    aarch64: '9e2ba5a23629d99fafd42a44e79f3067c426eb28bec82c7d06eeb854c870d5ed',
+     armv7l: '9e2ba5a23629d99fafd42a44e79f3067c426eb28bec82c7d06eeb854c870d5ed',
+       i686: 'f01e7a70e8f769d930d1e60e58c7568476ab7fbc2f87259d77402297681d4abc',
+     x86_64: '217c98f646c743d27e316fd31ec470acbf5ffe39ec7b63ad3e8c6c6c48030da7'
   })
 
   depends_on 'python3' => :logical
