@@ -3,11 +3,11 @@ require 'package'
 class Pdfcrack < Package
   description 'pdfcrack is a command line, password recovery tool for PDF-files.'
   homepage 'https://sourceforge.net/projects/pdfcrack/'
-  version '0.22'
+  version '0.23'
   license 'GPL-2'
   compatibility 'all'
   source_url "https://sourceforge.net/projects/pdfcrack/files/pdfcrack/pdfcrack-#{version}/pdfcrack-#{version}.tar.gz"
-  source_sha256 '4ecfa753181c88a5ea316d204dfc506e920a9d610db5e427fff37836395c3a67'
+  source_sha256 '7fa9e363ebd0cff468cb1b3f85008bfed0b56cc6b14b033a42b131e2b32022c3'
   binary_compression 'tar.zst'
 
   binary_sha256({
