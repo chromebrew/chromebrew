@@ -11,10 +11,10 @@ class Coreutils < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ac79ea5c5fa7e0901ffaad17d5ad5d9b45c78123f3d263a2531cf8ad954726a4',
-     armv7l: 'ac79ea5c5fa7e0901ffaad17d5ad5d9b45c78123f3d263a2531cf8ad954726a4',
-       i686: '91fdc86356fe80aa5798271fe78f0fbc80bf81f887fa35602843c10b0037cfd1',
-     x86_64: '4c96f5744cd154bf19d961b0d5c04299ca5b5915fbe6cf8e8fcd56dc240239cf'
+    aarch64: 'd6a5b7b6660cf268de6740c53a35ff076ddbdf84f75f1d23b6e6c52cd9e70b4b',
+     armv7l: 'd6a5b7b6660cf268de6740c53a35ff076ddbdf84f75f1d23b6e6c52cd9e70b4b',
+       i686: 'fc60d44be21ea62c45f3878caf5330073c2356d2ee64baaa10698710657fe416',
+     x86_64: '2e030b4d2874431eb5b58c8e09c077d54a845202f63f68a1f47579d83612f1e9'
   })
 
   depends_on 'acl' => :executable
