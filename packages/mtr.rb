@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Mtr < Autotools
   description "mtr combines the functionality of the 'traceroute' and 'ping' programs in a single network diagnostic tool."
   homepage 'https://www.bitwizard.nl/mtr/'
-  version '0.96'
+  version '0.97'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/traviscross/mtr.git'
