@@ -1,4 +1,4 @@
-# Total size: 68755335
+# Total size: 70939714
 /usr/local/bin/pnpm
 /usr/local/libexec/pnpm/dist/node-gyp-bin/node-gyp
 /usr/local/libexec/pnpm/dist/node_modules/abbrev/LICENSE
@@ -55,6 +55,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/bin/get-pnpm.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/corepack.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/downloadExecutable.js
+/usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/envPlaceholders.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/extractTarball.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/extractTarballMember.js
 /usr/local/libexec/pnpm/dist/node_modules/get-pnpm/lib/index.js
@@ -260,6 +261,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/bytes.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/codec.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/concat.js
+/usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/core.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/create.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/cwd-error.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/dealias.js
@@ -287,7 +289,6 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/replace.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/server/codecs.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/server/index.js
-/usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/server/index.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-absolute-path.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-dot-slash.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/commonjs/strip-trailing-slashes.js
@@ -304,6 +305,7 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/bytes.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/codec.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/concat.js
+/usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/core.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/create.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/cwd-error.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/dealias.js
@@ -331,7 +333,6 @@
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/replace.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/server/codecs.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/server/index.js
-/usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/server/index.min.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-absolute-path.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-dot-slash.js
 /usr/local/libexec/pnpm/dist/node_modules/tar/dist/esm/strip-trailing-slashes.js
