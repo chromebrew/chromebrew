@@ -3,12 +3,12 @@ require 'package'
 class Dbeaver < Package
   description 'Free Universal Database Tool'
   homepage 'https://dbeaver.io'
-  version '26.3.0'
+  version '26.3.1'
   license 'Apache-2.0'
   compatibility 'x86_64'
   min_glibc '2.30'
   source_url "https://github.com/dbeaver/dbeaver/releases/download/#{version}/dbeaver-ce-#{version}-linux-x86_64.tar.gz"
-  source_sha256 '3d0653a4afbf0ffc7e7927ea793f1a59afb245c48702b5db757b83fd963a02d5'
+  source_sha256 '3de6a4d26b847809701ba2c78bffb2691716b4ae73e8b59d9ad401462e465899'
 
   depends_on 'gtk3'
   depends_on 'xdg_base'
