@@ -1,4 +1,4 @@
-# Total size: 2199137
+# Total size: 2358743
 /usr/local/bin/xfce4-terminal
 /usr/local/bin/xfce4_terminal
 /usr/local/share/applications/xfce4-terminal-settings.desktop
@@ -48,8 +48,11 @@
 /usr/local/share/locale/is/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/it/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/ja/LC_MESSAGES/xfce4-terminal.mo
+/usr/local/share/locale/ka/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/kk/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/ko/LC_MESSAGES/xfce4-terminal.mo
+/usr/local/share/locale/la/LC_MESSAGES/xfce4-terminal.mo
+/usr/local/share/locale/lo/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/lt/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/lv/LC_MESSAGES/xfce4-terminal.mo
 /usr/local/share/locale/ms/LC_MESSAGES/xfce4-terminal.mo
