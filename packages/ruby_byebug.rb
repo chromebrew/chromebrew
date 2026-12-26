@@ -10,14 +10,15 @@ class Ruby_byebug < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '27ad307c9e7d2b42995709c43b2b1691cab696a7f7cf85e701792e9dc75f0fe8',
-     armv7l: '27ad307c9e7d2b42995709c43b2b1691cab696a7f7cf85e701792e9dc75f0fe8',
-       i686: '904b07651a49f2175d7850cdf951739ed591fc46907be705de254975ae6b7bc3',
-     x86_64: '0a2110371bc3fe6acdef442eedd788b5121f265c3d237a69e7380525fc96cd8a'
+    aarch64: 'a9360534e7f2e9b4e9799e5017388424a05a24160bb96e32df3ac780b99958de',
+     armv7l: 'a9360534e7f2e9b4e9799e5017388424a05a24160bb96e32df3ac780b99958de',
+       i686: '124b8698839256782bb405dcbd763e905ac336d1c4ebddeb03204511b7aab4c2',
+     x86_64: '7b7d0b082b55c0c7f9d551f832800544f32912f1b84816a166fb602f0c7bcf48'
   })
 
-  depends_on 'glibc' # R
-  depends_on 'ruby' # R
+  depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
+  depends_on 'ruby' => :library
 
   conflicts_ok
   gem_compile_needed
