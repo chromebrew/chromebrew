@@ -3,7 +3,7 @@ require 'package'
 class Ruby < Package
   description 'Ruby is a dynamic, open source programming language with a focus on simplicity and productivity.'
   homepage 'https://www.ruby-lang.org/en/'
-  version '4.0.10'
+  version '4.1.0'
   license 'Ruby-BSD and BSD-2'
   compatibility 'all'
   source_url 'https://github.com/ruby/ruby.git'
@@ -11,10 +11,10 @@ class Ruby < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5fa65a1257a16d3dcc855107f8f99c889b353f1b18427d988bda0a21ec71a986',
-     armv7l: '5fa65a1257a16d3dcc855107f8f99c889b353f1b18427d988bda0a21ec71a986',
-       i686: '77b0913e9dca2d2039d67dd152a5186c8eaa2cce907c538dfd40848606a3e356',
-     x86_64: 'cbd4640a8d2d0aa9e1a71d7a9496faca2d88afcb37c3046135930c94981af96e'
+    aarch64: '9e73d9e963030fdd19d800ac9218380ec1953be42048effe6d0c2e1ccbc99b89',
+     armv7l: '9e73d9e963030fdd19d800ac9218380ec1953be42048effe6d0c2e1ccbc99b89',
+       i686: '99edc6009dfecbcc2afdcc05a9d22da3f749b83fee355d0d77c02c64a1129b35',
+     x86_64: 'd69ef7506e8cd01b48799d6257ba994f4fc7a98f1db439ba334968c3606fe75f'
   })
 
   depends_on 'ca_certificates' => :logical
@@ -23,7 +23,7 @@ class Ruby < Package
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'gmp' => :library
-  depends_on 'libffi' # R
+  depends_on 'libffi' => :library
   depends_on 'libxcrypt' => :library
   depends_on 'libyaml' => :library
   depends_on 'openssl' => :library

@@ -10,15 +10,16 @@ class Ruby_zlib < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '2d7c16bc9796dde066488c67f526f7070042ee90943002bafedcf81a5ae4b53a',
-     armv7l: '2d7c16bc9796dde066488c67f526f7070042ee90943002bafedcf81a5ae4b53a',
-       i686: 'c4eb73056d16aa412b3d94a29de9190e880222d44daac7b28a354a33b56a76ec',
-     x86_64: '6ff4f5e44111d031b8dc47e4e341e2f430692affa538dfdaca246123657d5713'
+    aarch64: 'b050b6e7a6a5669a2c44d4387d4d916d4b1ce55b73d5022d301fc1886ff0d7a5',
+     armv7l: 'b050b6e7a6a5669a2c44d4387d4d916d4b1ce55b73d5022d301fc1886ff0d7a5',
+       i686: 'd854c4cbbfc833efac3c118ad5d6033e162efd93d93eee2bb57b555f0330dedd',
+     x86_64: 'c323b84a6b254612b47fb4812441f17dc232917bcd24821bed6539cf55368068'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
   depends_on 'zlib' => :library
 
   conflicts_ok

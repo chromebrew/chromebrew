@@ -10,14 +10,16 @@ class Ruby_fcntl < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'dce6f8f583be42db4e0fc13ff916af39a27788739c78c92fd626e218127e53d2',
-     armv7l: 'dce6f8f583be42db4e0fc13ff916af39a27788739c78c92fd626e218127e53d2',
-       i686: '5fb4646f2f3c9e86391b9aee1a3e01877477e9cac2361d2a90bd48cca1b17775',
-     x86_64: 'c124e7e0fde8831456c59101263283bd9cb3a3e8b3451d4f96bbcd413c45b700'
+    aarch64: '8a0523bd2d904d56572eeba6ad0af8b4676567dd3d3db531fb505d33d2433243',
+     armv7l: '8a0523bd2d904d56572eeba6ad0af8b4676567dd3d3db531fb505d33d2433243',
+       i686: '6023a43da50aa82f7fddb2c1b5e0469b1e24a1b51d8a4792fab64f5f207f374f',
+     x86_64: 'e9412dfe54feb036c84d7d5103040b6889183049e14d420673caffd3667b04ad'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

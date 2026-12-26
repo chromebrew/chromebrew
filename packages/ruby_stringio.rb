@@ -10,15 +10,16 @@ class Ruby_stringio < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '2e024c2bd8bb02b35f95a87d0cdf5b1c70098eaa163fa58e7704cbc427e6cf00',
-     armv7l: '2e024c2bd8bb02b35f95a87d0cdf5b1c70098eaa163fa58e7704cbc427e6cf00',
-       i686: 'fc7e1afa677542e27305499dcd98cc303c8dcd4ef11475f195ef551141364039',
-     x86_64: '209a77e1ba68236952920b3b53a294932e48f78c4202570c1c8a14d13afb5db3'
+    aarch64: '33b89d759005eddacb58ec73cd522665c89c9e2feb70cdc48a69e390356a45ec',
+     armv7l: '33b89d759005eddacb58ec73cd522665c89c9e2feb70cdc48a69e390356a45ec',
+       i686: '3bc838e2795f7f63298a05a5a91ad0f7c487fb137ccd1a9c654cc5cb1ef873ad',
+     x86_64: '31d7a76f0a4e359107b75a5d2936f4f13c5a371c32a0ebbfa25453d6d4dc1c0f'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

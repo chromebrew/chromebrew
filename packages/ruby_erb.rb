@@ -10,15 +10,16 @@ class Ruby_erb < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '478a7fad07401ec62e83561ab72bbbcf4837c5ac7094592bf6273c890ba8e672',
-     armv7l: '478a7fad07401ec62e83561ab72bbbcf4837c5ac7094592bf6273c890ba8e672',
-       i686: '9c18c69c618f55f6a4dd93fca578f79017a577b70cbd726958420cfcaee79720',
-     x86_64: '9b04d0188ecd97a2673aa2495343cd83b231c76d5e28cf634149512deff14a6b'
+    aarch64: '9c220592ec61fd65b9ed262b15edadee5cfa21b4764717974e30cab34fe33c54',
+     armv7l: '9c220592ec61fd65b9ed262b15edadee5cfa21b4764717974e30cab34fe33c54',
+       i686: 'c14e37722a6a2085d685a5d4d419ec6ff528889058272674a91bd33347332e45',
+     x86_64: '7f52e9718f15a7c6dae3d1a0985614f4b7ca6b02e8c03bec41a8843d3dab299d'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
   depends_on 'ruby_cgi' # R
 
   conflicts_ok

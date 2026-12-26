@@ -10,15 +10,16 @@ class Ruby_io_console < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'd2e2254950e7800c92a1afa6fb4497b477bd7186eacc45a649ba64926b42d0a5',
-     armv7l: 'd2e2254950e7800c92a1afa6fb4497b477bd7186eacc45a649ba64926b42d0a5',
-       i686: '6c18ba2c0ca457e8ff722e254922cec22d91b0e699179230039bf2a9f16167b0',
-     x86_64: '5d4ccfe906ce50c27c56c9b0f8583dc9a981c2a7ae62a7ce6b439a8b3b0934f4'
+    aarch64: '73755c252216999d6fd59bf8d91b9bb430cfc170610428aaa1060e2d3c0bef17',
+     armv7l: '73755c252216999d6fd59bf8d91b9bb430cfc170610428aaa1060e2d3c0bef17',
+       i686: '9fc2be577b3641d2aabb626d5bd687c1278212ecaadefb0d883e4e83f9f181f4',
+     x86_64: '02148eaa24758a6a4ad94304acf3f8dc2434ae4e0bbcc7d71f473450fb1e620e'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed
