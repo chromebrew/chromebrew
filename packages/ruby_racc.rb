@@ -10,14 +10,16 @@ class Ruby_racc < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'cbbbd3e0d2527efcd8202d38cd3310bf58a7a88ee6e1f080d4a0d36d6065c1eb',
-     armv7l: 'cbbbd3e0d2527efcd8202d38cd3310bf58a7a88ee6e1f080d4a0d36d6065c1eb',
-       i686: '3854dbcc451a4c3913da62afe0b4ed05f16a2805c43587a09e58c84d76b25fef',
-     x86_64: '3f5522004826d0ef99e0f248812e80338d8c1deadd198c22fb062ceb82e872d3'
+    aarch64: 'e2d46f1e8c4512950315ea22668d9d9c5c12eadc555680d5f19ac77196a6dda1',
+     armv7l: 'e2d46f1e8c4512950315ea22668d9d9c5c12eadc555680d5f19ac77196a6dda1',
+       i686: '125308dc3755432dc34571a23790fed0556712fca2dff41c251dc39c39cf12f6',
+     x86_64: 'e37bffeb155b4d8cf1a14ee85feb59840a3013d6fa338b2387469d1ba75c8e91'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

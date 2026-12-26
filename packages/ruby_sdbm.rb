@@ -10,14 +10,16 @@ class Ruby_sdbm < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '61d0da88da540206991566a5744eb633707721d50988140b9c7c20380f2eef83',
-     armv7l: '61d0da88da540206991566a5744eb633707721d50988140b9c7c20380f2eef83',
-       i686: 'ae8031479d3f8c611bcb28b8b7adca7058479891f6eca7a13cd451d0fcd56383',
-     x86_64: '5983723193ed335bb093ee8e5b954a412354100964d930b45314f48aa694b453'
+    aarch64: '0c72a386bd8ee622f046eed3ce905dc3504f337102ad50b279ee088306e4aae7',
+     armv7l: '0c72a386bd8ee622f046eed3ce905dc3504f337102ad50b279ee088306e4aae7',
+       i686: 'f748f1883353c7b18caac107e020f4657eedca7acbfd36471623e269bdf137d2',
+     x86_64: 'd8fd7c4003873b823b085d30af47dae673e287fc7fe179c8241c8e0a639dad37'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

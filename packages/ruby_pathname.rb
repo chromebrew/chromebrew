@@ -10,14 +10,16 @@ class Ruby_pathname < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0103a8cf67061c6406844c6471aa3b057668f8e9903331396c33a5e84cc48895',
-     armv7l: '0103a8cf67061c6406844c6471aa3b057668f8e9903331396c33a5e84cc48895',
-       i686: 'd436b0448b8ebce2501e36be9a5224eaeef94479a934bea78df997b6d77a02f0',
-     x86_64: '02f0529825126878ebb1dca4d0330fb1de772993479c6d4c64a201db8b407329'
+    aarch64: '8e576e92079eabe1255c3b6f668ccb5d26ad788ccdbc51d853e43cf12cf465db',
+     armv7l: '8e576e92079eabe1255c3b6f668ccb5d26ad788ccdbc51d853e43cf12cf465db',
+       i686: 'a6456fcd1b6072b46fb8c26a06a4103ae525312d8bb64c7d86ae29ffca385304',
+     x86_64: '8af3551b399da4a94f77f382085cb199d63ea23a2789dfac8cfe1075da81dfeb'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

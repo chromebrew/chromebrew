@@ -10,16 +10,17 @@ class Ruby_openssl < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0732bb18041227528e0271dc9abc4712cd768fe8fead4d8a8559bc6ed6643705',
-     armv7l: '0732bb18041227528e0271dc9abc4712cd768fe8fead4d8a8559bc6ed6643705',
-       i686: 'f913b932f3c0cd7b85f0e4ce5a96f9db49489fdd1f004279061065e0bd47a670',
-     x86_64: 'c2736eee8624e510ce9152b3f857899ba915159b8266f7fd4ad1fd73b8d4ff58'
+    aarch64: '3392319d305c4d7597f927708bd2914008aed64e3b4ca56b4a122c405d2268d2',
+     armv7l: '3392319d305c4d7597f927708bd2914008aed64e3b4ca56b4a122c405d2268d2',
+       i686: 'e4dc8f828ccca1d89f65da942eb8c80be378b83850b761efdab7876cc888a436',
+     x86_64: 'b93b802b89694c6b1543fd3c0baff73406e2c28d6ac16cbd15f36192695a0f05'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'openssl' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

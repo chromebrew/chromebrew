@@ -10,14 +10,16 @@ class Ruby_syslog < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'da6e707a2a116f24ff24551d50ad0a9d6819ff31c6e7bd257e47c2b3d0d48dfc',
-     armv7l: 'da6e707a2a116f24ff24551d50ad0a9d6819ff31c6e7bd257e47c2b3d0d48dfc',
-       i686: 'f49bf992a4f666abd4bab2aa98ed9d6cb49f5636e0b3141ad797046d3e1cfff0',
-     x86_64: 'd66baa5fa2bdbd08f995f2d65657e5e68bfaa7abbc626fbdb61bac5539ff1844'
+    aarch64: '4698a9c11d2cc3efdb12cc164da57bcc92145df91e6180bfef4c39bac053a70c',
+     armv7l: '4698a9c11d2cc3efdb12cc164da57bcc92145df91e6180bfef4c39bac053a70c',
+       i686: 'a22ae0e5128ee3cb450b7b77facd70e9ec4cb8c624a20e47008f5776695dd561',
+     x86_64: '18681d3cae7454ea5da662b1a0c637668c29932f6b4a95a3c759b79d529dec8f'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

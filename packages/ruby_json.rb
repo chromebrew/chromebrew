@@ -10,15 +10,16 @@ class Ruby_json < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'fa8531e9c87fb16f69433988468318b78b7be5fd5163395473baaa2e3c63fc35',
-     armv7l: 'fa8531e9c87fb16f69433988468318b78b7be5fd5163395473baaa2e3c63fc35',
-       i686: '13d351ad5e364ce1de7e58019caeb872476ac6b9aa50120c935279f843df4934',
-     x86_64: '3cf5d8ff4d79ec040ccb619ea76b4c1403cf3ee144c46a531a0d9687e2030ff3'
+    aarch64: 'c623712dfbb729e7dc477a2ac2651bc554eea45fef4d62058a278226fd0cafc4',
+     armv7l: 'c623712dfbb729e7dc477a2ac2651bc554eea45fef4d62058a278226fd0cafc4',
+       i686: 'fd39992046b3e8a9646d02987d65ccfce38bbe4984351cd401eccc597d180b61',
+     x86_64: '85e28347b914f376852b97d6eafb3ea07cf359f36a533533bb11b883533a5452'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed
