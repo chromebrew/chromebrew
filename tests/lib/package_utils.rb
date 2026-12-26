@@ -90,6 +90,31 @@ class PackageUtilsTest < Minitest::Test
     refute(PackageUtils.compatible?(pkg))
   end
 
+  def test_incompatible_reason_glibc_equal_to_limits
+    # A package whose minimum and maximum glibc equal the current libc version is compatible, so there is no reason to report.
+    pkg = Class.new(Package)
+    pkg.name = 'glibc_limits_package'
+    pkg.instance_eval do
+      compatibility 'all'
+      min_glibc LIBC_VERSION
+      max_glibc LIBC_VERSION
+    end
+    assert(PackageUtils.compatible?(pkg))
+    assert_empty(PackageUtils.incompatible_reason(pkg))
+  end
+
+  def test_incompatible_reason_max_glibc
+    # The reason for an exceeded maximum glibc reports the maximum glibc version.
+    pkg = Class.new(Package)
+    pkg.name = 'max_glibc_package'
+    pkg.instance_eval do
+      compatibility 'all'
+      min_glibc '2.0'
+      max_glibc '2.1'
+    end
+    assert_equal(["ChromeOS is currently running glibc #{LIBC_VERSION}, but the maximum version for max_glibc_package is 2.1."], PackageUtils.incompatible_reason(pkg))
+  end
+
   def test_compatible_conflicts_with
     # A package that conflicts with a package that is not installed is compatible.
     pkg = Class.new(Package)
