@@ -1,9 +1,8 @@
-# Total size: 2062679
+# Total size: 661687
 /usr/local/bin/img2sixel
 /usr/local/bin/libsixel-config
 /usr/local/bin/sixel2png
 /usr/local/include/sixel.h
-/usr/local/lib64/libsixel.a
 /usr/local/lib64/libsixel.so
 /usr/local/lib64/libsixel.so.1
 /usr/local/lib64/libsixel.so.1.0.0

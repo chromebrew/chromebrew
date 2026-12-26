@@ -1,0 +1,7 @@
+#!/bin/bash
+img2sixel -H | head
+img2sixel -V | head
+libsixel-config --help | head
+libsixel-config --version
+sixel2png -H
+sixel2png -V | head
