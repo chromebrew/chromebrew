@@ -11,10 +11,10 @@ class Sccache < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '391df6c93089a6848eea5ad9449ba77d9ff55560bf428d4c7271427d9b315212',
-     armv7l: '391df6c93089a6848eea5ad9449ba77d9ff55560bf428d4c7271427d9b315212',
-       i686: '013b84686460d6c1c2f6c19d8dbc742eec77d8b5878767d829ed9b9387c879ff',
-     x86_64: 'ba1ce5aea054df63cd518605433bed4b120b71b56a4a146e2a1399431d36abd1'
+    aarch64: 'bc70e5c2e3dca556e99514ccb7a15f2b3e12425f52f69edbf2ed5f38cfa05de2',
+     armv7l: 'bc70e5c2e3dca556e99514ccb7a15f2b3e12425f52f69edbf2ed5f38cfa05de2',
+       i686: '509040bc1d75f9a2c678c37fa7d2d545b43a61bfa651762606d7872215d52d79',
+     x86_64: '80143677d897f706abda83808dfdaf95d3f97ef5925a17d29edae60daa718c8c'
   })
 
   depends_on 'gcc_lib' => :executable
