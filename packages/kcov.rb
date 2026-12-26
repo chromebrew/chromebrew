@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Kcov < CMake
   description 'Kcov is a code coverage tester for compiled programs, Python scripts and shell scripts.'
   homepage 'http://simonkagstrom.github.io/kcov/'
-  version '43'
+  version '44'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/SimonKagstrom/kcov.git'
