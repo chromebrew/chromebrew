@@ -3,11 +3,11 @@ require 'buildsystems/meson'
 class Zathura < Meson
   description 'zathura is a highly customizable and functional PDF document viewer'
   homepage 'https://pwmt.org/projects/zathura/'
-  version '2026.10.23'
+  version '2026.12.22'
   license 'ZLIB'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://pwmt.org/projects/zathura/download/zathura-#{version}.tar.xz"
-  source_sha256 '29a0931527f63c832f50eeef169d885a5db52a3a9e13b12a3a7beca9aaf63d2d'
+  source_sha256 '9bf287fb0ebd79f6dd1cd370612f6ab12a429acae1c351044547aeec781ba705'
   binary_compression 'tar.zst'
 
   binary_sha256({
