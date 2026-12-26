@@ -3,7 +3,7 @@ require 'package'
 class Bottom < Package
   description 'Yet another cross-platform graphical process/system monitor.'
   homepage 'https://github.com/ClementTsang/bottom'
-  version '0.16.0'
+  version '0.16.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.28'
@@ -13,9 +13,9 @@ class Bottom < Package
      x86_64: "https://github.com/ClementTsang/bottom/releases/download/#{version}/bottom_x86_64-unknown-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: '5d4222265f691f8fff8a9f235a12646cff552b4e77c4b37828ca72ca533d1fda',
-     armv7l: '5d4222265f691f8fff8a9f235a12646cff552b4e77c4b37828ca72ca533d1fda',
-     x86_64: '4d81e693b797f73e9c12afbf10d808ca03d0ebfc3d3c9ea0dfaae849508dcf2c'
+    aarch64: 'a4b1b4b8ab3e3304b9be0c4e02d188f3602f3ebd120f2adeda6ee03304e33a50',
+     armv7l: 'a4b1b4b8ab3e3304b9be0c4e02d188f3602f3ebd120f2adeda6ee03304e33a50',
+     x86_64: '7e0b3307950d458a97dd0a764a1c9a9427d61eb43d8e314e092059149f325b16'
   })
 
   no_compile_needed
