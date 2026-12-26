@@ -10,10 +10,10 @@ class Py3_speechrecognition < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'd532d56c02affe4d2baef5bee6622e77126816d3a3d0738bcdd6fb38cd360791',
-     armv7l: 'd532d56c02affe4d2baef5bee6622e77126816d3a3d0738bcdd6fb38cd360791',
-       i686: '0fe9526ebca5f8f859e000cd3f6d8aa74e1bb3d42c550edc07365a23e2c3da50',
-     x86_64: 'ee00576ff7809c96f57bb9990bd3c953dc8deba8671b0545c5ec1127f83ee54c'
+    aarch64: 'bad3ae26ddac4f2292f091409f78ddca41c88c9888edf62cc070b05b0332d454',
+     armv7l: 'bad3ae26ddac4f2292f091409f78ddca41c88c9888edf62cc070b05b0332d454',
+       i686: '20a8facef9f163cd1aa5d02060e25d3cffd2ddaa3ba2651b5177e0a3114c9ee6',
+     x86_64: '135df8500c226af73ad8b253f8eaed6394d2b992a1bd4bfcbf202cd5ea6f9a81'
   })
 
   depends_on 'glibc' => :executable
