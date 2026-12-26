@@ -10,15 +10,16 @@ class Ruby_prism < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0d78a9dc3955181b466cb90a13776e53f8749d577a568a1b56c267a25e685f44',
-     armv7l: '0d78a9dc3955181b466cb90a13776e53f8749d577a568a1b56c267a25e685f44',
-       i686: '243fa108b80805714d369b9112e4f570352af2e7fa937322c437faac6080da7b',
-     x86_64: 'ae903345181d2bb10675e9b8cb534e33f1608621b8d3988a5e1dc71b8ed4ad7c'
+    aarch64: '15f2245a356130fc37204e48dc52d4dfe9c6596dd51e1ffc6a05d2debd2f6df7',
+     armv7l: '15f2245a356130fc37204e48dc52d4dfe9c6596dd51e1ffc6a05d2debd2f6df7',
+       i686: 'bf16279189780c415839fe85ac3fb7f3724315dd10b5241917e15ee29a4e2bba',
+     x86_64: 'b5d8348037e5031b38f3d1e88ee697feaa165466b3424ece2e0bc63b069204e4'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

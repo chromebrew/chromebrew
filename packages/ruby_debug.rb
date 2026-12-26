@@ -10,15 +10,16 @@ class Ruby_debug < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '1f2ab9c14e864dd557e85f52dd37b6fc143297fcd59a231e542f0a77cd2e5137',
-     armv7l: '1f2ab9c14e864dd557e85f52dd37b6fc143297fcd59a231e542f0a77cd2e5137',
-       i686: '98110b6e018613f62e926adc2181535639d0d7315ab21ce758489719a5a854c5',
-     x86_64: 'aeef83f6d332f123bd17eae18293cd22321fbceafa19b04408b3cb93489c5f62'
+    aarch64: 'd0288de847f24350d136954901baf0ef321a58beed8f8fda56c7eaacc2cc91d3',
+     armv7l: 'd0288de847f24350d136954901baf0ef321a58beed8f8fda56c7eaacc2cc91d3',
+       i686: '6efba15b4c7c3ab254f1029ae88b974e4355590078d54cfe93f299ffdbe2d839',
+     x86_64: 'd35cd643a19d17dd20e662b6f5acb11741a3430ca5089490965e2c7f61dd2b71'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
   depends_on 'ruby_irb' # R
   depends_on 'ruby_reline' # R
 

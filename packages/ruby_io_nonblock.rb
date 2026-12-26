@@ -10,14 +10,16 @@ class Ruby_io_nonblock < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: 'df1eb9465a982b4f393cc1b79f31fe5d9365eb842cdcef3f58db71d81bae4407',
-     armv7l: 'df1eb9465a982b4f393cc1b79f31fe5d9365eb842cdcef3f58db71d81bae4407',
-       i686: '3e4782daea8c9eed8423e607f243cb156d07a827318b46fe4c3a45088ebc0afe',
-     x86_64: '7b484765ba7da51a36a01f546fdd9c58d5704bcaaa086ec2e0a2f5bbda929c12'
+    aarch64: '3e828c04a3fdac91633d4084ff7de607907d7954961dec5848b1f3a418ddd470',
+     armv7l: '3e828c04a3fdac91633d4084ff7de607907d7954961dec5848b1f3a418ddd470',
+       i686: '56d3042d7e38ab1a449b8ef3101cbe85e3241f86d4673810e57723c328e80ece',
+     x86_64: '7f6bedd02e5a5d000d0756e198afefe9c7d72c0287db79423e2be568adb0e743'
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed

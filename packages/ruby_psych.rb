@@ -10,16 +10,17 @@ class Ruby_psych < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '5732a43cdbcbbb2d9ca03b2d23612c41979c02e82a77dc3d23195bdc71460140',
-     armv7l: '5732a43cdbcbbb2d9ca03b2d23612c41979c02e82a77dc3d23195bdc71460140',
-       i686: '917375bb967cbd22a568dacba07b0c9868ebe0a668e7fd4988f6e06492a9bdd4',
-     x86_64: 'c28815e7f80afddd59042e446aa5bc52451e2eacb2e1ceaeed430b5e6e2bb56f'
+    aarch64: '58dca1d55e680dc7a8bde79a743192e9a5724528d6f09a8c985b124c9a4ca9fb',
+     armv7l: '58dca1d55e680dc7a8bde79a743192e9a5724528d6f09a8c985b124c9a4ca9fb',
+       i686: '9326477a45f49042dfd7897ed0544b4da4cbb09a73820d61d8667042a17bbefa',
+     x86_64: 'b3efd041693c23692edbcebf40e8e7dbbf487ff933fbeaa9587c167ad9630d1f'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'libyaml' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
   depends_on 'ruby_stringio' # R
 
   conflicts_ok

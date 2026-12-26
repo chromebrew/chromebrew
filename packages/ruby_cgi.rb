@@ -10,15 +10,16 @@ class Ruby_cgi < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '0b5a41bb1dadf0892b321bd2120c350f8b08353c753e074a15eb9f3e6331d182',
-     armv7l: '0b5a41bb1dadf0892b321bd2120c350f8b08353c753e074a15eb9f3e6331d182',
-       i686: 'c7240c3740a009774344c98bcf1527e88b8d3d23bda5705a5dbddde296657aec',
-     x86_64: '8f215daf5e8a3fbfe8513b72d992b6a26e389cecdd99c45b8ce322f6b64445f3'
+    aarch64: '41388af3c9323c142feb0056b0b37e178891c6f6622336ce319de18aa905065e',
+     armv7l: '41388af3c9323c142feb0056b0b37e178891c6f6622336ce319de18aa905065e',
+       i686: '6025a998ee54a8545cb9e0af29daca08c4bdc6fd64a363bdb52774e9d79c628d',
+     x86_64: '72f6e6caa4200cd39a5fb45e0145040a13ac0d3b7209f3a62a10418026a166b5'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'ruby' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed
