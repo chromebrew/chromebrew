@@ -1,4 +1,4 @@
-# Total size: 19866311
+# Total size: 21236049
 /usr/local/bin/[
 /usr/local/bin/arch
 /usr/local/bin/b2sum
@@ -130,6 +130,8 @@
 /usr/local/share/locale/et/LC_TIME/coreutils.mo
 /usr/local/share/locale/eu/LC_MESSAGES/coreutils.mo
 /usr/local/share/locale/eu/LC_TIME/coreutils.mo
+/usr/local/share/locale/fa/LC_MESSAGES/coreutils.mo
+/usr/local/share/locale/fa/LC_TIME/coreutils.mo
 /usr/local/share/locale/fi/LC_MESSAGES/coreutils.mo
 /usr/local/share/locale/fi/LC_TIME/coreutils.mo
 /usr/local/share/locale/fr/LC_MESSAGES/coreutils.mo
@@ -160,6 +162,8 @@
 /usr/local/share/locale/lg/LC_TIME/coreutils.mo
 /usr/local/share/locale/lt/LC_MESSAGES/coreutils.mo
 /usr/local/share/locale/lt/LC_TIME/coreutils.mo
+/usr/local/share/locale/lv/LC_MESSAGES/coreutils.mo
+/usr/local/share/locale/lv/LC_TIME/coreutils.mo
 /usr/local/share/locale/ms/LC_MESSAGES/coreutils.mo
 /usr/local/share/locale/ms/LC_TIME/coreutils.mo
 /usr/local/share/locale/nb/LC_MESSAGES/coreutils.mo
