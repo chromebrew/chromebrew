@@ -3,18 +3,18 @@ require 'package'
 class Live555 < Package
   description 'This code forms a set of C++ libraries for multimedia streaming, using open standard protocols (RTP/RTCP, RTSP, SIP).'
   homepage 'http://www.live555.com'
-  version '2026.12.22'
+  version '2026.12.25'
   license 'LGPL'
   compatibility 'all'
   source_url "https://download.live555.com/live.#{version}.tar.gz"
-  source_sha256 'a1c1f35f895340ca488be8af8cb86489ad85a175ec243bdd8295f8069e85ec00'
+  source_sha256 'f437b482c9513f7e2699047261c23de1a03e94d44d8796491d736e7564d8d78e'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '4e992d85a65d99ed7ed378d37663d7ed116ef1f9564506218d44bcf39c79eedc',
-     armv7l: '4e992d85a65d99ed7ed378d37663d7ed116ef1f9564506218d44bcf39c79eedc',
-       i686: '6d747a88eba42279c6699ff1080e1b92fa7ee210f99563c3aca476ba7fb5b759',
-     x86_64: 'd3f3518873b9cee220f5de458200dbe3143315c33312bcc95c0c7ce37c03c2f5'
+    aarch64: '1477dc351c472779dfa81984eaa6c1d0b45f2ce22d04e76028f25d73556858e3',
+     armv7l: '1477dc351c472779dfa81984eaa6c1d0b45f2ce22d04e76028f25d73556858e3',
+       i686: '5d4320ea5824025d6d988acda5d1bda0b9b790db8c959dae5a04e13d3a4211c9',
+     x86_64: '27d0d57d3a71a16b4c758848ef51da31e53413ab7d1eda88591325aa8d728fe1'
   })
 
   depends_on 'gcc_lib' => :executable
