@@ -11,9 +11,9 @@ class Libfrei0r < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '53411863a53d578f9f327e09f28f03c848f02099ac1f13878ba8edf1bd1e50cf',
-     armv7l: '53411863a53d578f9f327e09f28f03c848f02099ac1f13878ba8edf1bd1e50cf',
-     x86_64: '329b41eed794351af09c63efb7e4cc2c46a9dcb4d68bd145b1094ca36e46be1e'
+    aarch64: '33b7d0fda11b827b3d5f8b5d3ed48a41753792875a5be2decd5dbbdad67b4d58',
+     armv7l: '33b7d0fda11b827b3d5f8b5d3ed48a41753792875a5be2decd5dbbdad67b4d58',
+     x86_64: 'e6cd3e17321f35310833b7ce9dcd0445a362f4bc6281a1c8f1277b25b9c53ed0'
   })
 
   depends_on 'cairo' => :library
