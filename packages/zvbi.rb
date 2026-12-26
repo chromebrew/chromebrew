@@ -11,9 +11,9 @@ class Zvbi < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c67b19fd50f1dc891c2bb3b5cdda738be88351ffedfda4023a7a4d54898ffe1f',
-     armv7l: 'c67b19fd50f1dc891c2bb3b5cdda738be88351ffedfda4023a7a4d54898ffe1f',
-     x86_64: 'd4088232461d81245fc38354c58b08d17f63c294d0ff243cc2bd92a98230664a'
+    aarch64: 'ff0f042101b16e0c717aba11d8b9cfe88df0b1a19adcac0d22e650079e850ba7',
+     armv7l: 'ff0f042101b16e0c717aba11d8b9cfe88df0b1a19adcac0d22e650079e850ba7',
+     x86_64: 'bb3d089bb5a6af25aac63ae2ad46463e781c8e51eb07635c401a1a4bb69d5f63'
   })
 
   depends_on 'glibc' => :library
