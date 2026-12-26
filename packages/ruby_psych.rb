@@ -10,8 +10,8 @@ class Ruby_psych < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '58dca1d55e680dc7a8bde79a743192e9a5724528d6f09a8c985b124c9a4ca9fb',
-     armv7l: '58dca1d55e680dc7a8bde79a743192e9a5724528d6f09a8c985b124c9a4ca9fb',
+    aarch64: '',
+     armv7l: '',
        i686: '9326477a45f49042dfd7897ed0544b4da4cbb09a73820d61d8667042a17bbefa',
      x86_64: 'b3efd041693c23692edbcebf40e8e7dbbf487ff933fbeaa9587c167ad9630d1f'
   })
