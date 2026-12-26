@@ -4,11 +4,11 @@ require 'convenience_functions'
 class Mullvad < Package
   description 'Privacy-focused browser'
   homepage 'https://mullvad.net/browser'
-  version '16.0.3'
+  version '16.0.4'
   license 'Mozilla Public License V2'
   compatibility 'x86_64'
   source_url "https://github.com/mullvad/mullvad-browser/releases/download/#{version}/mullvad-browser-linux-x86_64-#{version}.tar.xz"
-  source_sha256 '73deadb98edae3ca88d6607681bd904e9cba61efd429386970e2ee5749f86bed'
+  source_sha256 'd84c0439872b2e7bc021be9a6e8d5e486337eb84c4adddbc39309393687764ac'
 
   depends_on 'gtk3'
   depends_on 'gdk_base'
