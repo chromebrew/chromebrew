@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Xfce4_terminal < Meson
   description 'Modern terminal emulator primarily for the Xfce desktop environment'
   homepage 'https://docs.xfce.org/apps/xfce4-terminal/start'
-  version '1.2.0'
+  version '1.2.1'
   license 'GPL-2+'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.xfce.org/apps/xfce4-terminal.git'
@@ -11,9 +11,9 @@ class Xfce4_terminal < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cc70564ae81db6a59d1ee0a37e38ee663387228d63a7b5d776c9e151a23be161',
-     armv7l: 'cc70564ae81db6a59d1ee0a37e38ee663387228d63a7b5d776c9e151a23be161',
-     x86_64: '7fc14ba1b67f7644474614c4476e62e4c36aaa90e5aaac12b4263ead39f8255d'
+    aarch64: '98861c5b21b302854987f736a6e576058b14bc90c6a1cfce1dff6aed04293a78',
+     armv7l: '98861c5b21b302854987f736a6e576058b14bc90c6a1cfce1dff6aed04293a78',
+     x86_64: '6b908be2e6495d801da6648a55a435c0e3c061f93765f80e5fd6c2479746ddf0'
   })
 
   depends_on 'at_spi2_core' => :executable
