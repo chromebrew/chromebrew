@@ -1,8 +1,2 @@
-# Total size: 14387
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/BSDL
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/COPYING
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/Gemfile
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/README.md
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/bin/console
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/bin/setup
-/usr/local/lib/ruby/gems/4.0.0/gems/shellwords-0.3.0/lib/shellwords.rb
+# Total size: 8542
+/usr/local/lib/ruby/4.1.0/shellwords.rb

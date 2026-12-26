@@ -1,9 +1,2 @@
-# Total size: 21481
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/Gemfile
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/LICENSE.txt
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/README.md
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/Rakefile
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/bin/console
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/bin/setup
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/lib/prettyprint.rb
-/usr/local/lib64/ruby/gems/4.0.0/gems/prettyprint-0.2.1/prettyprint.gemspec
+# Total size: 16788
+/usr/local/lib64/ruby/4.1.0/prettyprint.rb

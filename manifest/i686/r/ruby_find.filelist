@@ -1,9 +1,2 @@
-# Total size: 7345
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/Gemfile
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/LICENSE.txt
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/README.md
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/Rakefile
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/bin/console
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/bin/setup
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/find.gemspec
-/usr/local/lib/ruby/gems/4.0.0/gems/find-0.2.0/lib/find.rb
+# Total size: 3307
+/usr/local/lib/ruby/4.1.0/find.rb
