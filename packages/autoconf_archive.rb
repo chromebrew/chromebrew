@@ -3,17 +3,17 @@ require 'buildsystems/autotools'
 class Autoconf_archive < Autotools
   description 'GNU Autoconf Archive is a collection of freely re-usable Autoconf macros.'
   homepage 'https://www.gnu.org/software/autoconf-archive/'
-  version '2026.11.11'
+  version '2026.12.26'
   license 'GPL-3'
   compatibility 'all'
   source_url "https://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-#{version}.tar.xz"
-  source_sha256 '2c18f15e2b3bb79e09622b27391df07d8608ce9f07fbfc7c1143fa683891ab26'
+  source_sha256 '82195c897bde411400d15addbf7c6df8c39237e3ae324b336f1beaf3b47349a9'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '67c8051d83c45f8befaee84f084458a9ab8f2bba0c8474a9bf3f04137a7bc510',
-     armv7l: '67c8051d83c45f8befaee84f084458a9ab8f2bba0c8474a9bf3f04137a7bc510',
-       i686: 'e8194e7531dde09786917b7cdcc793298f0b58f86f59b5bae33181a16866700c',
-     x86_64: '6ed5d2ba429df3b5c83039612ff923e377b07ad988557924222734bbe6601e0f'
+    aarch64: 'c2269f65cb6a1865bdab19f021874c83f9f25e1eb769ac19de5d9cf6b739443a',
+     armv7l: 'c2269f65cb6a1865bdab19f021874c83f9f25e1eb769ac19de5d9cf6b739443a',
+       i686: '012a30110fc5e8274fdb9bb19c59781b946cecdf77cd185cd4293b9751893a97',
+     x86_64: '6fd6970f21e1b9106a2e11cd0a2bf33463be8787d02896fc1fab3363397d345e'
   })
 end
