@@ -10,7 +10,7 @@ class Usql < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '9f0c5346aba52541882b8c621952b60b9f7e0b79fab28d2d26b922ff3a4382f4'
+     x86_64: '9e0ea3bffabc777783626767e5141093c5d2184dfeb88ef7834a8ad95105697d'
   })
 
   depends_on 'gcc_lib' => :executable
