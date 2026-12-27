@@ -1,4 +1,4 @@
-# Total size: 2395223
+# Total size: 2588816
 /usr/local/share/aclocal/ax_absolute_header.m4
 /usr/local/share/aclocal/ax_ac_append_to_file.m4
 /usr/local/share/aclocal/ax_ac_print_to_file.m4
@@ -55,6 +55,7 @@
 /usr/local/share/aclocal/ax_c99_inline.m4
 /usr/local/share/aclocal/ax_c___attribute__.m4
 /usr/local/share/aclocal/ax_c_arithmetic_rshift.m4
+/usr/local/share/aclocal/ax_c_compile_stdc.m4
 /usr/local/share/aclocal/ax_c_compile_value.m4
 /usr/local/share/aclocal/ax_c_declare_block.m4
 /usr/local/share/aclocal/ax_c_float_words_bigendian.m4
@@ -593,4 +594,5 @@
 /usr/local/share/info/autoconf-archive.info-2.zst
 /usr/local/share/info/autoconf-archive.info-3.zst
 /usr/local/share/info/autoconf-archive.info-4.zst
+/usr/local/share/info/autoconf-archive.info-5.zst
 /usr/local/share/info/autoconf-archive.info.zst
