@@ -1,4 +1,4 @@
-# Total size: 22071264
+# Total size: 22115426
 /usr/local/bin/bsqldb
 /usr/local/bin/bsqlodbc
 /usr/local/bin/datacopy
@@ -125,6 +125,8 @@
 /usr/local/share/doc/freetds/reference/a00266_a5eec23828b0610c58de248c4edb53879_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00266_a7711612cc544a7da2c7aa212b870acb2_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00266_a7711612cc544a7da2c7aa212b870acb2_icgraph.md5
+/usr/local/share/doc/freetds/reference/a00266_a7b24d6eaa365dece85fbcfc87d6a2ab9_cgraph.md5
+/usr/local/share/doc/freetds/reference/a00266_a7b24d6eaa365dece85fbcfc87d6a2ab9_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00266_a8208eef2a3974ae1f0cf3c8c8ab011ce_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00266_a8208eef2a3974ae1f0cf3c8c8ab011ce_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00266_a91cf6a009e823417d6c8849256cb211c_cgraph.md5
@@ -1015,6 +1017,8 @@
 /usr/local/share/doc/freetds/reference/a00619_ga547b2f48659f77a69aa802d861ac827d_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga5cfc0340d8d717e67f60037e029b2142_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga5cfc0340d8d717e67f60037e029b2142_icgraph.md5
+/usr/local/share/doc/freetds/reference/a00619_ga60f480a2abc6d85b09e5f0b53717c069_cgraph.md5
+/usr/local/share/doc/freetds/reference/a00619_ga60f480a2abc6d85b09e5f0b53717c069_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga62dc14d21453e88e24880ee0acaca73a_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga62dc14d21453e88e24880ee0acaca73a_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga65a2316369529731732f200c190d05d6_cgraph.md5
@@ -1037,6 +1041,8 @@
 /usr/local/share/doc/freetds/reference/a00619_ga905d2fa5e1b602817bd16bb0fcf9eadb_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga91770634ce8c0d6f1fe007b45da186fd_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga91770634ce8c0d6f1fe007b45da186fd_icgraph.md5
+/usr/local/share/doc/freetds/reference/a00619_ga92606b1e0fa29c4ac5999883a378c299_cgraph.md5
+/usr/local/share/doc/freetds/reference/a00619_ga92606b1e0fa29c4ac5999883a378c299_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga93945b42d45ee28ae1296b35a1c1e9bb_cgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga93945b42d45ee28ae1296b35a1c1e9bb_icgraph.md5
 /usr/local/share/doc/freetds/reference/a00619_ga971d0a058de1b424adf0aae21fe42922_cgraph.md5
@@ -1877,6 +1883,7 @@
 /usr/local/share/doc/freetds/reference/functions_9.js
 /usr/local/share/doc/freetds/reference/functions_a.js
 /usr/local/share/doc/freetds/reference/functions_b.js
+/usr/local/share/doc/freetds/reference/functions_c.js
 /usr/local/share/doc/freetds/reference/functions_vars.html
 /usr/local/share/doc/freetds/reference/globals.html
 /usr/local/share/doc/freetds/reference/globals_a.html
@@ -1893,6 +1900,7 @@
 /usr/local/share/doc/freetds/reference/globals_func_b.html
 /usr/local/share/doc/freetds/reference/globals_func_c.html
 /usr/local/share/doc/freetds/reference/globals_func_d.html
+/usr/local/share/doc/freetds/reference/globals_func_i.html
 /usr/local/share/doc/freetds/reference/globals_func_o.html
 /usr/local/share/doc/freetds/reference/globals_func_p.html
 /usr/local/share/doc/freetds/reference/globals_func_r.html
