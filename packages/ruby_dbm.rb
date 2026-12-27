@@ -19,7 +19,6 @@ class Ruby_dbm < RUBY
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'libdb' => :library
-  depends_on 'ruby' => :library
   depends_on 'ruby' => :logical
 
   conflicts_ok

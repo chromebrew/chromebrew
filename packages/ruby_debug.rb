@@ -18,7 +18,6 @@ class Ruby_debug < RUBY
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
-  depends_on 'ruby' => :library
   depends_on 'ruby' => :logical
   depends_on 'ruby_irb' # R
   depends_on 'ruby_reline' # R

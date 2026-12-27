@@ -20,7 +20,6 @@ class Ruby_readline_ext < RUBY
   depends_on 'glibc_lib' => :library
   depends_on 'ncurses' => :library
   depends_on 'readline' => :library
-  depends_on 'ruby' => :library
   depends_on 'ruby' => :logical
 
   conflicts_ok

@@ -9,7 +9,6 @@ class Ruby_io_wait < RUBY
   source_url 'SKIP'
 
   depends_on 'glibc' => :library
-  depends_on 'ruby' => :library
 
   conflicts_ok
   no_compile_needed

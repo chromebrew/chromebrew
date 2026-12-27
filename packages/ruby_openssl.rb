@@ -19,7 +19,6 @@ class Ruby_openssl < RUBY
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
   depends_on 'openssl' => :library
-  depends_on 'ruby' => :library
   depends_on 'ruby' => :logical
 
   conflicts_ok
