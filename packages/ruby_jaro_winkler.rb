@@ -18,6 +18,7 @@ class Ruby_jaro_winkler < RUBY
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
+  depends_on 'ruby' => :logical
 
   conflicts_ok
   gem_compile_needed
