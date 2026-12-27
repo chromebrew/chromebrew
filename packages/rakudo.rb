@@ -3,7 +3,7 @@ require 'package'
 class Rakudo < Package
   description 'Raku® (formerly Perl 6) is a language specification similar to C and C++.'
   homepage 'https://rakudo.org/'
-  version '2026.11'
+  version '2026.12'
   license 'Artistic-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/rakudo/rakudo.git'
