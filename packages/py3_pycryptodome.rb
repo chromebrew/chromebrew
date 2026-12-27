@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_pycryptodome < Pip
   description 'Pycryptodome is a cryptographic library for Python.'
   homepage 'https://www.pycryptodome.org/'
-  version "4.8.0-#{CREW_PY_VER}"
+  version "4.8.1-#{CREW_PY_VER}"
   license 'BSD and public-domain'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'da3450c101ed97c2102baa2b1069bdbc9fc6ae51e1dff55fa98fb44d41e6f7d0',
-     armv7l: 'da3450c101ed97c2102baa2b1069bdbc9fc6ae51e1dff55fa98fb44d41e6f7d0',
-       i686: '267a02cc2b1cfbcc52cd809eeb17af973bb5ec7d37315f6ad485381a90dd9bca',
-     x86_64: 'd62f685b40170df21d87157b0abcb5f87d485b93eb23c4ecb926092642c61361'
+    aarch64: '5463ec0772f14ec18211b7a222ba216cae6f218d0e284104682b983670363c90',
+     armv7l: '5463ec0772f14ec18211b7a222ba216cae6f218d0e284104682b983670363c90',
+       i686: '560114a84fe1668c69169410cb3495897646dba19d448e06edfd2977396cea09',
+     x86_64: '882f6cec01a12de1de860f560b5a4dd190a47b64cba191873208ecb207a251aa'
   })
 
   depends_on 'glibc' => :library
