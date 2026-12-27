@@ -3,7 +3,7 @@ require 'package'
 class Trzsz < Package
   description 'Simple file transfer tools, similar to lrzsz (rz/sz), and compatible with tmux.'
   homepage 'https://trzsz.github.io'
-  version '1.2.1'
+  version '1.2.2'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/trzsz/trzsz-go.git'
@@ -11,10 +11,10 @@ class Trzsz < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '8c416da3e0e142d9dd55c7ffb44bd3bb79a483ddf13cd22e72c6c40a8e60c502',
-     armv7l: '8c416da3e0e142d9dd55c7ffb44bd3bb79a483ddf13cd22e72c6c40a8e60c502',
-       i686: '1d7343cbed08af818f2836f989af99939cbc7dfa16785d961b068509522f02b2',
-     x86_64: 'c051d66a167e518657297e1316c7f363b91daecc42415cffb860e665636498c3'
+    aarch64: 'f086d9ebd6774829ad4a0805212ae91b02cf25916397d1bb9fe4e483446ccef1',
+     armv7l: 'f086d9ebd6774829ad4a0805212ae91b02cf25916397d1bb9fe4e483446ccef1',
+       i686: 'b87cb153b986a3b38694a12198a93c7816c279a04b33565b0b477d03c5f6ac98',
+     x86_64: 'a3861bae569422855235cd22bd3070b9205b92de412006b4880a07d0e200672e'
   })
 
   depends_on 'glibc' => :executable
