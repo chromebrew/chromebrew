@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Isl < Autotools
   description 'Integer Set Library for manipulating sets and relations of integer points bounded by linear constraints'
   homepage 'https://libisl.sourceforge.io/'
-  version '0.28'
+  version '0.28.1'
   license 'LGPL-2.1'
   compatibility 'all'
   source_url "https://libisl.sourceforge.io/isl-#{version}.tar.xz"
-  source_sha256 '3dc31b8e1b18329e42d5dfbf84dd55e15c59b61569a2ab246f61497d9592f727'
+  source_sha256 'e8cd19c1647f98eeb331542b057507e6ed7159288ae0012781d7a481992a16ff'
   binary_compression 'tar.zst'
 
   binary_sha256({
