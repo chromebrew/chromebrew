@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Pivy < CMake
   description 'python bindings to coin3d'
   homepage 'https://github.com/coin3d/pivy'
-  version '0.6.11'
+  version '0.6.12'
   license 'ISC'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/coin3d/pivy.git'
@@ -11,9 +11,9 @@ class Pivy < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'aae1bfe84b71b451be6a1c0ec0b392592e6e0eeb4aaa82dbdf69272ec846b053',
-     armv7l: 'aae1bfe84b71b451be6a1c0ec0b392592e6e0eeb4aaa82dbdf69272ec846b053',
-     x86_64: '40f5bd10bd037ac0707be2c5fc1e2f973389573fa95d802580c26bc0dbb24aad'
+    aarch64: '059df12ee1e55a8774a9899f3feafc6e4bd8816229416828d222821087ddad3d',
+     armv7l: '059df12ee1e55a8774a9899f3feafc6e4bd8816229416828d222821087ddad3d',
+     x86_64: '43aac5de4d13c8c9b84b001c65175e2d7014921f9a9c15c2ebce51e8f6edd57b'
   })
 
   depends_on 'coin' => :library
