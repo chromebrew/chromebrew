@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Autoconf_archive < Autotools
   description 'GNU Autoconf Archive is a collection of freely re-usable Autoconf macros.'
   homepage 'https://www.gnu.org/software/autoconf-archive/'
-  version '2026.11.11'
+  version '2026.12.26'
   license 'GPL-3'
   compatibility 'all'
   source_url "https://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-#{version}.tar.xz"
-  source_sha256 '2c18f15e2b3bb79e09622b27391df07d8608ce9f07fbfc7c1143fa683891ab26'
+  source_sha256 '82195c897bde411400d15addbf7c6df8c39237e3ae324b336f1beaf3b47349a9'
   binary_compression 'tar.zst'
 
   binary_sha256({
