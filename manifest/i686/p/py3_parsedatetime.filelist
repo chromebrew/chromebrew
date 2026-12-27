@@ -1,12 +1,12 @@
-# Total size: 314594
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/licenses/AUTHORS.txt
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/licenses/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/parsedatetime-2.7.dist-info/top_level.txt
+# Total size: 402067
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/licenses/AUTHORS.txt
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/licenses/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/parsedatetime-2.8.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/parsedatetime/__init__.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/__pycache__/context.cpython-315.pyc
@@ -19,6 +19,7 @@
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/base.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/de_DE.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/en_AU.cpython-315.pyc
+/usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/en_GB.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/en_US.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/es.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/__pycache__/fr_FR.cpython-315.pyc
@@ -29,6 +30,7 @@
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/base.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/de_DE.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/en_AU.py
+/usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/en_GB.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/en_US.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/es.py
 /usr/local/lib/python3.15/site-packages/parsedatetime/pdt_locales/fr_FR.py
