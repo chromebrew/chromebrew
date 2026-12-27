@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Pivy < CMake
   description 'python bindings to coin3d'
   homepage 'https://github.com/coin3d/pivy'
-  version '0.6.11'
+  version '0.6.12'
   license 'ISC'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/coin3d/pivy.git'
