@@ -3,7 +3,7 @@ require 'package'
 class Rio < Package
   description 'A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.'
   homepage 'https://raphamorim.io/rio'
-  version '0.5.32'
+  version '0.6.0'
   license 'MIT'
   compatibility 'x86_64'
   source_url 'https://github.com/raphamorim/rio.git'
@@ -11,7 +11,7 @@ class Rio < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: 'ab948c9dc9105c01157ca15df02018e84b840614bb4c39e58693528749f0d199'
+     x86_64: '8cff9f845b14d4b48c1609bfb51f1b206de33aa380120e429a3805328a308bb6'
   })
 
   depends_on 'fontconfig' => :executable
