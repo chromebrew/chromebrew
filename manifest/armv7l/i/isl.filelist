@@ -1,4 +1,4 @@
-# Total size: 18829951
+# Total size: 18840776
 /usr/local/include/isl/aff.h
 /usr/local/include/isl/aff_type.h
 /usr/local/include/isl/arg.h
@@ -70,7 +70,7 @@
 /usr/local/lib/libisl.la
 /usr/local/lib/libisl.so
 /usr/local/lib/libisl.so.23
-/usr/local/lib/libisl.so.23.5.0
-/usr/local/lib/libisl.so.23.5.0-gdb.py
+/usr/local/lib/libisl.so.23.5.1
+/usr/local/lib/libisl.so.23.5.1-gdb.py
 /usr/local/lib/pkgconfig/isl.pc
 /usr/local/share/aclocal/isl_detect_clang.m4
