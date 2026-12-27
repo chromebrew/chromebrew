@@ -11,10 +11,10 @@ class Freetds < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fcfb42b0a82ab5f8768fc7b76b41e5ff608cfbfec91875e8c3418deec7088deb',
-     armv7l: 'fcfb42b0a82ab5f8768fc7b76b41e5ff608cfbfec91875e8c3418deec7088deb',
-       i686: '6a6770fa53bfc1763024790ce78eb1097e5a67bd08161b4deae5d3833045b113',
-     x86_64: '3ad7b3301e0205ae1726f6aabdf9b6faee7e675bbfb05eaa53ab5398da2b2a08'
+    aarch64: 'becfd306420c1b7816707772194a29809468a3aa7a9fc03086f2cdbe7997c7c9',
+     armv7l: 'becfd306420c1b7816707772194a29809468a3aa7a9fc03086f2cdbe7997c7c9',
+       i686: '44747959fac4ae1a5d11a626f322ebe09226f8bdafd7f8cd0bc4b47ddd483086',
+     x86_64: 'ddfc920865ce85aa5875998f60f74fe71919fe8947892596545dd49448c27774'
   })
 
   depends_on 'glibc' => :library
