@@ -1,7 +1,2 @@
-# Total size: 88039
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/BSDL
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/COPYING
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/README.md
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/Rakefile
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/fileutils.gemspec
-/usr/local/lib64/ruby/gems/4.0.0/gems/fileutils-1.8.2/lib/fileutils.rb
+# Total size: 81763
+/usr/local/lib64/ruby/4.1.0/fileutils.rb

@@ -1,7 +1,2 @@
-# Total size: 11735
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/BSDL
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/COPYING
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/README.md
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/Rakefile
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/docs/dir.rb
-/usr/local/lib64/ruby/gems/4.0.0/gems/tmpdir-0.3.2/lib/tmpdir.rb
+# Total size: 5768
+/usr/local/lib64/ruby/4.1.0/tmpdir.rb
