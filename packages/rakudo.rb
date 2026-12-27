@@ -3,7 +3,7 @@ require 'package'
 class Rakudo < Package
   description 'Raku® (formerly Perl 6) is a language specification similar to C and C++.'
   homepage 'https://rakudo.org/'
-  version '2026.11'
+  version '2026.12'
   license 'Artistic-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/rakudo/rakudo.git'
@@ -11,9 +11,9 @@ class Rakudo < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'eaa9c8f47c938d654a6381b70b481dd2abe5e7faffceaa03f984eb29292e3727',
-     armv7l: 'eaa9c8f47c938d654a6381b70b481dd2abe5e7faffceaa03f984eb29292e3727',
-     x86_64: 'dc96e2a42aa712ea9b0145c7404e5301a1a5d713ad2e65015f223082fcb2ab40'
+    aarch64: '328a986cd77849b7149a06560b521d455d7991c9af4b0d75f22ed93b20f3e828',
+     armv7l: '328a986cd77849b7149a06560b521d455d7991c9af4b0d75f22ed93b20f3e828',
+     x86_64: '6360d79a0a150982449cabf886391982f364a2988856d70b223b0fea540b0fa1'
   })
 
   depends_on 'gdb' => :executable # Needed for debugging.
