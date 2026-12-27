@@ -3,7 +3,7 @@ require 'package'
 class Trzsz < Package
   description 'Simple file transfer tools, similar to lrzsz (rz/sz), and compatible with tmux.'
   homepage 'https://trzsz.github.io'
-  version '1.2.1'
+  version '1.2.2'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/trzsz/trzsz-go.git'
