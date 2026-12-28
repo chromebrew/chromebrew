@@ -11,9 +11,9 @@ class Jasper < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'b7c062198dbb54ed7b4280dd4ba931beea277a768ee8aed97fd11514bcb007f7',
-     armv7l: 'b7c062198dbb54ed7b4280dd4ba931beea277a768ee8aed97fd11514bcb007f7',
-     x86_64: '36cacc1130e0ffc69c29ba6533c8fb07cd3d93fbd0a677d12c2e5601624affcc'
+    aarch64: 'da0374fad5f62d7711573d7d4edb9de5a4b36da46750fd2e146ca8c5785f0d5b',
+     armv7l: 'da0374fad5f62d7711573d7d4edb9de5a4b36da46750fd2e146ca8c5785f0d5b',
+     x86_64: 'ec4e264e44c80177fd3dafe83b5e31ecacd979bef0bb0ac5d164ece0bece06f0'
   })
 
   depends_on 'freeglut' => :executable
