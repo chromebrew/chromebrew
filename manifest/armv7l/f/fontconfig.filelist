@@ -1,4 +1,4 @@
-# Total size: 748935
+# Total size: 764695
 /usr/local/bin/fc-cache
 /usr/local/bin/fc-cat
 /usr/local/bin/fc-conflist
@@ -39,7 +39,7 @@
 /usr/local/include/fontconfig/fontconfig.h
 /usr/local/lib/libfontconfig.so
 /usr/local/lib/libfontconfig.so.1
-/usr/local/lib/libfontconfig.so.1.17.0
+/usr/local/lib/libfontconfig.so.1.18.0
 /usr/local/lib/pkgconfig/fontconfig.pc
 /usr/local/share/fontconfig/conf.avail/05-reset-dirs-sample.conf
 /usr/local/share/fontconfig/conf.avail/09-autohint-if-no-hinting.conf
