@@ -10,10 +10,10 @@ class Py3_gvdb < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9e2ba5a23629d99fafd42a44e79f3067c426eb28bec82c7d06eeb854c870d5ed',
-     armv7l: '9e2ba5a23629d99fafd42a44e79f3067c426eb28bec82c7d06eeb854c870d5ed',
-       i686: 'f01e7a70e8f769d930d1e60e58c7568476ab7fbc2f87259d77402297681d4abc',
-     x86_64: '217c98f646c743d27e316fd31ec470acbf5ffe39ec7b63ad3e8c6c6c48030da7'
+    aarch64: '411e0dcd3f1c59c7fe103911be37318e79ae8d4a37f1226041fa67a4c890acfb',
+     armv7l: '411e0dcd3f1c59c7fe103911be37318e79ae8d4a37f1226041fa67a4c890acfb',
+       i686: '2847f4f01a12513221464b23c5d088a395df36342e64cf7be242f3c5928402e2',
+     x86_64: '33c1c07b85d07ef25343875b32d10cd1cbeb1cc5f6982866a9e651437364b554'
   })
 
   depends_on 'python3' => :logical
