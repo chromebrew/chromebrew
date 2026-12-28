@@ -6,7 +6,7 @@ require 'buildsystems/autotools'
 class Squashfuse < Autotools
   description 'FUSE filesystem to mount squashfs archives'
   homepage 'https://github.com/vasi/squashfuse'
-  version '0.6.5'
+  version '0.6.6'
   license 'custom'
   compatibility 'all'
   source_url 'https://github.com/vasi/squashfuse.git'
@@ -14,10 +14,10 @@ class Squashfuse < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '311d49828624fd0b1e3c75452e0b3885324c22e9b8e7f708e8de7139f7d25f96',
-     armv7l: '311d49828624fd0b1e3c75452e0b3885324c22e9b8e7f708e8de7139f7d25f96',
-       i686: 'fb734a0053cd691a93bff1998bd7bf16b9a1678526d96185d1f116757a559aeb',
-     x86_64: '56622cfdff628bf648a3df40e0f412eeadc1d0aeb894f88f0c24ad03ec843278'
+    aarch64: 'cf5611447e2f893f9c1de5d8b8443bf04c008870448f4a8a00087f38326e6a4a',
+     armv7l: 'cf5611447e2f893f9c1de5d8b8443bf04c008870448f4a8a00087f38326e6a4a',
+       i686: 'fbdf6011623420b1daa21f494e9656e6b4b0cda4d9367d61076e13dd001b06af',
+     x86_64: '97e8eb4795c38593e193e07aac51ca14cf4d7dad9ad87dbbc9b62c5570c9d3f5'
   })
 
   depends_on 'fuse3' => :library

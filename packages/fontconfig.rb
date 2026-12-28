@@ -4,7 +4,7 @@ require 'buildsystems/meson'
 class Fontconfig < Meson
   description 'Fontconfig is a library for configuring and customizing font access.'
   homepage 'https://www.freedesktop.org/wiki/Software/fontconfig/'
-  version '2.18.4'
+  version '2.19.0'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.freedesktop.org/fontconfig/fontconfig.git'
@@ -12,9 +12,9 @@ class Fontconfig < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ba38e333086fa265dc45483a7c0af0ecd15a369e534972301c04605e6818d341',
-     armv7l: 'ba38e333086fa265dc45483a7c0af0ecd15a369e534972301c04605e6818d341',
-     x86_64: '676e91bd09e7a7271c715237b98be2d39d7c3bd52b928d5f2f6b58e2b3cec291'
+    aarch64: '4927e4384269c77b0993c2617c8e23ebaa5d9c9acea98d10bf6df3cb8275355d',
+     armv7l: '4927e4384269c77b0993c2617c8e23ebaa5d9c9acea98d10bf6df3cb8275355d',
+     x86_64: 'a224aa1034fdda6433515183f7a13c26f468d16830055ae55887cfd771df365f'
   })
 
   depends_on 'expat' => :library
