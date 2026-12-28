@@ -1,10 +1,11 @@
-# Total size: 69006
+# Total size: 95555
 /usr/local/bin/unshield
 /usr/local/include/libunshield.h
+/usr/local/include/libunshield_export.h
 /usr/local/lib64/cmake/unshield/unshieldConfig-release.cmake
 /usr/local/lib64/cmake/unshield/unshieldConfig.cmake
 /usr/local/lib64/libunshield.so
 /usr/local/lib64/libunshield.so.1
-/usr/local/lib64/libunshield.so.1.6.2
+/usr/local/lib64/libunshield.so.1.7.0
 /usr/local/lib64/pkgconfig/libunshield.pc
 /usr/local/share/man/man1/unshield.1.zst
