@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Jasper < CMake
   description 'The JasPer Project is an open-source initiative to provide a free software-based reference implementation of the codec specified in the JPEG-2000 Part-1 standard (i.e., ISO/IEC 15444-1).'
   homepage 'https://www.ece.uvic.ca/~frodo/jasper/'
-  version '4.2.9'
+  version '4.3.0'
   license 'JasPer-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/jasper-software/jasper.git'
