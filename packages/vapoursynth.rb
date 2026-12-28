@@ -11,9 +11,9 @@ class Vapoursynth < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3ea3eb6c329f2aeb02bfa281bd1f5ab65febaaf398da2bfedf8efc768e903510',
-     armv7l: '3ea3eb6c329f2aeb02bfa281bd1f5ab65febaaf398da2bfedf8efc768e903510',
-     x86_64: '9af0a0e465a79f2012f89ec3a24ceaa5784d9b43db40d8ac026ae9bb44d99c8c'
+    aarch64: '2aa84ce2fa3b17bacc327ccf6102b8a902237e1012b0a3b4015096007e788c0f',
+     armv7l: '2aa84ce2fa3b17bacc327ccf6102b8a902237e1012b0a3b4015096007e788c0f',
+     x86_64: '960ab52284370f70b5556098d1e0e3468361af07f131d19ef2eb447bfba09f1f'
   })
 
   depends_on 'ffmpeg' => :build
