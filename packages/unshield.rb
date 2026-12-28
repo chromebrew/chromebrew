@@ -18,6 +18,7 @@ class Unshield < CMake
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'openssl' => :library
   depends_on 'zlib' => :library
 end
