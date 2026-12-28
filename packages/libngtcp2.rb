@@ -14,10 +14,10 @@ class Libngtcp2 < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '3be202690f4927a32518265bcd2c7ff29ed457abb8c03eb4959cac36d6fe7bbc',
-     armv7l: '3be202690f4927a32518265bcd2c7ff29ed457abb8c03eb4959cac36d6fe7bbc',
-       i686: '6ea46753724084365f3f14dd2503928a964634fbb0ee4990a64e46ec802579fe',
-     x86_64: '36d03a5b22eaa8b0029252a31ff9dd063afeec4f174457a73d568bed6044d35d'
+    aarch64: '1e950c0b58476f57702870e6e9914d306f87cb0a9f7d2e0e7c3d2542c4e5b1b6',
+     armv7l: '1e950c0b58476f57702870e6e9914d306f87cb0a9f7d2e0e7c3d2542c4e5b1b6',
+       i686: '4e09edee7182afbd84180323b10fd381047056f516442e73a1a88971ae4fbd4f',
+     x86_64: '669b77d76652dbb40cd65cf9441c244ff3aeb571eaa08791b3fb8ff4176c1ef6'
   })
 
   depends_on 'glibc' => :library
