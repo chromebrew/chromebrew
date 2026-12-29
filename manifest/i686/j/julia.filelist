@@ -1,4 +1,4 @@
-# Total size: 740905241
+# Total size: 742318531
 /usr/local/bin/julia
 /usr/local/etc/julia/startup.jl
 /usr/local/include/julia/END.h
@@ -93,7 +93,7 @@
 /usr/local/lib/julia/libgfortran.so.5.0.0
 /usr/local/lib/julia/libgit2.so
 /usr/local/lib/julia/libgit2.so.1.9
-/usr/local/lib/julia/libgit2.so.1.9.7
+/usr/local/lib/julia/libgit2.so.1.9.8
 /usr/local/lib/julia/libgmp.so
 /usr/local/lib/julia/libgmp.so.10
 /usr/local/lib/julia/libgmp.so.10.5.0
@@ -105,10 +105,10 @@
 /usr/local/lib/julia/libgomp.so.1.0.0
 /usr/local/lib/julia/libjulia-codegen.so
 /usr/local/lib/julia/libjulia-codegen.so.1.13
-/usr/local/lib/julia/libjulia-codegen.so.1.13.5
+/usr/local/lib/julia/libjulia-codegen.so.1.13.6
 /usr/local/lib/julia/libjulia-internal.so
 /usr/local/lib/julia/libjulia-internal.so.1.13
-/usr/local/lib/julia/libjulia-internal.so.1.13.5
+/usr/local/lib/julia/libjulia-internal.so.1.13.6
 /usr/local/lib/julia/libklu.so
 /usr/local/lib/julia/libklu.so.2
 /usr/local/lib/julia/libklu.so.2.3.5
@@ -121,7 +121,7 @@
 /usr/local/lib/julia/libmpfr.so.6.2.2
 /usr/local/lib/julia/libnghttp2.so
 /usr/local/lib/julia/libnghttp2.so.14
-/usr/local/lib/julia/libnghttp2.so.14.29.5
+/usr/local/lib/julia/libnghttp2.so.14.31.0
 /usr/local/lib/julia/libopenblas.0.3.30.so
 /usr/local/lib/julia/libopenblas.so
 /usr/local/lib/julia/libopenblas.so.0
@@ -130,7 +130,7 @@
 /usr/local/lib/julia/libopenlibm.so.4.0
 /usr/local/lib/julia/libpcre2-8.so
 /usr/local/lib/julia/libpcre2-8.so.0
-/usr/local/lib/julia/libpcre2-8.so.0.16.1
+/usr/local/lib/julia/libpcre2-8.so.0.17.0
 /usr/local/lib/julia/libquadmath.so
 /usr/local/lib/julia/libquadmath.so.0
 /usr/local/lib/julia/libquadmath.so.0.0.0
@@ -172,7 +172,7 @@
 /usr/local/lib/julia/sys.so
 /usr/local/lib/libjulia.so
 /usr/local/lib/libjulia.so.1.13
-/usr/local/lib/libjulia.so.1.13.5
+/usr/local/lib/libjulia.so.1.13.6
 /usr/local/libexec/julia/7z
 /usr/local/libexec/julia/dsymutil
 /usr/local/libexec/julia/lld
@@ -1067,6 +1067,7 @@
 /usr/local/share/julia/stdlib/v1.13/Downloads/test/json.jl
 /usr/local/share/julia/stdlib/v1.13/Downloads/test/runtests.jl
 /usr/local/share/julia/stdlib/v1.13/Downloads/test/setup.jl
+/usr/local/share/julia/stdlib/v1.13/Downloads/test/threaded_uploads.jl
 /usr/local/share/julia/stdlib/v1.13/FileWatching/Project.toml
 /usr/local/share/julia/stdlib/v1.13/FileWatching/docs/src/index.md
 /usr/local/share/julia/stdlib/v1.13/FileWatching/src/FileWatching.jl
@@ -2090,13 +2091,11 @@
 /usr/local/share/julia/stdlib/v1.13/TOML/.gitignore
 /usr/local/share/julia/stdlib/v1.13/TOML/LICENSE
 /usr/local/share/julia/stdlib/v1.13/TOML/Project.toml
-/usr/local/share/julia/stdlib/v1.13/TOML/benchmark/Manifest.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/benchmark/Project.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/benchmark/benchmarks.jl
 /usr/local/share/julia/stdlib/v1.13/TOML/benchmark/files/Compat.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/benchmark/files/Registry.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/benchmark/tune.json
-/usr/local/share/julia/stdlib/v1.13/TOML/docs/Manifest.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/docs/Project.toml
 /usr/local/share/julia/stdlib/v1.13/TOML/docs/make.jl
 /usr/local/share/julia/stdlib/v1.13/TOML/docs/src/index.md
@@ -5411,5 +5410,5 @@
 /usr/local/share/julia/test/vecelement.jl
 /usr/local/share/julia/test/version.jl
 /usr/local/share/julia/test/worlds.jl
-/usr/local/share/man/man1/julia.1.zst
+/usr/local/share/man/man1/julia.1
 /usr/local/share/metainfo/julia.appdata.xml
