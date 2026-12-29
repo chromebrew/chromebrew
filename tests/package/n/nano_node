@@ -1,0 +1,3 @@
+#!/bin/bash
+nano_node --version
+nano_node --help 2>&1 | head
