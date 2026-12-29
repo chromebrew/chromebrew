@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_numpy < Pip
   description 'NumPy is the fundamental package for array computing with Python.'
   homepage 'https://numpy.org/'
-  version "2.5.5-#{CREW_PY_VER}"
+  version "2.6.0-#{CREW_PY_VER}"
   license 'BSD'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5e22886f660b40ae952b2708d712394a34b00edf779140424d5979f6f2606dbd',
-     armv7l: '5e22886f660b40ae952b2708d712394a34b00edf779140424d5979f6f2606dbd',
-       i686: '5b67b7e7c90a83aca8b37e749519f8a0b0200c5d2e543037a59d5760a71c1c6b',
-     x86_64: 'ff05364d01eb67b16f8b2ed8fd93e2359fddc355e09d04f72df78105115233f7'
+    aarch64: 'f7e1766701360c386e381c5a8a4ed73137f6d7029a14936c23bad70450820aaf',
+     armv7l: 'f7e1766701360c386e381c5a8a4ed73137f6d7029a14936c23bad70450820aaf',
+       i686: '8d54c8786eb0ed29711b69dce0c0f873ac86a01e9c3291936da165cb63bb257c',
+     x86_64: 'cc044f109c4636ab13e0a31d0f4744ff73457b13cbee3d5a6beae91f6aa0e3b0'
   })
 
   depends_on 'gcc_lib' => :library
