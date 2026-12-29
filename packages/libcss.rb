@@ -18,6 +18,7 @@ class Libcss < Package
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'libparserutils' => :library
   depends_on 'libwapcaplet' => :library
   depends_on 'netsurf_buildsystem' => :build
