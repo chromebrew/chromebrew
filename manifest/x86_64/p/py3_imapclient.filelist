@@ -1,15 +1,12 @@
-# Total size: 416329
-/usr/local/bin/imapclient-interact
-/usr/local/bin/imapclient-livetest
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/licenses/AUTHORS.rst
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/licenses/COPYING
-/usr/local/lib/python3.15/site-packages/imapclient-4.3.0.dist-info/top_level.txt
+# Total size: 419270
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/licenses/AUTHORS.rst
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/licenses/COPYING
+/usr/local/lib/python3.15/site-packages/imapclient-5.0.0.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/imapclient/__init__.py
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/config.cpython-315.pyc
@@ -19,7 +16,6 @@
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/imap4.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/imap_utf7.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/imapclient.cpython-315.pyc
-/usr/local/lib/python3.15/site-packages/imapclient/__pycache__/interact.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/livetest.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/response_lexer.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/imapclient/__pycache__/response_parser.cpython-315.pyc
@@ -36,7 +32,6 @@
 /usr/local/lib/python3.15/site-packages/imapclient/imap4.py
 /usr/local/lib/python3.15/site-packages/imapclient/imap_utf7.py
 /usr/local/lib/python3.15/site-packages/imapclient/imapclient.py
-/usr/local/lib/python3.15/site-packages/imapclient/interact.py
 /usr/local/lib/python3.15/site-packages/imapclient/livetest.py
 /usr/local/lib/python3.15/site-packages/imapclient/response_lexer.py
 /usr/local/lib/python3.15/site-packages/imapclient/response_parser.py
