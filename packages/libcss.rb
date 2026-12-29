@@ -3,11 +3,11 @@ require 'package'
 class Libcss < Package
   description 'CSS parser and selection engine, written in C'
   homepage 'https://www.netsurf-browser.org'
-  version '0.9.2'
+  version '0.9.3'
   license 'MIT'
   compatibility 'all'
   source_url "https://download.netsurf-browser.org/libs/releases/libcss-#{version}-src.tar.gz"
-  source_sha256 '2df215bbec34d51d60c1a04b01b2df4d5d18f510f1f3a7af4b80cddb5671154e'
+  source_sha256 '47f89bd089f67ff81d9c8d19ea1d45071b767f4f364fdfff6e25fd9d1e39e6f7'
   binary_compression 'tar.zst'
 
   binary_sha256({
