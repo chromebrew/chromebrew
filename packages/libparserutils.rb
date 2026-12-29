@@ -3,11 +3,11 @@ require 'package'
 class Libparserutils < Package
   description 'Library for building efficient parsers, written in C'
   homepage 'https://www.netsurf-browser.org'
-  version '0.2.5'
+  version '0.2.6'
   license 'MIT'
   compatibility 'all'
   source_url "https://download.netsurf-browser.org/libs/releases/libparserutils-#{version}-src.tar.gz"
-  source_sha256 '317ed5c718f17927b5721974bae5de32c3fd6d055db131ad31b4312a032ed139'
+  source_sha256 '8882a893ed9c330e9c50fc9506b0acd79c261cde30a0a060f26643c5505e83da'
   binary_compression 'tar.zst'
 
   binary_sha256({
