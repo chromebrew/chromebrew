@@ -6615,6 +6615,11 @@ url: https://www.nano-editor.org/dist
 activity: high
 ---
 kind: url
+name: nano_node
+url: https://github.com/nanocurrency/nano-node/releases
+activity: medium
+---
+kind: url
 name: nanosvg
 url: https://github.com/memononen/nanosvg/releases
 activity: none
