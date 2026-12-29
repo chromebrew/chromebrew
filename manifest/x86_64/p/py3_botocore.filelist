@@ -1,12 +1,12 @@
-# Total size: 24064945
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/LICENSE.txt
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/NOTICE
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/botocore-1.45.8.dist-info/top_level.txt
+# Total size: 24019990
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/LICENSE.txt
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/NOTICE
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/botocore-1.45.9.dist-info/top_level.txt
 /usr/local/lib/python3.15/site-packages/botocore/__init__.py
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/botocore/__pycache__/args.cpython-315.pyc
@@ -1182,6 +1182,10 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/kinesisvideo/2017-09-30/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/kinesisvideo/2017-09-30/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/kinesisvideo/2017-09-30/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/kiro-admin/2025-01-12/endpoint-rule-set-1.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/kiro-admin/2025-01-12/paginators-1.json
+/usr/local/lib/python3.15/site-packages/botocore/data/kiro-admin/2025-01-12/service-2.json.gz
+/usr/local/lib/python3.15/site-packages/botocore/data/kiro-admin/2025-01-12/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/kms/2014-11-01/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/kms/2014-11-01/examples-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/kms/2014-11-01/paginators-1.json
@@ -1257,10 +1261,6 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/logs/2014-03-28/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/logs/2014-03-28/paginators-1.sdk-extras.json
 /usr/local/lib/python3.15/site-packages/botocore/data/logs/2014-03-28/service-2.json.gz
-/usr/local/lib/python3.15/site-packages/botocore/data/lookoutequipment/2020-12-15/endpoint-rule-set-1.json.gz
-/usr/local/lib/python3.15/site-packages/botocore/data/lookoutequipment/2020-12-15/examples-1.json
-/usr/local/lib/python3.15/site-packages/botocore/data/lookoutequipment/2020-12-15/paginators-1.json
-/usr/local/lib/python3.15/site-packages/botocore/data/lookoutequipment/2020-12-15/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/m2/2021-04-28/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/m2/2021-04-28/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/m2/2021-04-28/service-2.json.gz
@@ -1594,11 +1594,6 @@
 /usr/local/lib/python3.15/site-packages/botocore/data/pricing/2017-10-15/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/pricing/2017-10-15/service-2.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/pricing/2017-10-15/waiters-2.json
-/usr/local/lib/python3.15/site-packages/botocore/data/proton/2020-07-20/endpoint-rule-set-1.json.gz
-/usr/local/lib/python3.15/site-packages/botocore/data/proton/2020-07-20/examples-1.json
-/usr/local/lib/python3.15/site-packages/botocore/data/proton/2020-07-20/paginators-1.json
-/usr/local/lib/python3.15/site-packages/botocore/data/proton/2020-07-20/service-2.json.gz
-/usr/local/lib/python3.15/site-packages/botocore/data/proton/2020-07-20/waiters-2.json
 /usr/local/lib/python3.15/site-packages/botocore/data/qapps/2023-11-27/endpoint-rule-set-1.json.gz
 /usr/local/lib/python3.15/site-packages/botocore/data/qapps/2023-11-27/paginators-1.json
 /usr/local/lib/python3.15/site-packages/botocore/data/qapps/2023-11-27/service-2.json.gz
