@@ -10,10 +10,10 @@ class Py3_imapclient < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a3d18e8ef8b628b78163fa06ab8da90c34db668d77fae060416140832e4f8f0b',
-     armv7l: 'a3d18e8ef8b628b78163fa06ab8da90c34db668d77fae060416140832e4f8f0b',
-       i686: 'e5347b6b8f385bc5c31f0e52b9c12618dee53cb19e5a60ab9f979154b33ffda5',
-     x86_64: '26bb5821cca3b3f3cb1e3c1d163a04a6001f56f68fa600979db60571e71987c5'
+    aarch64: '31376c7542c468db6a3cee13b3cf50f20dba7ad6f4ddb916c1e5a3a8440a7679',
+     armv7l: '31376c7542c468db6a3cee13b3cf50f20dba7ad6f4ddb916c1e5a3a8440a7679',
+       i686: 'd117a9870e09a75dcaf02514e4c10ccfe9f9d071f38f7e9ca9dd961c0998b423',
+     x86_64: '6ac066eaf73d782f97d7fe6af9c515bd6daf82ee8094a7e1f361b0f0fae6a1a6'
   })
 
   depends_on 'py3_six'
