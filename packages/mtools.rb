@@ -11,9 +11,9 @@ class Mtools < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '046f927e02175ecc4eafd6ccb9f7a81d8a5d37d90b992a0ad659094393b3600d',
-     armv7l: '046f927e02175ecc4eafd6ccb9f7a81d8a5d37d90b992a0ad659094393b3600d',
-     x86_64: '2202e3d57b1c2b81e78125b4786d5932117f3f4a305838f30984e79ddd829cce'
+    aarch64: 'd2d4f4fb47d344a92afa2867f5dc1865016bb058fa62dcaaabbcfe11239b2d9f',
+     armv7l: 'd2d4f4fb47d344a92afa2867f5dc1865016bb058fa62dcaaabbcfe11239b2d9f',
+     x86_64: '30ffa9bc8891b97c92e98b3159e7efa6476cd197c020564fcd7d1476fc231028'
   })
 
   depends_on 'glibc' => :executable
