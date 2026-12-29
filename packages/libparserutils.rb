@@ -11,13 +11,13 @@ class Libparserutils < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a8efe2831f945ea6d485439cdbd081a595a2450c658beb3dfa1dca04439a7f12',
-     armv7l: 'a8efe2831f945ea6d485439cdbd081a595a2450c658beb3dfa1dca04439a7f12',
-       i686: 'fdf9a787490a0daacde8d10eedc2c378d6321b1f05a01c9aafe10d4d901489a6',
-     x86_64: '37336d94ef206073c83f64f46a1110c92804a158bc1563892be6479f98e29602'
+    aarch64: 'bee8015740961f6f2f4b89781a3e11993dcf65d3c10a0a315a34bb3b20bf1ceb',
+     armv7l: 'bee8015740961f6f2f4b89781a3e11993dcf65d3c10a0a315a34bb3b20bf1ceb',
+       i686: '011440f2b63f2b863e5917f68bf6a4a328fb7cea9ded6a27e5802fcbc6c2e48e',
+     x86_64: '6e80717428aaa2639654c674904b4c7026929ac689824d6e9e3711dce32fdfb7'
   })
 
-  depends_on 'glibc' # R
+  depends_on 'glibc' => :library
   depends_on 'netsurf_buildsystem' => :build
 
   @env = {
