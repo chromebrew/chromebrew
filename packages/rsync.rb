@@ -3,20 +3,20 @@ require 'buildsystems/autotools'
 class Rsync < Autotools
   description 'rsync is an open source utility that provides fast incremental file transfer.'
   homepage 'https://rsync.samba.org/'
-  version '3.5.2'
+  version '3.5.3'
   license 'GPL-3'
   compatibility 'all'
   # source_url 'https://github.com/RsyncProject/rsync'
   # git_hashtag "v#{version}"
   source_url "https://rsync.samba.org/ftp/rsync/src/rsync-#{version}.tar.gz"
-  source_sha256 'a10d591825251e070f74c98df3daad195def4ed81b4a2de16169026aea33f6c8'
+  source_sha256 '5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'fcad94e37477e1b60ff64bb5b9fac0cd1deb31cdd5a0ece1a1b571155e9db1de',
-     armv7l: 'fcad94e37477e1b60ff64bb5b9fac0cd1deb31cdd5a0ece1a1b571155e9db1de',
-       i686: 'd5ce3d778d476a0d0cba2723aa244482f2e3fafdfb8897f0f17ce9b3a8700a27',
-     x86_64: '8560da2eac311e3aac26eb6a007ddb0a87c68f490b349c33baf80bfa56978a2b'
+    aarch64: 'b45c4db3820134502a8c38709833cafca6d7887c2e1b2e4e1270f0e761720254',
+     armv7l: 'b45c4db3820134502a8c38709833cafca6d7887c2e1b2e4e1270f0e761720254',
+       i686: '5554779f3f0b39f99dd581c1198d441687f7e6583da53cede689db205ef5bd46',
+     x86_64: 'a48b75354fbd5e23b59eb49f3793e6c2973bfbf90e9b7c606b2f01c8200cda65'
   })
 
   depends_on 'acl' => :executable
