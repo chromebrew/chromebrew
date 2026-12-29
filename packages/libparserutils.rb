@@ -18,6 +18,7 @@ class Libparserutils < Package
   })
 
   depends_on 'glibc' => :library
+  depends_on 'glibc_lib' => :library
   depends_on 'netsurf_buildsystem' => :build
 
   @env = {
