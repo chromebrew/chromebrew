@@ -1,8 +1,9 @@
-# Total size: 637343
-/usr/local/share/man/man3/IO::Socket::SSL.3.zst
-/usr/local/share/man/man3/IO::Socket::SSL::Intercept.3.zst
-/usr/local/share/man/man3/IO::Socket::SSL::PublicSuffix.3.zst
-/usr/local/share/man/man3/IO::Socket::SSL::Utils.3.zst
+# Total size: 755728
+/usr/local/lib64/perl5/5.44/site_perl/auto/IO/Socket/SSL/.packlist
+/usr/local/share/man/man3/IO::Socket::SSL.3
+/usr/local/share/man/man3/IO::Socket::SSL::Intercept.3
+/usr/local/share/man/man3/IO::Socket::SSL::PublicSuffix.3
+/usr/local/share/man/man3/IO::Socket::SSL::Utils.3
 /usr/local/share/perl5/site_perl/IO/Socket/SSL.pm
 /usr/local/share/perl5/site_perl/IO/Socket/SSL.pod
 /usr/local/share/perl5/site_perl/IO/Socket/SSL/Intercept.pm
