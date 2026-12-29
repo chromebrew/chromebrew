@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Mtools < Autotools
   description 'Mtools is a collection of utilities to access MS-DOS disks from GNU and Unix without mounting them.'
   homepage 'https://www.gnu.org/software/mtools/'
-  version '4.0.50'
+  version '4.0.51'
   license 'GPL-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://ftp.gnu.org/gnu/mtools/mtools-#{version}.tar.lz"
-  source_sha256 '6adccaf371081efb6cf2fe687c88746c0978bafeb9deed5c2b03992704a1a6ab'
+  source_sha256 'b2ff1befd2b4635b6ff65dd658d83f70329394708c01369399aee3d65c19e611'
   binary_compression 'tar.zst'
 
   binary_sha256({
