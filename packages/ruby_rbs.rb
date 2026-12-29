@@ -10,14 +10,15 @@ class Ruby_rbs < RUBY
   binary_compression 'gem'
 
   binary_sha256({
-    aarch64: '660f8c64c85500b315c0b368ade148f3116fa6421487c8bb88b095a0d6984591',
-     armv7l: '660f8c64c85500b315c0b368ade148f3116fa6421487c8bb88b095a0d6984591',
-       i686: '05052c36756aacac3627055fed5c8f3b56d1739064dbe18afde5867eb8b903cd',
-     x86_64: 'bfdcaadbe7f3478da18b68f48284435d678123dcca8919aca3dd0469112112f4'
+    aarch64: '1c31415c8565553b6d07dea745cba2d47f1e8177b0ecc13da114967b89048dbe',
+     armv7l: '1c31415c8565553b6d07dea745cba2d47f1e8177b0ecc13da114967b89048dbe',
+       i686: '6c7b58c9889f87a1e854a63b2e449ab40d16db03f5bb0fcd2f3680b715e39a38',
+     x86_64: '5428ee36ba7a097002dd393d3b86a5c920de71a9388c7286e02dd5b7385ed820'
   })
 
   depends_on 'glibc' => :library
   depends_on 'glibc_lib' => :library
+  depends_on 'ruby' => :library
   depends_on 'ruby' => :logical
   depends_on 'ruby_logger' # R
   depends_on 'ruby_tsort' # R
