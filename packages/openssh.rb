@@ -11,10 +11,10 @@ class Openssh < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '71b4cc5c029169b0295bef8bfca13c42c829920cf8dc6b4d8ecd37582bd66437',
-     armv7l: '71b4cc5c029169b0295bef8bfca13c42c829920cf8dc6b4d8ecd37582bd66437',
-       i686: '5fc1543c76d4d93fdc48fde8b6756c09355d0f0288d7d5071842600f52440f2b',
-     x86_64: 'c21e96cec43780769b18e6e26838e8eb391fe069c751243ba6ea0f1b9af5ac9a'
+    aarch64: 'eeadca7cd2bbc1dc104d08148b053ce17a15d3610b9309e9c8e9962fb22666cb',
+     armv7l: 'eeadca7cd2bbc1dc104d08148b053ce17a15d3610b9309e9c8e9962fb22666cb',
+       i686: 'b3b8b9d519b267cf6c33fa6e5fa5c5ae26f881d06b79340e93c04560b2fb6ded',
+     x86_64: '08c185b4b26711aa357c67895c38b7a1e43d81ff8b2f49bd3ee2ad1cdf5fdf53'
   })
 
   depends_on 'gcc_lib' => :executable
