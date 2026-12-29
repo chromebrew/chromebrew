@@ -3,17 +3,17 @@ require 'buildsystems/autotools'
 class Mtools < Autotools
   description 'Mtools is a collection of utilities to access MS-DOS disks from GNU and Unix without mounting them.'
   homepage 'https://www.gnu.org/software/mtools/'
-  version '4.0.50'
+  version '4.0.51'
   license 'GPL-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://ftp.gnu.org/gnu/mtools/mtools-#{version}.tar.lz"
-  source_sha256 '6adccaf371081efb6cf2fe687c88746c0978bafeb9deed5c2b03992704a1a6ab'
+  source_sha256 'b2ff1befd2b4635b6ff65dd658d83f70329394708c01369399aee3d65c19e611'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '046f927e02175ecc4eafd6ccb9f7a81d8a5d37d90b992a0ad659094393b3600d',
-     armv7l: '046f927e02175ecc4eafd6ccb9f7a81d8a5d37d90b992a0ad659094393b3600d',
-     x86_64: '2202e3d57b1c2b81e78125b4786d5932117f3f4a305838f30984e79ddd829cce'
+    aarch64: 'd2d4f4fb47d344a92afa2867f5dc1865016bb058fa62dcaaabbcfe11239b2d9f',
+     armv7l: 'd2d4f4fb47d344a92afa2867f5dc1865016bb058fa62dcaaabbcfe11239b2d9f',
+     x86_64: '30ffa9bc8891b97c92e98b3159e7efa6476cd197c020564fcd7d1476fc231028'
   })
 
   depends_on 'glibc' => :executable
