@@ -1,4 +1,4 @@
-# Total size: 99572
+# Total size: 93676
 /usr/local/include/parserutils/charset/codec.h
 /usr/local/include/parserutils/charset/mibenum.h
 /usr/local/include/parserutils/charset/utf16.h
@@ -13,5 +13,5 @@
 /usr/local/include/parserutils/utils/vector.h
 /usr/local/lib/libparserutils.so
 /usr/local/lib/libparserutils.so.0
-/usr/local/lib/libparserutils.so.0.2.5
+/usr/local/lib/libparserutils.so.0.2.6
 /usr/local/lib/pkgconfig/libparserutils.pc
