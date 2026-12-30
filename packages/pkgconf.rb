@@ -3,19 +3,19 @@ require 'buildsystems/meson'
 class Pkgconf < Meson
   description 'Package compiler and linker metadata toolkit'
   homepage 'https://github.com/pkgconf/pkgconf'
-  version '3.0.11'
+  version '3.0.12'
   license 'ISC'
   compatibility 'all'
   source_url 'https://github.com/pkgconf/pkgconf.git'
   git_hashtag "pkgconf-#{version}"
-  source_sha256 'd73ec13df8809f146a1acddec7408feaae0982d1e06afc42e3494f686ca87bfc'
+  source_sha256 '37d40b9eecd4ffae492ee458dd12047713baf245d2b653e82b81be3c735da0e6'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cbb76a79e426140b900aba69abde2bf7b2ca59c13a1a67c362959914fe43af58',
-     armv7l: 'cbb76a79e426140b900aba69abde2bf7b2ca59c13a1a67c362959914fe43af58',
-       i686: '8e37552cc635fe959fa52c018799e073fc3a956aa9f7bbba34c4d20d9a269df3',
-     x86_64: '0ef6f839c4eaf99ea00c0fb7868a5cddaac157be7d63f94364608eec1e9aee23'
+    aarch64: 'edc47fac4520a238f2b33a6d41f2c90a808ef12a01d3839872b84a04c2dc5487',
+     armv7l: 'edc47fac4520a238f2b33a6d41f2c90a808ef12a01d3839872b84a04c2dc5487',
+       i686: 'd856dee36910148ddc9bd3161d46d8b08c4273a61aa089e0349b096ecdce6302',
+     x86_64: '0840fd45c6d8c65e62d0a75f8a4c3b2150916d8f2d23e61a49a233605a070b82'
   })
 
   depends_on 'gcc_lib' # R
