@@ -3,18 +3,18 @@ require 'buildsystems/autotools'
 class Remind < Autotools
   description 'Remind is a sophisticated calendar and alarm program.'
   homepage 'https://dianne.skoll.ca/projects/remind/'
-  version '06.03.07'
+  version '06.03.10'
   license 'GPL-2'
   compatibility 'all'
   source_url "https://dianne.skoll.ca/projects/remind/download/remind-#{version}.tar.gz"
-  source_sha256 '38b2afaf4cc2ef5642c8ea85c61c3658d575a381be58baf4a5a05f419a9637a2'
+  source_sha256 '92378bb7cf6bf3fbcadb619ba34393ebb5b8f9bc71f804384db88a026a8ebc0d'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1b88319cd9bfa17abf5a0de4412a0526882135b945c19d4527d42d73a894101b',
-     armv7l: '1b88319cd9bfa17abf5a0de4412a0526882135b945c19d4527d42d73a894101b',
-       i686: '43f64c996ca819a937ebbe7c74eeccd16390dec06f3ef3c18655fbf48fc62490',
-     x86_64: 'eda1e62fe905a5c3689ea626ecd52f4d791efcba74038f481ef081c2b2f0c7ed'
+    aarch64: '1f39f1c1306fbb7472c3eed5a8d44f671df0daedf999ab261a46a789777cb7f7',
+     armv7l: '1f39f1c1306fbb7472c3eed5a8d44f671df0daedf999ab261a46a789777cb7f7',
+       i686: 'f23a7b51a0514c7d64950530579e367c824b565e7af85c2dc1b1a5445a607005',
+     x86_64: '6a5d43b87e2442e2c52cfc69aa9563d31945f73367f96d67d2c566db14317688'
   })
 
   depends_on 'glibc' => :executable
