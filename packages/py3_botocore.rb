@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_botocore < Pip
   description 'Low-level, data-driven core of boto 3.'
   homepage 'https://github.com/boto/botocore'
-  version "1.45.9-#{CREW_PY_VER}"
+  version "1.45.10-#{CREW_PY_VER}"
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '51441ba4c1a924c00b2c4fab25fb60e6ea2e2e19ea3394b6555a9abb57538438',
-     armv7l: '51441ba4c1a924c00b2c4fab25fb60e6ea2e2e19ea3394b6555a9abb57538438',
-       i686: 'b26eb3f89a0fda298534cfad60456919b00dd3bd5140721cc9b8c1ebc0b5a2a1',
-     x86_64: '2cbb22531be1639c8748c8338b1feac8f36e0991849a0c7f3525fe043aabc559'
+    aarch64: 'b87cc5c843264f476e3d456b065c8e68ac21d09bd3d7484ff5e73242ab715635',
+     armv7l: 'b87cc5c843264f476e3d456b065c8e68ac21d09bd3d7484ff5e73242ab715635',
+       i686: 'c0a14223b009d74e52976712b02e234bd93655ddfd55ef43c96d964ae4cd8210',
+     x86_64: 'f14bce0d70a19bebab70df531071c11899aa5ee84179142c54b2bee194447c0b'
   })
 
   depends_on 'python3' => :logical
