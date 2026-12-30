@@ -3,7 +3,7 @@ require 'package'
 class Frp < Package
   description 'A fast reverse proxy'
   homepage 'https://github.com/fatedier/frp'
-  version '0.72.1'
+  version '0.73.0'
   license 'Apache-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url({
@@ -12,9 +12,9 @@ class Frp < Package
      x86_64: "https://github.com/fatedier/frp/releases/download/v#{version}/frp_#{version}_linux_amd64.tar.gz"
   })
   source_sha256({
-    aarch64: 'a94b9b2d1fb7e585b02fac06de99c576b54547c3cac0a1494b212fb1f87f17c7',
-     armv7l: 'a94b9b2d1fb7e585b02fac06de99c576b54547c3cac0a1494b212fb1f87f17c7',
-     x86_64: '2cd1ea94ad059d457d52a74a5346fa7807ed196187405e834f5547df20ee4394'
+    aarch64: 'ed9bbb30d87a7599f2bb5e0ad1702d41f62a8e5c9a2aeec9c2c45fb75286d3d1',
+     armv7l: 'ed9bbb30d87a7599f2bb5e0ad1702d41f62a8e5c9a2aeec9c2c45fb75286d3d1',
+     x86_64: '9fdf16309634dcee8ef9158de71384a923b7d0ddaa9a20bce86bcbab4d79a32e'
   })
 
   no_compile_needed
