@@ -3,12 +3,12 @@ require 'buildsystems/meson'
 class Pkgconf < Meson
   description 'Package compiler and linker metadata toolkit'
   homepage 'https://github.com/pkgconf/pkgconf'
-  version '3.0.11'
+  version '3.0.12'
   license 'ISC'
   compatibility 'all'
   source_url 'https://github.com/pkgconf/pkgconf.git'
   git_hashtag "pkgconf-#{version}"
-  source_sha256 'd73ec13df8809f146a1acddec7408feaae0982d1e06afc42e3494f686ca87bfc'
+  source_sha256 '37d40b9eecd4ffae492ee458dd12047713baf245d2b653e82b81be3c735da0e6'
   binary_compression 'tar.zst'
 
   binary_sha256({
