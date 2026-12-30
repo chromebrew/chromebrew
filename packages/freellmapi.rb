@@ -3,11 +3,11 @@ require 'package'
 class Freellmapi < Package
   description 'Aggregate free tiers from dozens of LLM providers'
   homepage 'https://freellmapi.co/'
-  version '0.16.90'
+  version '0.16.91'
   license 'MIT'
   compatibility 'x86_64'
   source_url "https://github.com/tashfeenahmed/freellmapi/releases/download/v#{version}/FreeLLMAPI-#{version}.AppImage"
-  source_sha256 'c1acfd8cd7fd0b22924f936f2f870db4927bf07c465da0143afba464cdc7f0c3'
+  source_sha256 '3849b76c3294fc24b398c7c117bf68f975b9e378c1e42185b2abe3df63b43549'
 
   depends_on 'gtk3' => :logical
 
