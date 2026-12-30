@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Remind < Autotools
   description 'Remind is a sophisticated calendar and alarm program.'
   homepage 'https://dianne.skoll.ca/projects/remind/'
-  version '06.03.07'
+  version '06.03.10'
   license 'GPL-2'
   compatibility 'all'
   source_url "https://dianne.skoll.ca/projects/remind/download/remind-#{version}.tar.gz"
-  source_sha256 '38b2afaf4cc2ef5642c8ea85c61c3658d575a381be58baf4a5a05f419a9637a2'
+  source_sha256 '92378bb7cf6bf3fbcadb619ba34393ebb5b8f9bc71f804384db88a026a8ebc0d'
   binary_compression 'tar.zst'
 
   binary_sha256({
