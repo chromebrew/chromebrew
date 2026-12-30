@@ -1,4 +1,4 @@
-# Total size: 765128
+# Total size: 759870
 /usr/local/bin/imgcmp
 /usr/local/bin/imginfo
 /usr/local/bin/jasper
@@ -28,7 +28,7 @@
 /usr/local/include/jasper/jasper.h
 /usr/local/lib64/libjasper.so
 /usr/local/lib64/libjasper.so.8
-/usr/local/lib64/libjasper.so.8.0.0
+/usr/local/lib64/libjasper.so.8.0.1
 /usr/local/lib64/pkgconfig/jasper.pc
 /usr/local/share/doc/JasPer/README.md
 /usr/local/share/man/man1/imgcmp.1.zst

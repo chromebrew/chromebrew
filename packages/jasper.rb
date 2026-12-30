@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Jasper < CMake
   description 'The JasPer Project is an open-source initiative to provide a free software-based reference implementation of the codec specified in the JPEG-2000 Part-1 standard (i.e., ISO/IEC 15444-1).'
   homepage 'https://www.ece.uvic.ca/~frodo/jasper/'
-  version '4.3.0'
+  version '4.3.1'
   license 'JasPer-2.0'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/jasper-software/jasper.git'
@@ -11,9 +11,9 @@ class Jasper < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'da0374fad5f62d7711573d7d4edb9de5a4b36da46750fd2e146ca8c5785f0d5b',
-     armv7l: 'da0374fad5f62d7711573d7d4edb9de5a4b36da46750fd2e146ca8c5785f0d5b',
-     x86_64: 'ec4e264e44c80177fd3dafe83b5e31ecacd979bef0bb0ac5d164ece0bece06f0'
+    aarch64: '0bda8ab9c2fe80828345600930e167a0d5e83dc4bd4a1fed86a2b26ae22ca89c',
+     armv7l: '0bda8ab9c2fe80828345600930e167a0d5e83dc4bd4a1fed86a2b26ae22ca89c',
+     x86_64: '2f07d11c36f0248b9a7f49d63ff855fbc2141fe5626c815bdd9887074d32d850'
   })
 
   depends_on 'freeglut' => :executable
