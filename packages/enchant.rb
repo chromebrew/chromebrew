@@ -11,9 +11,9 @@ class Enchant < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '90cc314916312b4c9340f6540a3a8d19b33ca45dcf7e352c9fea9cde17fcb194',
-     armv7l: '90cc314916312b4c9340f6540a3a8d19b33ca45dcf7e352c9fea9cde17fcb194',
-     x86_64: '2d4d7e185020c27c5c70a7a628558a2b2db33477bdb1ecf912689a7f0b5cd7da'
+    aarch64: 'ac35053a759cc7ae5c0ece4889619e66c864edcf7136e136f3f0b7f138b22923',
+     armv7l: 'ac35053a759cc7ae5c0ece4889619e66c864edcf7136e136f3f0b7f138b22923',
+     x86_64: '1d42d83ed9158999ae99984c60b7b9a027b7b93efd3290b17c4f22a14bacfda9'
   })
 
   depends_on 'aspell' => :library
