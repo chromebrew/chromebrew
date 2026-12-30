@@ -3,18 +3,18 @@ require 'package'
 class Sbcl < Package
   description 'Steel Bank Common Lisp (SBCL) is a high performance Common Lisp compiler.'
   homepage 'http://www.sbcl.org/index.html'
-  version '2.6.11'
+  version '2.7.0'
   license 'MIT'
   compatibility 'all'
   source_url "https://downloads.sourceforge.net/project/sbcl/sbcl/#{version}/sbcl-#{version}-source.tar.bz2"
-  source_sha256 '198009fd584aa45e4a580d3f73957d50f549c4e9d98f51b08709d407ebbe634f'
+  source_sha256 'e53a19dae911fd4071368b68701766cda4891c013fcbc1cc6ae0e72bc75a0d88'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '786c3ee31cc9d60e34b9e3370e1ba9fc5e3c3ccfebd168111ddc21acc229acce',
-     armv7l: '786c3ee31cc9d60e34b9e3370e1ba9fc5e3c3ccfebd168111ddc21acc229acce',
-       i686: '4fbb45f27258d102880489c476012ad9d7dd41d38a1d234de91871d28212249d',
-     x86_64: 'e92e6a111b6dff986d3bde9f628007ba6c21adea4ab7e1024c2a18e9274765fe'
+    aarch64: '07b26fb3f6e3ab884ae18cc7b3da1d1275bca6326624cafaeb3423da93dc5899',
+     armv7l: '07b26fb3f6e3ab884ae18cc7b3da1d1275bca6326624cafaeb3423da93dc5899',
+       i686: '4072b74ea6dcc4f3dae8b793ea2a47399f8356716e6104527c4990cd2c7cb73c',
+     x86_64: 'aaf5c00057bcd97e8908cd044ce5225cddfda90b61639a5ec72cdc759b275ab6'
   })
 
   depends_on 'clisp' => :build
