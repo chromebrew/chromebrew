@@ -3,7 +3,7 @@ require 'package'
 class Bitcoin_core < Package
   description 'Bitcoin Core is a full Bitcoin client and builds the backbone of the network.'
   homepage 'https://bitcoincore.org/'
-  version '32.1'
+  version '32.2'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.29'
@@ -13,9 +13,9 @@ class Bitcoin_core < Package
      x86_64: "https://bitcoincore.org/bin/bitcoin-core-#{version}/bitcoin-#{version}-x86_64-linux-gnu.tar.gz"
   })
   source_sha256({
-    aarch64: 'd3eb66edc34be230667d925a30e2b590c0671cd65e0302bfc5c6aa57fd3eb9a6',
-     armv7l: 'd3eb66edc34be230667d925a30e2b590c0671cd65e0302bfc5c6aa57fd3eb9a6',
-     x86_64: '61545c17c3120fb7412f896d248b11993af04ec8817aad3649c55b2afb044963'
+    aarch64: '57d203f368e51e9114dc359a8f5f8ca3d1b29bd786ac9ff64574506e028e3d0b',
+     armv7l: '57d203f368e51e9114dc359a8f5f8ca3d1b29bd786ac9ff64574506e028e3d0b',
+     x86_64: 'e0e6c28d2e692fc1ba9f8c2878bf34af58fbbef675c6b5f5eec144ff6b3a1294'
   })
 
   # Dependencies needed for bitcoin-qt
