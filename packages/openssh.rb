@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Openssh < Autotools
   description 'OpenSSH is the premier connectivity tool for remote login with the SSH protocol.'
   homepage 'https://www.openssh.com/'
-  version '10.7p1'
+  version '10.7p2'
   license 'BSD and GPL-2'
   compatibility 'all'
   source_url "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-#{version}.tar.gz"
