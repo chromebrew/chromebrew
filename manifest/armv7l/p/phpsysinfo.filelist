@@ -1,4 +1,4 @@
-# Total size: 4096174
+# Total size: 4104618
 /usr/local/share/phpsysinfo/CHANGELOG.md
 /usr/local/share/phpsysinfo/COPYING
 /usr/local/share/phpsysinfo/Dockerfile
@@ -614,6 +614,8 @@
 /usr/local/share/phpsysinfo/sample/distrotest/Cloud/5.10.txt
 /usr/local/share/phpsysinfo/sample/distrotest/Cloud/6.4.txt
 /usr/local/share/phpsysinfo/sample/distrotest/Cloud/7.2.txt
+/usr/local/share/phpsysinfo/sample/distrotest/Cloud/9.8-CageFS.txt
+/usr/local/share/phpsysinfo/sample/distrotest/Cloud/9.8.txt
 /usr/local/share/phpsysinfo/sample/distrotest/Container/1409.2.0.txt
 /usr/local/share/phpsysinfo/sample/distrotest/CoreOS/367.1.0.txt
 /usr/local/share/phpsysinfo/sample/distrotest/Crux/2.8.txt
