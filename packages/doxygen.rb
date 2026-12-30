@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Doxygen < CMake
   description 'Doxygen is the de facto standard tool for generating documentation from annotated C++ sources, but it also supports other popular programming languages such as C, Objective-C, C#, PHP, Java, Python, IDL (Corba, Microsoft, and UNO/OpenOffice flavors), Fortran, VHDL, Tcl, and to some extent D.'
   homepage 'https://www.doxygen.nl/'
-  version '1.18.0'
+  version '1.19.0'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/doxygen/doxygen.git'
@@ -11,10 +11,10 @@ class Doxygen < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'edbb15026408011e005e2a4b6b8eb01847c53de45967d067b21a4efccb578fd6',
-     armv7l: 'edbb15026408011e005e2a4b6b8eb01847c53de45967d067b21a4efccb578fd6',
-       i686: '3d30da5947bb208241a08f2e2815016a917b6bb93595bc93475ebdf8b06cd761',
-     x86_64: '607a444286eb9ff6772b1ff4f02368f05df07b6acbd48c7329fe64981e76f2ca'
+    aarch64: '786e793eaeeb27c0961041a289a9e8e268a5dc902e3c46764b605c5d316cd821',
+     armv7l: '786e793eaeeb27c0961041a289a9e8e268a5dc902e3c46764b605c5d316cd821',
+       i686: 'fb76d47e64e9e05cbf5baa17e82a79d860073cf77e9c72cc7843ecc8c6cccbc1',
+     x86_64: 'b9dccb07c3e287e0d6d6e37177df304a4f4092a72677bfbeff43d89b9f4c2e07'
   })
 
   depends_on 'gcc_lib' => :executable
