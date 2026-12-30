@@ -3,12 +3,12 @@ require 'package'
 class Strata < Package
   description 'Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.'
   homepage 'https://github.com/niko1221/strata'
-  version '0.2.44'
+  version '0.2.46'
   license 'MIT'
   compatibility 'x86_64'
   min_glibc '2.33'
   source_url "https://github.com/Niko1221/Strata/releases/download/v#{version}/Strata-#{version}-linux-x86_64.AppImage"
-  source_sha256 '87c56010bf17f19ddc640a88af9eb75cffd1fa06a6dbafb40c113af5d8aaf47b'
+  source_sha256 '99815d66f64812ec05948f9af931137cf7c0299c7358f09e30b296e987a22e58'
 
   depends_on 'sommelier' => :logical
 
