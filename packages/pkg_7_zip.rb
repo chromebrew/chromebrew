@@ -4,7 +4,7 @@ class Pkg_7_zip < Package
   description 'Official implantation of 7za.exe in Linux. File archiver with a high compression ratio.'
   homepage 'https://www.7-zip.org'
   license 'LGPL-2.1+'
-  version '26.06'
+  version '26.07'
   compatibility 'all'
   source_url({
     aarch64: "https://github.com/ip7z/7zip/releases/download/#{version}/7z#{version.delete('.')}-linux-arm.tar.xz",
@@ -13,10 +13,10 @@ class Pkg_7_zip < Package
      x86_64: "https://github.com/ip7z/7zip/releases/download/#{version}/7z#{version.delete('.')}-linux-x64.tar.xz"
   })
   source_sha256({
-    aarch64: 'aeac17d8740c10419fb15759d2831a5221e7b8c0fd3f665cb0564fcec5832c59',
-     armv7l: 'aeac17d8740c10419fb15759d2831a5221e7b8c0fd3f665cb0564fcec5832c59',
-       i686: '53b527b3e5e1e7107abdbfce78bf16ca325b42e78e0b94c17dea1880cbef2e74',
-     x86_64: '2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e'
+    aarch64: 'a40b162395bcbf1199e6cb96a9dd4758a9f29e5569b8b188fe0b32887fadbd21',
+     armv7l: 'a40b162395bcbf1199e6cb96a9dd4758a9f29e5569b8b188fe0b32887fadbd21',
+       i686: '7da8cc9918df03d19a4319e818d5cd80df14ad870af6e9a83c7bf5906fdf1d92',
+     x86_64: '727abe35ce156da6eb45c369467e2d10ca22939b647fe5c011745d9556a55615'
   })
 
   no_compile_needed
