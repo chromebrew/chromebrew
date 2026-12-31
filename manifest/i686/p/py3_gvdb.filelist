@@ -1,11 +1,11 @@
 # Total size: 290552
 /usr/local/bin/gvdb
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/INSTALLER
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/REQUESTED
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/gvdb-0.40.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/INSTALLER
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/REQUESTED
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/gvdb-0.41.0.dist-info/entry_points.txt
 /usr/local/lib/python3.15/site-packages/gvdb/__init__.py
 /usr/local/lib/python3.15/site-packages/gvdb/__pycache__/__init__.cpython-315.pyc
 /usr/local/lib/python3.15/site-packages/gvdb/__pycache__/cli.cpython-315.pyc
