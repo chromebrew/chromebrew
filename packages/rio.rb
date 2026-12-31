@@ -11,7 +11,7 @@ class Rio < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '8cff9f845b14d4b48c1609bfb51f1b206de33aa380120e429a3805328a308bb6'
+     x86_64: 'fcdb7e2f0613b753b2ea634536660b81ed3e4b092cb39b792c7aef6d7ca8bab6'
   })
 
   depends_on 'fontconfig' => :executable
