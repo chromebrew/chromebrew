@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Unshield < CMake
   description 'Tool and library to extract CAB files from InstallShield installers.'
   homepage 'https://github.com/twogood/unshield'
-  version '1.7.0'
+  version '1.8.0'
   license 'MIT'
   compatibility 'all'
   source_url 'https://github.com/twogood/unshield.git'
