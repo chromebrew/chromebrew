@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Tmux < Autotools
   description 'tmux is a terminal multiplexer'
   homepage 'https://tmux.github.io/'
-  version '3.8a'
+  version '3.8b'
   license 'ISC'
   compatibility 'all'
   source_url 'https://github.com/tmux/tmux.git'
@@ -11,10 +11,10 @@ class Tmux < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5ec2cd1e52616bab02a66d712580e3fd91dec3b6935f805880c25d8915bcf190',
-     armv7l: '5ec2cd1e52616bab02a66d712580e3fd91dec3b6935f805880c25d8915bcf190',
-       i686: 'bf657954159dd49611b574316bd489e2d9e532c43f71793d941f6cdd0538adf9',
-     x86_64: 'ade93be7bbc38bf25d386748dbcec12bbc0921df9cefee801fc4250f12e7341e'
+    aarch64: '37b3d48aca1f1ad78a15cc882f5f89491308f50018066ea92744c76303a8124d',
+     armv7l: '37b3d48aca1f1ad78a15cc882f5f89491308f50018066ea92744c76303a8124d',
+       i686: '045cbd88bde0405dfd7e40e2ff3094ef33ceb9ef624e43d6bee50640e8119616',
+     x86_64: '79e8ef765268cf16d034662d045eeeb9881ba9cd361cc21494c88cea78e335b9'
   })
 
   depends_on 'glibc' => :executable
