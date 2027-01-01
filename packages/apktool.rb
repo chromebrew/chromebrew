@@ -3,11 +3,11 @@ require 'package'
 class Apktool < Package
   description 'A tool for reverse engineering Android apk files'
   homepage 'https://apktool.org/'
-  version '3.0.3'
+  version '3.1.0'
   license 'Apache-2.0'
   compatibility 'all'
   source_url "https://raw.githubusercontent.com/iBotPeaches/Apktool/v#{version}/scripts/linux/apktool"
-  source_sha256 '493a9c98df968a25c373ca9df871ca77730c82954be4959b74e90adaf91a0e77'
+  source_sha256 'a851371023c43ca9b9a30218f87f9fd536304283de7b85447183ae811dfd033c'
 
   depends_on 'openjdk17'
 
