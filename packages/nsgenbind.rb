@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Nsgenbind < Autotools
   description 'Tool to generate javascript to dom bindings from w3c webid files'
   homepage 'https://www.netsurf-browser.org'
-  version '0.9'
+  version '0.10'
   license 'MIT'
   compatibility 'all'
   source_url "https://download.netsurf-browser.org/libs/releases/nsgenbind-#{version}-src.tar.gz"
-  source_sha256 '232ce0f66cbc2c3eed6288ae26de2c567bbfbbc01d8b0f6fc6c1c1649d4b385d'
+  source_sha256 'b974251aaf8a6e8a46763084accfec09a6f2da703bd3296f66e312019343d9dc'
   binary_compression 'tar.zst'
 
   binary_sha256({
