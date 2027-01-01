@@ -11,10 +11,10 @@ class Broot < RUST
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '587d74aed702725bfb4490d6d1209ff0d86ea9801b7cd7f5475e517f892a37eb',
-     armv7l: '587d74aed702725bfb4490d6d1209ff0d86ea9801b7cd7f5475e517f892a37eb',
-       i686: 'e63de6dd194c672100e0212fc5fa5afc1c1c1c432b332cfb3c6a79c0ca117eed',
-     x86_64: 'd121f8245bb3b0448e381f30c13adbfc27f7b981e519828787345ca667966e0c'
+    aarch64: '105d0a5e3f8c3e53023294a2fd6e9614c18c2270efd4c7c45adf9dc623df4496',
+     armv7l: '105d0a5e3f8c3e53023294a2fd6e9614c18c2270efd4c7c45adf9dc623df4496',
+       i686: 'eaf9af4e9855dd5afe78b76ecf9ac609b7146cd99008a6c60804f73823a6c87f',
+     x86_64: '9a2129f4668acf3dbbc77fa2c4b0afbc5435e6b2511cff599f90bdb159a903c4'
   })
 
   depends_on 'gcc_lib' => :executable
