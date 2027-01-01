@@ -11,10 +11,10 @@ class Aliyun_cli < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f33ff4a9b6e4d5ae4b8c07906079ca9afeb73695065f31cd09db6ea903daa165',
-     armv7l: 'f33ff4a9b6e4d5ae4b8c07906079ca9afeb73695065f31cd09db6ea903daa165',
-       i686: '798fffe864c374362a392f0ab5d22d884d192b38151e0fa93c4db2c980dca00e',
-     x86_64: 'd96c281a6dbbe923bfff8f2b736b572e56900af7bb531b339e4fdc875596e0b8'
+    aarch64: '81d1cb13a2310b540ea00ac2009d801f45f0bc99509b0316324508cb4bb201be',
+     armv7l: '81d1cb13a2310b540ea00ac2009d801f45f0bc99509b0316324508cb4bb201be',
+       i686: '5824c03a426e7ccb1baa986735f93d4548ad96e509212f626a22dfb3dcc1fc1f',
+     x86_64: 'f2eee9e6634d5da73b6678e6df51f341a553da0657fdd36472e385a410f25eba'
   })
 
   depends_on 'glibc' => :executable
