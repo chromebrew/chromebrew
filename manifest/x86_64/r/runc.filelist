@@ -1,6 +1,6 @@
-# Total size: 2799778
+# Total size: 8010183
 /usr/local/bin/runc
-/usr/local/share/bash-completion/completions/runc
+/usr/local/etc/bash.d/10-runc
 /usr/local/share/man/man8/runc-checkpoint.8.zst
 /usr/local/share/man/man8/runc-create.8.zst
 /usr/local/share/man/man8/runc-delete.8.zst
