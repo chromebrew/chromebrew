@@ -1,0 +1,3 @@
+#!/bin/bash
+runc -h | head
+runc -v
