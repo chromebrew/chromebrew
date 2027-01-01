@@ -3,7 +3,7 @@ require 'package'
 class Atuin < Package
   description 'Sync, search and backup shell history.'
   homepage 'https://atuin.sh/'
-  version '18.30.0'
+  version '18.30.1'
   license 'MIT'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://github.com/atuinsh/atuin.git'
@@ -11,9 +11,9 @@ class Atuin < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1f2d71cb8441c48f50b8aa4451f8a1b8ea86e980150ee21507e1c8d82bba1bb9',
-     armv7l: '1f2d71cb8441c48f50b8aa4451f8a1b8ea86e980150ee21507e1c8d82bba1bb9',
-     x86_64: '4806fe0ffc62eedde21c825892158814fb28d550a814fa844084d64121466175'
+    aarch64: '8a8da4451b654a8b157b23629c5ee7a6bb2a6fefb36b54a43301448bd2bbbcfe',
+     armv7l: '8a8da4451b654a8b157b23629c5ee7a6bb2a6fefb36b54a43301448bd2bbbcfe',
+     x86_64: '5c846e620ca4b0001621f72cc886d873e32967420fa6f3e800877b97c9560a17'
   })
 
   depends_on 'gcc_lib' => :executable
