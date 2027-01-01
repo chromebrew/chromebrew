@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Xorg_proto < Meson
   description 'The xorgproto package provides the header files required to build the X Window system, and to allow other applications to build against the installed X Window system.'
   homepage 'https://www.x.org/wiki/'
-  version '2026.1'
+  version '2026.2'
   license 'MIT'
   compatibility 'all'
   source_url 'https://gitlab.freedesktop.org/xorg/proto/xorgproto.git'
@@ -11,10 +11,10 @@ class Xorg_proto < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'c95eec05bf4f04bf2b9446cc2de1bad4d6b8d7e413a55c8bb2473f2631f68981',
-     armv7l: 'c95eec05bf4f04bf2b9446cc2de1bad4d6b8d7e413a55c8bb2473f2631f68981',
-       i686: 'bce1904f1280bb37154c3cb039925887dde41ff3f8e9aeb47a14e74bf85cfea8',
-     x86_64: 'd45e1eb41187eba9ec78e791ea80f8f12cba772793e328870ecdf3df3c4620d2'
+    aarch64: 'cc486599af9688b442addbedf8138d283c88cb84379ebfb9b4440c1264d48101',
+     armv7l: 'cc486599af9688b442addbedf8138d283c88cb84379ebfb9b4440c1264d48101',
+       i686: '13d4a338f68ec442dc32596b70a406f0c34e48b54ea08166f9aff03e7d2e47e2',
+     x86_64: 'a860a9932228d4bbcec71269b4dc5a6cb9a1592e0d82fd535d02cacdc47c55b3'
   })
 
   # This is needed to provide the deprecated printproto specifications required to build libxp, which is itself deprecated.
