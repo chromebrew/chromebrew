@@ -14,9 +14,9 @@ class Fastfetch < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '5029c21a9a989f56adc627ba69ed837bc7fc56d54f12432c55e7c35c1b2029e1',
-     armv7l: '5029c21a9a989f56adc627ba69ed837bc7fc56d54f12432c55e7c35c1b2029e1',
-     x86_64: '6663d9ccc3f0270121fd96779e34971d4e596756a80d7b96a6ba7f9a43f639f9'
+    aarch64: 'c2cc3a0a6529d80ff4ce1bb7c22a1c7878ab3e7b046b0b610b21bbc93d6c23ae',
+     armv7l: 'c2cc3a0a6529d80ff4ce1bb7c22a1c7878ab3e7b046b0b610b21bbc93d6c23ae',
+     x86_64: '5e336bc8ae3878fcbf33f58b87fa09115c8fe16d8c7a54736f8a985ad12249af'
   })
 
   depends_on 'chafa' => :build
