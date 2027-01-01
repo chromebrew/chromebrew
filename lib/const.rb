@@ -4,7 +4,7 @@ require 'etc'
 require 'open3'
 
 OLD_CREW_VERSION = defined?(CREW_VERSION) ? CREW_VERSION : '1.0'
-CREW_VERSION = '1.77.8' unless defined?(CREW_VERSION) && CREW_VERSION == OLD_CREW_VERSION
+CREW_VERSION = '1.77.9' unless defined?(CREW_VERSION) && CREW_VERSION == OLD_CREW_VERSION
 
 # Kernel architecture.
 KERN_ARCH = Etc.uname[:machine]
@@ -359,7 +359,7 @@ crew_llvm_ver_default = '23'
 crew_perl_ver_default = '5.44'
 crew_py_ver_default = '3.15'
 crew_ruby_ver_default = '4.1'
-crew_rust_ver_default = '1.98'
+crew_rust_ver_default = '1.101'
 if ENV['CI']
   CREW_BOOST_VER = "boost#{crew_boost_ver_default}"
   CREW_GCC_VER  = "gcc#{crew_gcc_ver_default}"
