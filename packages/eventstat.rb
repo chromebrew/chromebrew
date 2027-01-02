@@ -3,7 +3,7 @@ require 'package'
 class Eventstat < Package
   description 'Eventstat periodically dumps out the current kernel event state.'
   homepage 'https://github.com/ColinIanKing/eventstat'
-  version '0.06.00'
+  version '0.06.01'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/eventstat.git'
@@ -11,10 +11,10 @@ class Eventstat < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '9faa4f4d58cb1b796a0e63607ca4a06c904066739dd164c14f3da2e34b03d3c4',
-     armv7l: '9faa4f4d58cb1b796a0e63607ca4a06c904066739dd164c14f3da2e34b03d3c4',
-       i686: 'd20adfc4a356146816d71df0562e0c9f971de3346e457a684a303464fc089d6e',
-     x86_64: '4ab08da1083a697af8827efbcd19e136f40cee0036a7f09f64533646b7b7364d'
+    aarch64: 'cf1e22ce1298a757bd2248bb79ba46357b181d5ea292577d414c6f893374ab0f',
+     armv7l: 'cf1e22ce1298a757bd2248bb79ba46357b181d5ea292577d414c6f893374ab0f',
+       i686: '9ba3107eb29327644eaf7dedc593a24cbaad0d73e12c68a89312b43975903f3e',
+     x86_64: '80c014a87bd931d5221082374eb12508c27858bebb7853760a308020a5236384'
   })
 
   depends_on 'glibc' => :executable
