@@ -10,10 +10,10 @@ class Py3_imagesize < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '89e34faf04cbac970326a899600744d390fa92e21c45867aae3ffb7bd6a719bb',
-     armv7l: '89e34faf04cbac970326a899600744d390fa92e21c45867aae3ffb7bd6a719bb',
-       i686: '2710d36f087aa33ab95085db654bbfb88c3cdddfe01b9b55d531504d39c96cb5',
-     x86_64: 'c8668c729c1badc3a3892a7a1138c9c92bd81d29cd1fa3e3600821a724fc8b54'
+    aarch64: '52eedc032561fc3d232edc57635ba069c69a8f1b5ff3c83302c5f6e61a85d600',
+     armv7l: '52eedc032561fc3d232edc57635ba069c69a8f1b5ff3c83302c5f6e61a85d600',
+       i686: 'cdf351e65919ca921de21159021d5f3a45bd8b7b8e6bd1712ee4b235820d040e',
+     x86_64: '119b938aa01e2edecc259a9cb989424ac1f5a44d17bff4bbd8971b1fd3cc23b9'
   })
 
   depends_on 'python3' => :logical
