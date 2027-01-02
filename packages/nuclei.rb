@@ -3,7 +3,7 @@ require 'package'
 class Nuclei < Package
   description 'Fast, customizable vulnerability scanner'
   homepage 'https://docs.projectdiscovery.io/tools/nuclei'
-  version '3.11.1'
+  version '3.12.0'
   license 'MIT'
   compatibility 'all'
   source_url({
@@ -13,10 +13,10 @@ class Nuclei < Package
      x86_64: "https://github.com/projectdiscovery/nuclei/releases/download/v#{version}/nuclei_#{version}_linux_amd64.zip"
   })
   source_sha256({
-    aarch64: '22940b798dfe11aa1c67c9041c32916cec5ceaca132a6ec426e87c92282c64ae',
-     armv7l: '22940b798dfe11aa1c67c9041c32916cec5ceaca132a6ec426e87c92282c64ae',
-       i686: 'e19ea942f099406cc6f0a9192dd8d0fbf6f236473905c5b10f30a2aaaab3cef0',
-     x86_64: 'ea63d4ae232808cd7c6bc00d0142428e231fab59dae01042246097d195835ab6'
+    aarch64: 'cc191effba8dfa3d3b724df15944cae4a99ebe4f1dc86dea7cea5f36abc8c148',
+     armv7l: 'cc191effba8dfa3d3b724df15944cae4a99ebe4f1dc86dea7cea5f36abc8c148',
+       i686: '715e7331d846d136d23bbaad96dc6fa43fe2db2997cc65140cdd59bd423836cd',
+     x86_64: 'c318e4758b7a7771db2bda1ecb196b9017ca6b2e23d9e54914280de97d8ea09c'
   })
 
   no_compile_needed

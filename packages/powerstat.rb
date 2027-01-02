@@ -3,7 +3,7 @@ require 'package'
 class Powerstat < Package
   description 'Powerstat measures the power consumption of a laptop using the ACPI battery information.'
   homepage 'https://github.com/ColinIanKing/powerstat'
-  version '0.04.06'
+  version '0.04.07'
   license 'GPL-2+'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/powerstat.git'
@@ -11,10 +11,10 @@ class Powerstat < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '1d35badff9788712149a2593a8e5262cc5f60bbebf60ebe754a4dec7ee9c2b54',
-     armv7l: '1d35badff9788712149a2593a8e5262cc5f60bbebf60ebe754a4dec7ee9c2b54',
-       i686: 'd0a2d380c846673a72f0bbe11e1139437a9f857995869567be5a4de299d714cc',
-     x86_64: '1116cc08bc8f783b806fb3b130c1641b790a56fdb0486da23c57557ab19f47f4'
+    aarch64: 'c7ff62f771eaa474194f2728a1aafdf081e8d9cb914fc8b55380c2754a361e5b',
+     armv7l: 'c7ff62f771eaa474194f2728a1aafdf081e8d9cb914fc8b55380c2754a361e5b',
+       i686: 'b3d19f6b4182dc7eaea90a5520d245f6dd55c26c0070d90d494902e1f6556f2d',
+     x86_64: '05c220f6e7231b94e7df20ea8432d1568e61fc3f1b49f6b6b02c05714e8b7d37'
   })
 
   depends_on 'glibc' => :executable

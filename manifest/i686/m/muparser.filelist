@@ -1,4 +1,4 @@
-# Total size: 711804
+# Total size: 815276
 /usr/local/include/muParser.h
 /usr/local/include/muParserBase.h
 /usr/local/include/muParserBytecode.h
@@ -17,6 +17,6 @@
 /usr/local/lib/cmake/muparser/muparserConfig.cmake
 /usr/local/lib/cmake/muparser/muparserConfigVersion.cmake
 /usr/local/lib/libmuparser.so
-/usr/local/lib/libmuparser.so.2
-/usr/local/lib/libmuparser.so.2.3.5
+/usr/local/lib/libmuparser.so.2.4
+/usr/local/lib/libmuparser.so.2.4.0
 /usr/local/lib/pkgconfig/muparser.pc

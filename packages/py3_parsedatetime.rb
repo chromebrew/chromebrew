@@ -3,17 +3,17 @@ require 'buildsystems/pip'
 class Py3_parsedatetime < Pip
   description 'Parse human-readable date/time strings'
   homepage 'https://github.com/bear/parsedatetime/'
-  version "2.8-#{CREW_PY_VER}"
+  version "2.8.1-#{CREW_PY_VER}"
   license 'Apache-2.0'
   compatibility 'all'
   source_url 'SKIP'
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '13f85b5d05ddc4fb2ebd6221792479cd05e7a9a2f5638a12e89da10e1f6b61f5',
-     armv7l: '13f85b5d05ddc4fb2ebd6221792479cd05e7a9a2f5638a12e89da10e1f6b61f5',
-       i686: 'd16cf9518443f68bae2eea3fa6adcbceef6240fad8e88b2d83041e11c371b1d5',
-     x86_64: 'cf8229647e484f4b03f1f2b904c27c4aa3d74b27613147f69eeb0e15004facc5'
+    aarch64: '0cc2dedd2162d9f6052f264690e4d2d74cf6e9b94c1f6013e4da52a6bca7dd3e',
+     armv7l: '0cc2dedd2162d9f6052f264690e4d2d74cf6e9b94c1f6013e4da52a6bca7dd3e',
+       i686: 'c70793bd5075ef9738a5f0145856c89e5117fa62f9bb661b25a8b2d0e74376a6',
+     x86_64: '0b3d743b9e7bcea4c6372239e276f3b98689df56cda996c9d81e4131f176731d'
   })
 
   depends_on 'python3' => :logical

@@ -3,7 +3,7 @@ require 'buildsystems/meson'
 class Gnome_text_editor < Meson
   description 'GNOME Text Editor'
   homepage 'https://gitlab.gnome.org/GNOME/gnome-text-editor'
-  version '51.0'
+  version '51.1'
   license 'GPL-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url 'https://gitlab.gnome.org/GNOME/gnome-text-editor.git'
@@ -11,9 +11,9 @@ class Gnome_text_editor < Meson
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cfee5b1be52d11de1e6ebebbbd6d5f076ec3b1f40e1aac643b7a39e8455c833d',
-     armv7l: 'cfee5b1be52d11de1e6ebebbbd6d5f076ec3b1f40e1aac643b7a39e8455c833d',
-     x86_64: 'ef13d8212f0300c33b8148b798574c52516325389d0973531f6a99df24cdd0bf'
+    aarch64: '5ded1a738cb2b676d1620d27f8140682e4848cbdd22115767c18c8bde2bc27fe',
+     armv7l: '5ded1a738cb2b676d1620d27f8140682e4848cbdd22115767c18c8bde2bc27fe',
+     x86_64: 'b82bde0495794f9cf3c442e3650eac063a0affe58ae608fe7261b57b7cc29eef'
   })
 
   depends_on 'desktop_file_utils' => :build

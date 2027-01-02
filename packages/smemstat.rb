@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Smemstat < Autotools
   description 'Smemstat reports the physical memory usage taking into consideration shared memory.'
   homepage 'https://github.com/ColinIanKing/smemstat'
-  version '0.02.13'
+  version '0.02.14'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/smemstat.git'
@@ -11,10 +11,10 @@ class Smemstat < Autotools
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '2d4dc10ec2205c06a6e4b023fa6e090bda63d817b896cb09051b4af3f1da3039',
-     armv7l: '2d4dc10ec2205c06a6e4b023fa6e090bda63d817b896cb09051b4af3f1da3039',
-       i686: 'c025dc4972bd792c21497e137928fdc3876d0b9e0307066cefb95b25cf948ffa',
-     x86_64: '5342afb13976feb65c1769172fd9fcca1a98b15c7c492c3796e0c911701fb3f2'
+    aarch64: 'c4f6648d01991096dcca10c75a83fa05d61a24cd829733fe8d58a5e03a5e7a92',
+     armv7l: 'c4f6648d01991096dcca10c75a83fa05d61a24cd829733fe8d58a5e03a5e7a92',
+       i686: '4da5d8104708f52a436f4b5c7849ed009036c3f20f2c715ad2203a307b44d339',
+     x86_64: '978b159950132432a52b634fa9d302e7cca4de1c1c8081ba1e89426aa6991474'
   })
 
   depends_on 'glibc' => :executable

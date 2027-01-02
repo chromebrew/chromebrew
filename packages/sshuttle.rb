@@ -3,7 +3,7 @@ require 'buildsystems/python'
 class Sshuttle < Python
   description 'Full-featured VPN over an SSH tunnel'
   homepage 'https://github.com/sshuttle/sshuttle'
-  version '2.0.0'
+  version '2.1.0'
   license 'LGPL-2.1+'
   compatibility 'all'
   source_url 'https://github.com/sshuttle/sshuttle.git'
@@ -11,10 +11,10 @@ class Sshuttle < Python
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f7a0e1bb4ce9d88975838dc6291572efda099710e6649855eeedfdba625c1b69',
-     armv7l: 'f7a0e1bb4ce9d88975838dc6291572efda099710e6649855eeedfdba625c1b69',
-       i686: 'f818afd3a7daf949a707abff41fecea7a580aea79b97ad7256f14cd0b3165dd3',
-     x86_64: '1f88a52b9c1da7cb0dad102c280462976a81a4e42a8d7933c1311235741d2787'
+    aarch64: 'c7b08d47dcc5b0cb73b162ded0c96956805724d57215593da4f657c43235b2b4',
+     armv7l: 'c7b08d47dcc5b0cb73b162ded0c96956805724d57215593da4f657c43235b2b4',
+       i686: '797075f04a988a1b2bbfe2c0d74a53b6c8ed201b66d1f4915d21cda330d92c3c',
+     x86_64: 'ba46c71350351e4845f31c956a68984f262fee9f43f34f95c24f703a9f39ab20'
   })
 
   depends_on 'py3_hatchling'
