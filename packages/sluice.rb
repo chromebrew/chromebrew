@@ -3,7 +3,7 @@ require 'buildsystems/autotools'
 class Sluice < Autotools
   description 'Sluice is a program that reads input on stdin and outputs on stdout at a specified data rate.'
   homepage 'https://github.com/ColinIanKing/sluice'
-  version '0.03.01'
+  version '0.03.02'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/sluice.git'
