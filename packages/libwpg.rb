@@ -6,11 +6,11 @@ require 'buildsystems/autotools'
 class Libwpg < Autotools
   description 'Library for importing and converting Corel WordPerfecttm Graphics images.'
   homepage 'https://libwpg.sourceforge.net/'
-  version '0.3.4'
+  version '0.3.5'
   license 'LGPL'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://downloads.sourceforge.net/libwpg/libwpg-#{version}.tar.xz"
-  source_sha256 'b55fda9440d1e070630eb2487d8b8697cf412c214a27caee9df69cec7c004de3'
+  source_sha256 'c877a89043fd8b7683e16debc78f53bf6bb0a8995575ac0d9e59cd134de44ddb'
   binary_compression 'tar.zst'
 
   binary_sha256({
