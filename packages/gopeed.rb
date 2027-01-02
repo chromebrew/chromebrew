@@ -3,7 +3,7 @@ require 'package'
 class Gopeed < Package
   description 'A modern download manager built with Golang and Flutter.'
   homepage 'https://gopeed.com/'
-  version '2.0.0'
+  version '2.1.0'
   license 'GPL-3.0'
   compatibility 'all'
   source_url 'https://github.com/GopeedLab/gopeed.git'
@@ -11,10 +11,10 @@ class Gopeed < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'a23016b2e8b5fcf1f673de91060d6098a3502dadb6480fdbb27b8768107f34df',
-     armv7l: 'a23016b2e8b5fcf1f673de91060d6098a3502dadb6480fdbb27b8768107f34df',
-       i686: 'e47a27286242a23156f6d7a38c0f711ed4ab5775b3e3267619272b86f6555b2f',
-     x86_64: 'd061b8ca00271452f2cb81da0b8638abfb5e7b3d6edeaf6b9c9587768d0c3d80'
+    aarch64: '11b243076d6646a77181cde9f6c8f2e2937c760695251c408a12312463420a75',
+     armv7l: '11b243076d6646a77181cde9f6c8f2e2937c760695251c408a12312463420a75',
+       i686: '11c950cf29a7cb3615893ea0cfb4095d8667d1edc6b4427a57840c7e2cc3f085',
+     x86_64: 'af7fe5c39801ae1bb0041e402d2cd0214dcbbf105b0b7dadd50fa024d27a131b'
   })
 
   depends_on 'gcc_lib' => :executable
