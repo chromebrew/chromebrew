@@ -11,10 +11,10 @@ class Pagemon < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '7090fa3616ffe16dec3ea81277531d2062a60374f2cd34467f69fe81ef86a924',
-     armv7l: '7090fa3616ffe16dec3ea81277531d2062a60374f2cd34467f69fe81ef86a924',
-       i686: 'c0ef52b6e2604f3e13de266c0cb1e6f1c8970eb61093080cd8040d24ea226d32',
-     x86_64: 'c42726dffc0d91e416fd3de87a696912b6e375873108db02dc36f9aeb1b341c9'
+    aarch64: '213fb3be5521337f6d0fa2e67fceabecacf38fb3e9215f5736f4ad5c3ba8bda4',
+     armv7l: '213fb3be5521337f6d0fa2e67fceabecacf38fb3e9215f5736f4ad5c3ba8bda4',
+       i686: 'aafafd1aeee12aa46690df747c87688386def8d097b3b9fc6d951aa8868bd67d',
+     x86_64: '7ea9b3a08215691b7b357734749ab515bc1d4ba2611211e2a0b5548699df32b2'
   })
 
   depends_on 'glibc' => :executable
