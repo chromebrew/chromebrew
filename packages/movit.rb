@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Movit < Autotools
   description 'High-performance, high-quality video filters for the GPU'
   homepage 'https://movit.sesse.net/'
-  version '1.7.2'
+  version '1.7.3'
   license 'GPL-3'
   compatibility 'aarch64 armv7l x86_64'
   source_url "https://movit.sesse.net/movit-#{version}.tar.gz"
-  source_sha256 '00ac1f8e46c2d3e38c75cbb7a1af0a615751c158c611cb70053094b65ecfe8d5'
+  source_sha256 '0f8477cf77f93bd5a4e63600e4d23cd2673271f669e139f2413128c959241b62'
   binary_compression 'tar.zst'
 
   binary_sha256({
