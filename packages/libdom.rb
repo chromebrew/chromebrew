@@ -3,11 +3,11 @@ require 'package'
 class Libdom < Package
   description 'Implementation of the W3C DOM, written in C'
   homepage 'https://www.netsurf-browser.org'
-  version '0.4.2'
+  version '0.5.0'
   license 'MIT'
   compatibility 'all'
   source_url "https://download.netsurf-browser.org/libs/releases/libdom-#{version}-src.tar.gz"
-  source_sha256 'd05e45af16547014c2b0a3aecf3670fa13d419f505b3f5fc7ac8a1491fc30f3c'
+  source_sha256 '2ec188825fb65d910176223935707d54f562a0df3a5a2799ac37963be0a3e819'
   binary_compression 'tar.zst'
 
   binary_sha256({
