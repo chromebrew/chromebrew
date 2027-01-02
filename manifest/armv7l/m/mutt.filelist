@@ -1,4 +1,4 @@
-# Total size: 8525571
+# Total size: 8342847
 /usr/local/bin/flea
 /usr/local/bin/mutt
 /usr/local/bin/mutt_pgpring
@@ -38,7 +38,6 @@
 /usr/local/share/doc/mutt/samples/Tin.rc
 /usr/local/share/doc/mutt/samples/bgedit-detectgui.sh
 /usr/local/share/doc/mutt/samples/bgedit-screen-tmux.sh
-/usr/local/share/doc/mutt/samples/ca-bundle.crt
 /usr/local/share/doc/mutt/samples/colors.default
 /usr/local/share/doc/mutt/samples/colors.linux
 /usr/local/share/doc/mutt/samples/gpg.rc
