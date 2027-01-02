@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Spirv_llvm_translator < CMake
   description 'Tool and a library for bi-directional translation between SPIR-V and LLVM IR'
   homepage 'https://github.com/KhronosGroup/SPIRV-LLVM-Translator'
-  version '23.1.4'
+  version '23.1.5'
   license 'Apache-2.0 WITH LLVM-exception'
   compatibility 'all'
   source_url 'https://github.com/KhronosGroup/SPIRV-LLVM-Translator.git'
@@ -11,10 +11,10 @@ class Spirv_llvm_translator < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'ba22323cad1b372150103bd3a904c6c04bfdfa3ce12b0f89c1f71bbb36426a8a',
-     armv7l: 'ba22323cad1b372150103bd3a904c6c04bfdfa3ce12b0f89c1f71bbb36426a8a',
-       i686: 'ec66cb4ef3683036e2a5a1663c6830faefc3a35b4680c8bb97892b5a49a95145',
-     x86_64: 'e84d4f2c310692fff3d1f4c6daa6dc0c1c3d0e9c86551cc925afb1fe43b4103a'
+    aarch64: '3bd6672c245298e7421cb91c315b55551c5c19d8eed07507ceddced657c1f243',
+     armv7l: '3bd6672c245298e7421cb91c315b55551c5c19d8eed07507ceddced657c1f243',
+       i686: 'eaac8a1c3f3bbe1dc416959b76ca3e8af909e3385c0860d2509ce80a4387a133',
+     x86_64: 'e036a842f944b897bb57de6f676a6ced71d4e68785dbe3f964d0f1bdf2a1b270'
   })
 
   depends_on 'gcc_lib' => :library
