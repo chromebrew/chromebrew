@@ -3,11 +3,11 @@ require 'buildsystems/autotools'
 class Asunder < Autotools
   description 'a graphical CD ripper and encoder'
   homepage 'http://littlesvr.ca/asunder/'
-  version '3.0.2'
+  version '3.0.3'
   license 'GPL-2'
   compatibility 'aarch64 armv7l x86_64'
   source_url "http://littlesvr.ca/asunder/releases/asunder-#{version}.tar.bz2"
-  source_sha256 'b71341d746ccf56aa77b1785c6af81aa641d084ac3d34b78beb537618848b64b'
+  source_sha256 '515cffc2be713d4f7910f2481c8abf80e2ea716cda3ad309bc35689d84a6fe03'
   binary_compression 'tar.zst'
 
   binary_sha256({
