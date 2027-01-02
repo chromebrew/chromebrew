@@ -11,10 +11,10 @@ class Muparser < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'f97418183d4797ba6ea12f805eae482a096985a7deecfb6f78fa3c25a176f656',
-     armv7l: 'f97418183d4797ba6ea12f805eae482a096985a7deecfb6f78fa3c25a176f656',
-       i686: '0904571afb0b115b965d64f076b8e24b1bf22e031641fa5d75c6ee7d41f84fdd',
-     x86_64: 'e0070df94f04d25c19b20eb00f1e83f3be8a551b3e7f77ca162aceedfcce171a'
+    aarch64: '27f17e4bc512e02e45e02cf1aae79bba05ac6313a130014548925e18438d21c6',
+     armv7l: '27f17e4bc512e02e45e02cf1aae79bba05ac6313a130014548925e18438d21c6',
+       i686: '1c1a54953e7dad4a4afa8bad16ad08ac0bab2a38362470582b48ef83320d2179',
+     x86_64: '066ae7617dbf73a29c8ad7037828fcc0322f43d374687a3e814430d058fa803f'
   })
 
   depends_on 'gcc_lib' => :library
