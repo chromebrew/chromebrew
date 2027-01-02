@@ -3,12 +3,12 @@ require 'package'
 class Shotcut < Package
   description 'Shotcut is a free, open source, cross-platform video editor.'
   homepage 'https://www.shotcut.org/'
-  version '26.11.15'
+  version '26.12.26'
   license 'GPL-3+'
   compatibility 'x86_64'
   min_glibc '2.30'
   source_url "https://github.com/mltframework/shotcut/releases/download/v#{version}/shotcut-linux-x86_64-#{version}.txz"
-  source_sha256 '9b92e233b8ce672991908ccf07d0f7c69639dc4a4c1302f6097c288fa303eeb5'
+  source_sha256 'df8bc68aeb019fa128dbeb92e12493fc0f06c92d4c4f68f1f1dc7d7662dc116e'
   binary_compression 'tar.zst'
 
   binary_sha256({
