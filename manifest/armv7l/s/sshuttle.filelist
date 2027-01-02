@@ -1,10 +1,10 @@
-# Total size: 565563
+# Total size: 618062
 /usr/local/bin/sshuttle
-/usr/local/lib/python3.15/site-packages/sshuttle-2.0.0.dist-info/METADATA
-/usr/local/lib/python3.15/site-packages/sshuttle-2.0.0.dist-info/RECORD
-/usr/local/lib/python3.15/site-packages/sshuttle-2.0.0.dist-info/WHEEL
-/usr/local/lib/python3.15/site-packages/sshuttle-2.0.0.dist-info/entry_points.txt
-/usr/local/lib/python3.15/site-packages/sshuttle-2.0.0.dist-info/licenses/LICENSE
+/usr/local/lib/python3.15/site-packages/sshuttle-2.1.0.dist-info/METADATA
+/usr/local/lib/python3.15/site-packages/sshuttle-2.1.0.dist-info/RECORD
+/usr/local/lib/python3.15/site-packages/sshuttle-2.1.0.dist-info/WHEEL
+/usr/local/lib/python3.15/site-packages/sshuttle-2.1.0.dist-info/entry_points.txt
+/usr/local/lib/python3.15/site-packages/sshuttle-2.1.0.dist-info/licenses/LICENSE
 /usr/local/lib/python3.15/site-packages/sshuttle/__init__.py
 /usr/local/lib/python3.15/site-packages/sshuttle/__main__.py
 /usr/local/lib/python3.15/site-packages/sshuttle/__pycache__/__init__.cpython-315.opt-2.pyc
