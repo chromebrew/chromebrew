@@ -3,7 +3,7 @@ require 'package'
 class Powerstat < Package
   description 'Powerstat measures the power consumption of a laptop using the ACPI battery information.'
   homepage 'https://github.com/ColinIanKing/powerstat'
-  version '0.04.06'
+  version '0.04.07'
   license 'GPL-2+'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/powerstat.git'
