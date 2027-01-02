@@ -3,11 +3,11 @@ require 'package'
 class Qortal_hub < Package
   description 'Desktop interface for Qortal'
   homepage 'https://qortal.dev/'
-  version '3.0.3'
+  version '3.1.0'
   license 'MIT'
   compatibility 'x86_64'
   source_url "https://github.com/Qortal/Qortal-Hub/releases/download/v#{version}/Qortal-Hub.AppImage"
-  source_sha256 'a5affb4c438d5c0934e438b5518b6955653420148cf599f1c690bce6e69394b8'
+  source_sha256 '7c2c776204b13ab4595b819166968cd10efcbab1cf590ea48bde25b3b7f361da'
 
   depends_on 'gtk3'
   depends_on 'sommelier' => :logical
