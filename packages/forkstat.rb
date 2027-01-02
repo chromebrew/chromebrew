@@ -11,10 +11,10 @@ class Forkstat < Package
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: 'cdf4cbe56b0fa65d2cf1c92dc522b61b0058e4f49d02135925629d4dd7611b6f',
-     armv7l: 'cdf4cbe56b0fa65d2cf1c92dc522b61b0058e4f49d02135925629d4dd7611b6f',
-       i686: '52df63b015a31abfa53c2d469405ce39c10c52aad3baca72e8613d70f0b71ed1',
-     x86_64: '9523f75c4619c290056ada9fc6c354fbd78c4bcb22c9d4cc1d06ca4265b25e54'
+    aarch64: 'f3020f8c5dd89c32f71e94e27f6bfc382cd04ddc8145701456e66f86c03fea9e',
+     armv7l: 'f3020f8c5dd89c32f71e94e27f6bfc382cd04ddc8145701456e66f86c03fea9e',
+       i686: '1ecb3c070ae872d8dad0a911acc63828d97b29a9e85d072633971e497e2983d8',
+     x86_64: '75b1d98ccd12e9c1f790ca34c1521915afd2d76a5c5953ce9c4da433eb163123'
   })
 
   depends_on 'glibc' => :executable
