@@ -3,7 +3,7 @@ require 'buildsystems/cmake'
 class Muparser < CMake
   description 'muParser is an extensible high performance math expression parser library written in C++.'
   homepage 'https://beltoforion.de/article.php?a=muparser'
-  version '2.3.5'
+  version '2.4.0'
   license 'BSD-2'
   compatibility 'all'
   source_url 'https://github.com/beltoforion/muparser.git'
