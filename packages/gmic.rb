@@ -11,7 +11,7 @@ class Gmic < CMake
   binary_compression 'tar.zst'
 
   binary_sha256({
-     x86_64: '172f73cb4139425c6e0bb037bda89123cdd3317584c6be98203855c5698944d3'
+     x86_64: 'd620d7f4b93b87b189e9a9a224e421e6d8c44ecf430d06887757b320ffcaece6'
   })
 
   depends_on 'curl' => :library
