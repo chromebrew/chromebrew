@@ -3,7 +3,7 @@ require 'package'
 class Nethack < Package
   description 'Nethack is a classic roguelike. Descend through the dungeon and retrieve the Amulet of Yendor.'
   homepage 'https://www.nethack.org/'
-  version '5.0.0_Released'
+  version '5.0.1_Release'
   license 'nethack'
   compatibility 'all'
   source_url 'https://github.com/NetHack/NetHack.git'
