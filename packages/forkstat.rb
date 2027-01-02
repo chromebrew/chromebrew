@@ -3,7 +3,7 @@ require 'package'
 class Forkstat < Package
   description 'Forkstat is a program that logs process fork(), exec() and exit() activity.'
   homepage 'https://github.com/ColinIanKing/forkstat'
-  version '0.04.00'
+  version '0.04.01'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/forkstat.git'
