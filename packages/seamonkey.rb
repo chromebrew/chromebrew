@@ -3,12 +3,12 @@ require 'package'
 class Seamonkey < Package
   description 'Web-browser, advanced e-mail, newsgroup and feed client, IRC chat, and HTML editing made simple'
   homepage 'https://www.seamonkey-project.org/'
-  version '2.53.24'
+  version '2.53.25'
   license 'Mozilla Public License 2.0'
   compatibility 'x86_64'
   min_glibc '2.28'
   source_url "https://archive.seamonkey-project.org/releases/#{version}/linux-x86_64/en-US/seamonkey-#{version}.en-US.linux-x86_64.tar.bz2"
-  source_sha256 '63fbe1d0f5ca35bb228e47eb586a81c5787debfbc27a242129ea9e133429d82c'
+  source_sha256 'e4990466e9f8a994ba822f77b063b1d26c23877a1ebf92e12dc4de3de4ff0d80'
 
   depends_on 'dbus_glib'
   depends_on 'gtk3'
