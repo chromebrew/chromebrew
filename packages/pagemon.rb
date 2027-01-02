@@ -3,7 +3,7 @@ require 'package'
 class Pagemon < Package
   description 'Pagemon is an interactive memory/page monitoring tool allowing one to browse the memory map of an active running process.'
   homepage 'https://github.com/ColinIanKing/pagemon'
-  version '0.02.06'
+  version '0.02.07'
   license 'GPL-2'
   compatibility 'all'
   source_url 'https://github.com/ColinIanKing/pagemon.git'
