@@ -10,10 +10,10 @@ class Sqlmap < Pip
   binary_compression 'tar.zst'
 
   binary_sha256({
-    aarch64: '2d1255ecaeb80815c380ec70275326bc5212088d3ae2e2efd78de2d7a88b22e7',
-     armv7l: '2d1255ecaeb80815c380ec70275326bc5212088d3ae2e2efd78de2d7a88b22e7',
-       i686: '2ebfaa644649faf86e17959a6ea690a2cc9d389c216d72fc276bde1c15deec4e',
-     x86_64: '8ef4adee0e5d258766195483381b523dff68e01f91eb42770459f59c2c88beb3'
+    aarch64: '78576d3cd22334c1adae6ceb79a027738ba28bf42e97ce69c5f7692ec196d8a7',
+     armv7l: '78576d3cd22334c1adae6ceb79a027738ba28bf42e97ce69c5f7692ec196d8a7',
+       i686: 'd76daba565b359e778116c4f983c36b8595a17545ac32d486190d02dfc21558b',
+     x86_64: '69935551219da38a3fe466e4974e53430dc9485bfd97a2ee65f70d9eecc60fbf'
   })
 
   depends_on 'python3' => :logical
